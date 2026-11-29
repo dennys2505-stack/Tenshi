@@ -4,18 +4,22 @@
   "map": "Corrode",
   "agent": "Brimstone",
   "side": "Attaque",
-  "site": "B",
-  "title": "B default depuis mid",
+  "site": "A",
+  "title": "A default depuis mid",
   "notes": [],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/b3b4b0e0605ac.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-corrode-brim-72-position.jpg",
+      "cap": "Position : dans le coin de Mid Top"
     },
     {
-      "src": "/img/lineups/c3cf6d6a50e3.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-corrode-brim-72-visee.jpg",
+      "cap": "Repère : viseur"
+    },
+    {
+      "src": "/img/lineups/own-corrode-brim-72-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -32,5 +36,8 @@
   "source": {
     "message": "1562714694509400104"
   },
-  "checked": true
+  "checked": true,
+  "own": true,
+  "loop": "/vid/corrode-brim-72.mp4",
+  "impact": 4.2
 }

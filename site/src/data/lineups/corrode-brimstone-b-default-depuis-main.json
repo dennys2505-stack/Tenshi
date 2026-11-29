@@ -4,25 +4,21 @@
   "map": "Corrode",
   "agent": "Brimstone",
   "side": "Attaque",
-  "site": "B",
-  "title": "B default depuis main",
+  "site": "A",
+  "title": "A default depuis pocket",
   "notes": [],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/a77a7a7169cb.jpg",
-      "cap": "Position"
+      "src": "/img/lineups/own-corrode-brim-230-position.jpg",
+      "cap": "Position : contre le mur dans A Pocket"
     },
     {
-      "src": "/img/lineups/2404b1edb52e.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-corrode-brim-230-visee.jpg",
+      "cap": "Repère : bout gauche de la barre entre la molly et la smoke sur la pointe de la maison"
     },
     {
-      "src": "/img/lineups/5f3fe7ed70ba.jpg",
-      "cap": "Lancer"
-    },
-    {
-      "src": "/img/lineups/3dee16ab8b17.jpg",
+      "src": "/img/lineups/own-corrode-brim-230-resultat.jpg",
       "cap": "Résultat"
     }
   ],
@@ -39,5 +35,9 @@
   "auto": true,
   "source": {
     "message": "1574411735677280266"
-  }
+  },
+  "own": true,
+  "checked": true,
+  "loop": "/vid/corrode-brim-230.mp4",
+  "impact": 7.7
 }

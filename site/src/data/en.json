@@ -171,7 +171,10 @@
     "line up C (default) depuis long": "Line up C (default) from Long",
     "reveal A main depuis B": "Reveal A Main from B",
     "reveal C depuis connecteur": "Reveal C from connector",
-    "shock dart anti plant A": "Anti-plant shock dart A"
+    "shock dart anti plant A": "Anti-plant shock dart A",
+    "B post plant default depuis main": "B default post-plant from Main",
+    "A default depuis pocket": "A default from Pocket",
+    "A default depuis mid": "A default from Mid"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -297,6 +300,11 @@
     "Position : dans le coin de B Main": "Position: in the corner of B Main",
     "Repère : viseur (charge pleine)": "Aim: crosshair (full charge)",
     "Position : dans le coin de A Main": "Position: in the corner of A Main",
-    "Position : dans le coin à côté de la caisse de B Main": "Position: in the corner next to the box in B Main"
+    "Position : dans le coin à côté de la caisse de B Main": "Position: in the corner next to the box in B Main",
+    "Position : contre le mur dans A Pocket": "Position: against the wall in A Pocket",
+    "Repère : bout gauche de la barre entre la molly et la smoke sur la pointe de la maison": "Aim: left end of the bar between the molly and smoke icons on the roof tip",
+    "Position : dans le coin de Mid Top": "Position: in the corner at Mid Top",
+    "Position : dans le coin de B Lobby": "Position: in the corner of B Lobby",
+    "Position : dans le coin près de A Tank": "Position: in the corner near A Tank"
   }
 }

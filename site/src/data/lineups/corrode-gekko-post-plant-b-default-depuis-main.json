@@ -13,12 +13,16 @@
   ],
   "images": [
     {
-      "src": "/img/lineups/37b492ec2fd6.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-corrode-gekko-209-position.jpg",
+      "cap": "Position : dans le coin de B Main"
     },
     {
-      "src": "/img/lineups/4eb1cf08f572.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-corrode-gekko-209-visee.jpg",
+      "cap": "Repère : viseur"
+    },
+    {
+      "src": "/img/lineups/own-corrode-gekko-209-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -35,5 +39,8 @@
   "source": {
     "message": "1483891416940679178"
   },
-  "checked": true
+  "checked": true,
+  "own": true,
+  "loop": "/vid/corrode-gekko-209.mp4",
+  "impact": 4.9
 }

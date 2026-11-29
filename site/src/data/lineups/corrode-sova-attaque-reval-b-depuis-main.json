@@ -12,8 +12,16 @@
   "reveal": true,
   "images": [
     {
-      "src": "/img/lineups/7b72e6a751b8.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-corrode-sova-132-position.jpg",
+      "cap": "Position : dans le coin de B Lobby"
+    },
+    {
+      "src": "/img/lineups/own-corrode-sova-132-visee.jpg",
+      "cap": "Repère : viseur (charge pleine, 1 rebond)"
+    },
+    {
+      "src": "/img/lineups/own-corrode-sova-132-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -30,5 +38,7 @@
   "source": {
     "message": "1482506537753772193"
   },
-  "checked": true
+  "checked": true,
+  "own": true,
+  "loop": "/vid/corrode-sova-132.mp4"
 }
