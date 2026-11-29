@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-29T23:19:12.543Z
+# Tâche « montage » — 2026-11-29T23:23:18.718Z
 
 - Dossier Drive : 38 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -42,18 +42,19 @@
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 50 message(s) lus
-- Message 1576731151027019848 du 2026-11-29T22:46:40.653000+00:00
-- Consigne : equivalent #133 reveal defense fast info A depuis site A point de viseur le viseur , full charge 2 rebond
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261129234557327.mp4) : 39.3 Mo, 1920×1080, 5000000/83333 ips, 30.3 s
-- Montage horizontal : 18.4 s, 17.6 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 18.4 s, 17.2 Mo → out/montage/montage-vertical.mp4
+- Message 1576731968291213405 du 2026-11-29T22:49:55.504000+00:00
+- Consigne : equivalent de la #132 reveal attaque B depuis main , point de viser le viseur , full charge 1 rebond
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261129234916368.mp4) : 38.7 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
+- Montage horizontal : 18.9 s, 17.5 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 18.9 s, 17.2 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
-- validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-brimstone-230-vertical.mp4
-- validé : #72 · Corrode · Brimstone · A default post-plant · from Mid → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-brimstone-72-vertical.mp4
+- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-sova-133-vertical.mp4
+- validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket (déjà dans la release)
+- validé : #72 · Corrode · Brimstone · A default post-plant · from Mid (déjà dans la release)
 - validé : #71 · Corrode · Brimstone · B default post-plant · from B Main (déjà dans la release)
 - validé : #39 · Abyss · Sova · A bridge post-plant (2 shock darts) · from A Main (déjà dans la release)
 - validé : #92 · Lotus · Brimstone · C molly (for dune) · from C Main (déjà dans la release)
@@ -85,4 +86,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-32 line up(s) validée(s) sur 45 fil(s).
+33 line up(s) validée(s) sur 46 fil(s).
