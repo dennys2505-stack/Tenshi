@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-29T23:11:07.824Z
+# Tâche « montage » — 2026-11-29T23:15:43.452Z
 
 - Dossier Drive : 38 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -42,16 +42,17 @@
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 50 message(s) lus
-- Message 1576728999416303847 du 2026-11-29T22:38:07.669000+00:00
-- Consigne : equivalent de la #72 post plant A default abyss brimstone depuis mid point de repere viseur
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261129233730743.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.3 s
-- Montage horizontal : 20.1 s, 17.8 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 20.1 s, 17.3 Mo → out/montage/montage-vertical.mp4
+- Message 1576730201109569617 du 2026-11-29T22:42:54.175000+00:00
+- Consigne : equivalent de la #230 post plant A default abyss depuis pocket , point de viser entre la barre entre la molly et la smoke , le coter gauche contre la pointe de la maison
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261129234143012.mp4) : 38.5 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
+- Montage horizontal : 23.1 s, 17.6 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 23.1 s, 17.5 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
+- validé : #71 · Corrode · Brimstone · B default post-plant · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-brimstone-71-vertical.mp4
 - validé : #39 · Abyss · Sova · A bridge post-plant (2 shock darts) · from A Main (déjà dans la release)
 - validé : #92 · Lotus · Brimstone · C molly (for dune) · from C Main (déjà dans la release)
 - validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
@@ -82,4 +83,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-29 line up(s) validée(s) sur 43 fil(s).
+30 line up(s) validée(s) sur 44 fil(s).
