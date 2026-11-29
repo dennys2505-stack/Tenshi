@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-29T23:23:18.718Z
+# Tâche « montage » — 2026-11-29T23:26:49.420Z
 
 - Dossier Drive : 38 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -42,17 +42,18 @@
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 50 message(s) lus
-- Message 1576731968291213405 du 2026-11-29T22:49:55.504000+00:00
-- Consigne : equivalent de la #132 reveal attaque B depuis main , point de viser le viseur , full charge 1 rebond
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261129234916368.mp4) : 38.7 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
-- Montage horizontal : 18.9 s, 17.5 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 18.9 s, 17.2 Mo → out/montage/montage-vertical.mp4
+- Message 1576732837694935262 du 2026-11-29T22:53:22.786000+00:00
+- Consigne : equivalent de la #209 post plant B default depuis main , point de viser le viseur , fonctionne aussi pour kayo , deadlock et killjoye
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261129235144646.mp4) : 39.0 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
+- Montage horizontal : 19.9 s, 17.7 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 19.9 s, 17.6 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
-- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-sova-133-vertical.mp4
+- validé : #132 · Corrode · Sova · B site reveal · from B Main (attack) → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-sova-132-vertical.mp4
+- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) (déjà dans la release)
 - validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket (déjà dans la release)
 - validé : #72 · Corrode · Brimstone · A default post-plant · from Mid (déjà dans la release)
 - validé : #71 · Corrode · Brimstone · B default post-plant · from B Main (déjà dans la release)
@@ -86,4 +87,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-33 line up(s) validée(s) sur 46 fil(s).
+34 line up(s) validée(s) sur 47 fil(s).
