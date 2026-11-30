@@ -1,0 +1,21 @@
+---
+// Mes images : line ups avec mes images (own), de la plus récente à la plus ancienne (champ ownAt),
+// affichées comme sur le site. Page réservée (dossier admin, retiré du site public).
+import Base from '../../../layouts/Base.astro';
+import LineupCard from '../../../components/LineupCard.astro';
+import { allLineups } from '../../../lib/data.js';
+const list = allLineups.filter((l) => l.own).sort((a, b) => String(b.ownAt || '').localeCompare(String(a.ownAt || '')) || (b.num ?? 0) - (a.num ?? 0));
+const quand = (s) => (s ? `${s.slice(8, 10)}/${s.slice(5, 7)} ${s.slice(11, 16)}` : '');
+---
+<Base title="Mes images" description="Line ups avec mes images">
+  <meta name="robots" content="noindex,nofollow" slot="head" />
+  <div class="top"><h1>📷 Mes images · {list.length}</h1></div>
+  <p class="lead"><a href="/admin/?vue=miennes">← Admin</a> · Touche le #numéro pour modifier une line up.</p>
+  {list.map((l) => (
+    <section>
+      <p class="meta-line" style="margin:22px 0 6px"><b>{l.map} · {l.agent}</b> · 📷 {quand(l.ownAt)}</p>
+      <LineupCard lineup={l} />
+    </section>
+  ))}
+  <script is:inline>try{document.documentElement.classList.add('show-num')}catch(e){}</script>
+</Base>
