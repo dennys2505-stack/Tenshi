@@ -10,12 +10,16 @@
   "reveal": true,
   "images": [
     {
-      "src": "/img/lineups/87c7b785dea7.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-fade-109-position.jpg",
+      "cap": "Position : dans le coin du site B"
     },
     {
-      "src": "/img/lineups/cc5528ed7fd9c.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-fade-109-visee.jpg",
+      "cap": "Repère : viseur"
+    },
+    {
+      "src": "/img/lineups/own-summit-fade-109-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -32,5 +36,8 @@
   "source": {
     "message": "1530172192455655426"
   },
-  "checked": true
+  "checked": true,
+  "own": true,
+  "ownAt": "2026-11-30T23:54",
+  "loop": "/vid/summit-fade-109.mp4"
 }

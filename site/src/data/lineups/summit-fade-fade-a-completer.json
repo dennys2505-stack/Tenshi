@@ -6,20 +6,22 @@
   "side": "Attaque",
   "site": "B",
   "title": "Reveal attaque B depuis main",
-  "notes": [],
+  "notes": [
+    "Sauter + courir"
+  ],
   "reveal": true,
   "images": [
     {
-      "src": "/img/lineups/92e042a05b23c.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-fade-110-position.jpg",
+      "cap": "Position : à côté de la caisse dans B Main"
     },
     {
-      "src": "/img/lineups/550de079f8b3.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-summit-fade-110-visee.jpg",
+      "cap": "Repère : viseur"
     },
     {
-      "src": "/img/lineups/f94f29c18b63.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-summit-fade-110-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -36,5 +38,8 @@
   "source": {
     "message": "1531089673898823730"
   },
-  "checked": true
+  "checked": true,
+  "own": true,
+  "ownAt": "2026-11-30T23:54",
+  "loop": "/vid/summit-fade-110.mp4"
 }

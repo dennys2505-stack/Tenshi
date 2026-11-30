@@ -223,7 +223,8 @@
     "accroupi": "crouch",
     "full charge 1 rebond": "full charge, 1 bounce",
     "sauter + courir": "jump + run",
-    "une charge et demi": "1.5 charges"
+    "une charge et demi": "1.5 charges",
+    "Sauter + courir": "Jump + run"
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
@@ -310,6 +311,9 @@
     "Repère : pointe de la flamme alignée sur la ligne": "Aim: flame tip lined up on the line",
     "Position : près du pilier dans A Main": "Position: by the pillar in A Main",
     "Repère : la boule à droite de l’icône de smoke sur le coin de l’hexagone": "Aim: dot right of the smoke icon on the hexagon corner",
-    "Position : près de la porte dans B Tower": "Position: by the door in B Tower"
+    "Position : près de la porte dans B Tower": "Position: by the door in B Tower",
+    "Position : près des portes, côté spawn (B Gym)": "Position: by the doors, spawn side (B Gym)",
+    "Position : dans le coin du site B": "Position: in the corner of B Site",
+    "Position : à côté de la caisse dans B Main": "Position: next to the box in B Main"
   }
 }
