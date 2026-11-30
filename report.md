@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-30T22:47:33.378Z
+# Tâche « montage » — 2026-11-30T22:50:48.501Z
 
 - Dossier Drive : 45 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -48,12 +48,12 @@
   45. MedalTVValorant20261130202335644.mp4
 ## Montage — étape 1 : récupération
 
-- Salon : #video-line-up-a-monter — 49 message(s) lus
-- Message 1577041476951605261 du 2026-11-30T19:19:48.119000+00:00
-- Consigne : equivalent de la #109  point de repere viseur defense B summit info rapide Main
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
-- Montage horizontal : 16.6 s, 18.0 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 16.6 s, 17.7 Mo → out/montage/montage-vertical.mp4
+- Salon : #video-line-up-a-monter — 48 message(s) lus
+- Message 1577042802574106741 du 2026-11-30T19:25:04.172000+00:00
+- Consigne : equivalent de la #110 reveal attaque B depuis Main reveal site summit ( sauter + courir ) point de repere le viseur
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
+- Montage horizontal : 17.1 s, 18.0 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 17.1 s, 17.3 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
@@ -109,4 +109,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-49 line up(s) validée(s) sur 53 fil(s).
+49 line up(s) validée(s) sur 54 fil(s).
