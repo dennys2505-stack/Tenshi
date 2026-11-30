@@ -39,6 +39,7 @@
   "checked": true,
   "ability": "shock",
   "own": true,
+  "ownAt": "2026-11-28T02:40",
   "loop": "/vid/abyss-sova-41.mp4",
   "impact": 2.0
 }

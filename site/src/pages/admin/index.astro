@@ -4,7 +4,7 @@ import { allLineups as lineups, maps, agents, AGENT_NO } from '../../lib/data.js
 import abilities from '../../data/abilities.json';
 const boot = {
   abilities: abilities,
-    items: lineups.map((l) => ({ id: l.id, num: l.num ?? 0, map: l.map, agent: l.agent, title: l.title, side: l.side, hidden: !!l.hidden, checked: !!l.checked, own: !!l.own })),
+    items: lineups.map((l) => ({ id: l.id, num: l.num ?? 0, map: l.map, agent: l.agent, title: l.title, side: l.side, hidden: !!l.hidden, checked: !!l.checked, own: !!l.own, ownAt: l.ownAt || '' })),
   maps: maps.map((m) => ({ name: m.name, minimap: m.minimap, dim: m.dim, pool: !!m.pool })),
   agents: agents.map((a) => a.name),
   agentNo: AGENT_NO,
@@ -52,6 +52,7 @@ const boot = {
     // chaque groupe ; puis agents par numéro d'agent (VALORANT Protocol) ; puis numéro de line up.
     var AGENT_NO = boot.agentNo;
     var POOL = {}; boot.maps.forEach(function (m) { POOL[m.name] = m.pool; });
+    function parDate(a, b) { return String(a.ownAt || '').localeCompare(String(b.ownAt || '')) || (a.num || 0) - (b.num || 0); }
     function ordre(a, b) {
       var pa = POOL[a.map] ? 0 : 1, pb = POOL[b.map] ? 0 : 1;
       if (pa !== pb) return pa - pb;
@@ -136,18 +137,18 @@ const boot = {
       var tests = { toutes: function () { return true; }, averifier: function (i) { return !i.checked && !i.hidden; }, cachees: function (i) { return i.hidden; }, verifiees: function (i) { return i.checked; }, miennes: function (i) { return i.own; } };
       var nb = function (k) { return items.filter(tests[k]).length; };
       var list = items.filter(function (i) { return tests[vue](i) && (!q || (i.num + ' ' + i.map + ' ' + i.agent + ' ' + i.title).toLowerCase().indexOf(q) >= 0); })
-        .sort(ordre);
+        .sort(vue === 'miennes' ? parDate : ordre);
       var chip = function (k, t) { return '<button class="b' + (vue === k ? ' p' : '') + '" data-vue="' + k + '">' + t + ' (' + nb(k) + ')</button>'; };
       app.innerHTML = '<div class="adm"><h1>Admin</h1>' + msgHtml() +
         '<div class="row"><a class="b p" href="/" style="text-decoration:none">← Voir le site (avec les numéros)</a><a class="b" href="/coulisses/" style="text-decoration:none">🙈 Coulisses</a></div>' +
         '<div class="row"><button class="b p" id="quick">⚡ Vérification rapide (' + items.filter(function (i) { return !i.checked && !i.hidden && !isDefSetup(i); }).length + ')</button></div>' +
         '<div class="row"><button class="b" id="new">+ Nouvelle line up</button><button class="b" id="out">Se déconnecter</button></div>' +
-        '<div class="row" style="flex-wrap:wrap">' + chip('toutes', 'Toutes') + chip('averifier', 'À vérifier') + chip('cachees', 'Cachées') + chip('verifiees', 'Vérifiées ✔') + chip('miennes', 'Images à moi 📷') + '</div>' +
+        '<div class="row" style="flex-wrap:wrap">' + chip('toutes', 'Toutes') + chip('averifier', 'À vérifier') + chip('cachees', 'Cachées') + chip('verifiees', 'Vérifiées ✔') + chip('miennes', 'Images à moi 📷 (anciennes → récentes)') + '</div>' +
         '<input type="search" id="q" placeholder="Chercher (numéro, map, agent, titre)" value="' + esc(q) + '">' +
         '<p class="lead" style="margin-top:12px">✔ = vérifiée par toi · 🙈 = cachée au public (en attente, visible dans les Coulisses).</p>' +
         list.map(function (i) {
           var st = (i.checked ? ' ✔' : '') + (i.hidden ? ' 🙈' : '') + (i.own ? ' 📷' : '');
-          return '<button class="it" data-id="' + esc(i.id) + '"><span class="n">#' + (i.num || '–') + st + '</span><span>' + esc(i.title) + '<br><small>' + esc(i.map) + ' · ' + esc(i.agent) + '</small></span></button>';
+          return '<button class="it" data-id="' + esc(i.id) + '"><span class="n">#' + (i.num || '–') + st + '</span><span>' + esc(i.title) + '<br><small>' + esc(i.map) + ' · ' + esc(i.agent) + (vue === 'miennes' && i.ownAt ? ' · 📷 ' + esc(i.ownAt.slice(8, 10) + '/' + i.ownAt.slice(5, 7) + ' ' + i.ownAt.slice(11, 16)) : '') + '</small></span></button>';
         }).join('') + '</div>';
       document.getElementById('q').oninput = function (e) { var v = e.target.value; viewList(v); var el = document.getElementById('q'); el.focus(); el.setSelectionRange(v.length, v.length); };
       document.getElementById('new').onclick = function () { openEditor(null); };
@@ -299,7 +300,7 @@ const boot = {
         var abEl = document.getElementById('ability'); if (abEl) { if (abEl.value) d.ability = abEl.value; else delete d.ability; }
         if (document.getElementById('checked').checked) d.checked = true; else delete d.checked;
         if (document.getElementById('hidden').checked) d.hidden = true; else delete d.hidden;
-        if (document.getElementById('own').checked) d.own = true; else delete d.own;
+        if (document.getElementById('own').checked) { d.own = true; if (!d.ownAt) { var nd = new Date(Date.now() - new Date().getTimezoneOffset() * 60000); d.ownAt = nd.toISOString().slice(0, 16); } } else { delete d.own; delete d.ownAt; }
         var al = document.getElementById('also').value.split(',').map(function (s) { return s.trim(); }).filter(Boolean); if (al.length) d.also = al; else delete d.also;
         Array.prototype.forEach.call(document.querySelectorAll('.cap'), function (c) { d.images[+c.getAttribute('data-k')].cap = c.value; });
       }
@@ -335,7 +336,7 @@ const boot = {
           var r = await gh('/contents/' + DIR + '/' + out.id + '.json', { method: 'PUT', body: body });
           cur.sha = r.content.sha; cur.isNew = false; cur.d = out;
           var ix = items.map(function (i) { return i.id; }).indexOf(out.id);
-          var row = { id: out.id, num: out.num, map: out.map, agent: out.agent, title: out.title, side: out.side, hidden: !!out.hidden, checked: !!out.checked, own: !!out.own };
+          var row = { id: out.id, num: out.num, map: out.map, agent: out.agent, title: out.title, side: out.side, hidden: !!out.hidden, checked: !!out.checked, own: !!out.own, ownAt: out.ownAt || '' };
           if (ix >= 0) items[ix] = row; else items.push(row);
           setMsg('Enregistré ✔ Le site se met à jour dans 1 à 2 minutes.');
         } catch (er) { setMsg('Échec : ' + er.message, true); }
