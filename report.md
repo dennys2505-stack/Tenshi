@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-30T22:52:04.308Z
+# Tâche « montage » — 2026-11-30T22:53:31.014Z
 
 - Dossier Drive : 45 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -46,14 +46,8 @@
   43. MedalTVValorant20261130201631989.mp4
   44. MedalTVValorant20261130201854204.mp4
   45. MedalTVValorant20261130202335644.mp4
-## Images pour le site
+## Vidéos en boucle pour le site
 
-- own-summit-fade-111-position.jpg (1577040849173217373, 18.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 123659 octets
-- own-summit-fade-111-visee.jpg (1577040849173217373, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 141949 octets
-- own-summit-fade-111-resultat.jpg (1577040849173217373, 27.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 146677 octets
-- own-summit-fade-109-position.jpg (1577041476951605261, 19.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 105533 octets
-- own-summit-fade-109-visee.jpg (1577041476951605261, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 119342 octets
-- own-summit-fade-109-resultat.jpg (1577041476951605261, 12 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 160189 octets
-- own-summit-fade-110-position.jpg (1577042802574106741, 19.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 145213 octets
-- own-summit-fade-110-visee.jpg (1577042802574106741, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 148208 octets
-- own-summit-fade-110-resultat.jpg (1577042802574106741, 28 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 177911 octets
+- summit-fade-111.mp4 (1577040849173217373, 24→28.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 579 Ko
+- summit-fade-109.mp4 (1577041476951605261, 24.25→28 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 461 Ko
+- summit-fade-110.mp4 (1577042802574106741, 24→26.3 + 26.8→29.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 547 Ko
