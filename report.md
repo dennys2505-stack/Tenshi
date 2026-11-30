@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-30T19:29:35.131Z
+# Tâche « montage » — 2026-11-30T19:31:17.405Z
 
 - Dossier Drive : 45 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -46,17 +46,9 @@
   43. MedalTVValorant20261130201631989.mp4
   44. MedalTVValorant20261130201854204.mp4
   45. MedalTVValorant20261130202335644.mp4
-## Images pour le site
+## Vidéos en boucle pour le site
 
-- own-summit-brim-66-position.jpg (1577029929638432882, 15 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 144461 octets
-- own-summit-brim-66-visee.jpg (1577029929638432882, 21 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 140774 octets
-- own-summit-brim-66-resultat.jpg (1577029929638432882, 27 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 171299 octets
-- own-summit-brim-68-position.jpg (1577030751226962082, 16.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 123875 octets
-- own-summit-brim-68-visee.jpg (1577030751226962082, 22 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 144136 octets
-- own-summit-brim-68-resultat.jpg (1577030751226962082, 27 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 160638 octets
-- own-summit-brim-232-position.jpg (1577034219568365579, 16 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 138155 octets
-- own-summit-brim-232-visee.jpg (1577034219568365579, 22 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 111689 octets
-- own-summit-brim-232-resultat.jpg (1577034219568365579, 28.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 179321 octets
-- own-summit-brim-228-position.jpg (1577036252828532951, 9 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 142819 octets
-- own-summit-brim-228-visee.jpg (1577036252828532951, 16.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 107526 octets
-- own-summit-brim-228-resultat.jpg (1577036252828532951, 25.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 158782 octets
+- summit-brim-66.mp4 (1577029929638432882, 20.5→22 + 23.5→27.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 337 Ko
+- summit-brim-68.mp4 (1577030751226962082, 21.5→23 + 24→27.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 352 Ko
+- summit-brim-232.mp4 (1577034219568365579, 21.8→23.3 + 25.5→29 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 227 Ko
+- summit-brim-228.mp4 (1577036252828532951, 16.5→18.5 + 22.5→26.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 383 Ko
