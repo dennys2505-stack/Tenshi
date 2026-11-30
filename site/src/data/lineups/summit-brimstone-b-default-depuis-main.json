@@ -10,19 +10,15 @@
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/cef866ef3dcbu.jpg",
-      "cap": "Position"
+      "src": "/img/lineups/own-summit-brim-228-position.jpg",
+      "cap": "Position : dans le coin de B Main"
     },
     {
-      "src": "/img/lineups/b33ada0029d9u.jpg",
-      "cap": "Repère de visée 1"
+      "src": "/img/lineups/own-summit-brim-228-visee.jpg",
+      "cap": "Repère : pointe de la flamme alignée sur la ligne"
     },
     {
-      "src": "/img/lineups/0c5064a02f34u.jpg",
-      "cap": "Repère de visée 2"
-    },
-    {
-      "src": "/img/lineups/f93c952765d0u.jpg",
+      "src": "/img/lineups/own-summit-brim-228-resultat.jpg",
       "cap": "Résultat"
     }
   ],
@@ -39,5 +35,10 @@
   "auto": true,
   "source": {
     "message": "1574046775751344180"
-  }
+  },
+  "own": true,
+  "ownAt": "2026-11-30T20:31",
+  "checked": true,
+  "loop": "/vid/summit-brim-228.mp4",
+  "impact": 7.0
 }

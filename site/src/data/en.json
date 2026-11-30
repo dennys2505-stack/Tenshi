@@ -174,7 +174,8 @@
     "shock dart anti plant A": "Anti-plant shock dart A",
     "B post plant default depuis main": "B default post-plant from Main",
     "A default depuis pocket": "A default from Pocket",
-    "A default depuis mid": "A default from Mid"
+    "A default depuis mid": "A default from Mid",
+    "Post plant B pour Main depuis Main": "B post-plant for Main from Main"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -305,6 +306,10 @@
     "Repère : bout gauche de la barre entre la molly et la smoke sur la pointe de la maison": "Aim: left end of the bar between the molly and smoke icons on the roof tip",
     "Position : dans le coin de Mid Top": "Position: in the corner at Mid Top",
     "Position : dans le coin de B Lobby": "Position: in the corner of B Lobby",
-    "Position : dans le coin près de A Tank": "Position: in the corner near A Tank"
+    "Position : dans le coin près de A Tank": "Position: in the corner near A Tank",
+    "Repère : pointe de la flamme alignée sur la ligne": "Aim: flame tip lined up on the line",
+    "Position : près du pilier dans A Main": "Position: by the pillar in A Main",
+    "Repère : la boule à droite de l’icône de smoke sur le coin de l’hexagone": "Aim: dot right of the smoke icon on the hexagon corner",
+    "Position : près de la porte dans B Tower": "Position: by the door in B Tower"
   }
 }
