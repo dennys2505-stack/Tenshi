@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-30T22:43:29.261Z
+# Tâche « montage » — 2026-11-30T22:47:33.378Z
 
 - Dossier Drive : 45 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -48,21 +48,21 @@
   45. MedalTVValorant20261130202335644.mp4
 ## Montage — étape 1 : récupération
 
-- Salon : #video-line-up-a-monter — 50 message(s) lus
-- Message 1577040849173217373 du 2026-11-30T19:17:18.445000+00:00
-- Consigne : equivalent de la #111 reveal pour retaque B depuis spawn summit point de repere viseur
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4) : 38.9 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
-- Montage horizontal : 17.1 s, 18.3 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 17.1 s, 17.7 Mo → out/montage/montage-vertical.mp4
+- Salon : #video-line-up-a-monter — 49 message(s) lus
+- Message 1577041476951605261 du 2026-11-30T19:19:48.119000+00:00
+- Consigne : equivalent de la #109  point de repere viseur defense B summit info rapide Main
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
+- Montage horizontal : 16.6 s, 18.0 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 16.6 s, 17.7 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
-- validé : #228 · Summit · Brimstone · B default post-plant · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-228-vertical.mp4
-- validé : #232 · Summit · Brimstone · B post-plant for Main · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-232-vertical.mp4
-- validé : #68 · Summit · Brimstone · B default post-plant · from B Tower (door closed) → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-68-vertical.mp4
-- validé : #66 · Summit · Brimstone · A default post-plant · from A Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-66-vertical.mp4
+- validé : #228 · Summit · Brimstone · B default post-plant · from B Main (déjà dans la release)
+- validé : #232 · Summit · Brimstone · B post-plant for Main · from B Main (déjà dans la release)
+- validé : #68 · Summit · Brimstone · B default post-plant · from B Tower (door closed) (déjà dans la release)
+- validé : #66 · Summit · Brimstone · A default post-plant · from A Main (déjà dans la release)
 - validé : #156 · Lotus · Fade · Fast B reveal · from A Link (déjà dans la release)
 - validé : #157 · Lotus · Fade · Fast A Main reveal · defense (déjà dans la release)
 - validé : #1 · Haven · Brimstone · B default post-plant · from Windows (déjà dans la release)
@@ -109,4 +109,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-49 line up(s) validée(s) sur 52 fil(s).
+49 line up(s) validée(s) sur 53 fil(s).
