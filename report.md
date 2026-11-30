@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-30T22:50:48.501Z
+# Tâche « montage » — 2026-11-30T22:52:04.308Z
 
 - Dossier Drive : 45 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -46,67 +46,14 @@
   43. MedalTVValorant20261130201631989.mp4
   44. MedalTVValorant20261130201854204.mp4
   45. MedalTVValorant20261130202335644.mp4
-## Montage — étape 1 : récupération
+## Images pour le site
 
-- Salon : #video-line-up-a-monter — 48 message(s) lus
-- Message 1577042802574106741 du 2026-11-30T19:25:04.172000+00:00
-- Consigne : equivalent de la #110 reveal attaque B depuis Main reveal site summit ( sauter + courir ) point de repere le viseur
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
-- Montage horizontal : 17.1 s, 18.0 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 17.1 s, 17.3 Mo → out/montage/montage-vertical.mp4
-- Envoi montage-horizontal.mp4 dans le fil : 200 ✅
-- Envoi montage-vertical.mp4 dans le fil : 200 ✅
-- 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
-## Line ups validées (✅)
-
-- validé : #228 · Summit · Brimstone · B default post-plant · from B Main (déjà dans la release)
-- validé : #232 · Summit · Brimstone · B post-plant for Main · from B Main (déjà dans la release)
-- validé : #68 · Summit · Brimstone · B default post-plant · from B Tower (door closed) (déjà dans la release)
-- validé : #66 · Summit · Brimstone · A default post-plant · from A Main (déjà dans la release)
-- validé : #156 · Lotus · Fade · Fast B reveal · from A Link (déjà dans la release)
-- validé : #157 · Lotus · Fade · Fast A Main reveal · defense (déjà dans la release)
-- validé : #1 · Haven · Brimstone · B default post-plant · from Windows (déjà dans la release)
-- validé : #219 · Haven · Brimstone · A default (left side) post-plant · from A Main (déjà dans la release)
-- validé : #209 · Corrode · Gekko · B default post-plant · from B Main (also KAY/O, Deadlock, Killjoy) (déjà dans la release)
-- validé : #40 · Abyss · Sova · B site reveal · from B Main (attack) (déjà dans la release)
-- validé : #38 · Abyss · Sova · A site reveal · from A Main (attack) (déjà dans la release)
-- validé : #41 · Abyss · Sova · B shock dart post-plant (plant for Long) · from B Main (déjà dans la release)
-- validé : #32 · Abyss · Brimstone · B default post-plant · from the B Main box (déjà dans la release)
-- validé : #35 · Abyss · Brimstone · B default post-plant · from under B Nest (déjà dans la release)
-- validé : #33 · Abyss · Brimstone · A default post-plant · from A Main (déjà dans la release)
-- validé : #39 · Abyss · Sova · A bridge post-plant (2 shock darts) · from A Main (déjà dans la release)
-- validé : #72 · Corrode · Brimstone · A default post-plant · from Mid (déjà dans la release)
-- validé : #71 · Corrode · Brimstone · B default post-plant · from B Main (déjà dans la release)
-- validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket (déjà dans la release)
-- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) (déjà dans la release)
-- validé : #132 · Corrode · Sova · B site reveal · from B Main (attack) (déjà dans la release)
-- validé : #92 · Lotus · Brimstone · C molly (for dune) · from C Main (déjà dans la release)
-- validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
-- validé : #4 · Bind · Brimstone (déjà dans la release)
-- validé : #5 · Bind · Brimstone (déjà dans la release)
-- validé : #152 · Lotus · Fade · A Door reveal · defense (déjà dans la release)
-- validé : #90 · Lotus · Brimstone · B under post-plant · from B Main (déjà dans la release)
-- validé : #64 · Lotus · Brimstone · C default post-plant · from C Main (déjà dans la release)
-- validé : #65 · Lotus · Brimstone · A default post-plant · from A Door (déjà dans la release)
-- validé : #63 · Lotus · Brimstone · A default fast post-plant · from the breakable door (déjà dans la release)
-- validé : #158 · Lotus · Fade · C Main reveal · from B Site (defense) (déjà dans la release)
-- validé : #227 · Haven · Sova · C Long reveal · from C Site (defense) (déjà dans la release)
-- validé : #144 · Haven · Sova · Fast A Main reveal · from A Site (defense) (déjà dans la release)
-- validé : #88 · Haven · Brimstone · C default post-plant · from C Long (déjà dans la release)
-- validé : #2 · Haven · Brimstone · C Long post-plant · from C Long (déjà dans la release)
-- validé : #86 · Haven · Brimstone · A default post-plant · from A Main (box) (déjà dans la release)
-- validé : #87 · Haven · Brimstone · C retake molly for Cubby · from C Site (defense) (déjà dans la release)
-- validé : #56 · Haven · Phoenix · Cubby molly · from C Long (attack) (déjà dans la release)
-- validé : #89 · Haven · Brimstone · B default post-plant · from Attacker Spawn (déjà dans la release)
-- validé : #62 · Haven · Brimstone · A Short post-plant · from A Long (déjà dans la release)
-- validé : #30 · Sunset · Brimstone · A default post-plant · from Elbow (déjà dans la release)
-- validé : #69 · Sunset · Brimstone · A open post-plant · from CT (déjà dans la release)
-- validé : #29 · Sunset · Brimstone · B default post-plant · from Spawn (déjà dans la release)
-- validé : #31 · Sunset · Brimstone · B default post-plant · from Mid (déjà dans la release)
-- validé : #203 · Haven · Waylay · Garage push nade · defense (déjà dans la release)
-- validé : #202 · Haven · Waylay · C box nade · from Cubby (déjà dans la release)
-- validé : #54 · Haven · Phoenix · Invisible Blaze for Heaven · from A Site (attack) (déjà dans la release)
-- validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
-- validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
-
-49 line up(s) validée(s) sur 54 fil(s).
+- own-summit-fade-111-position.jpg (1577040849173217373, 18.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 123659 octets
+- own-summit-fade-111-visee.jpg (1577040849173217373, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 141949 octets
+- own-summit-fade-111-resultat.jpg (1577040849173217373, 27.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201631989.mp4)) : 146677 octets
+- own-summit-fade-109-position.jpg (1577041476951605261, 19.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 105533 octets
+- own-summit-fade-109-visee.jpg (1577041476951605261, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 119342 octets
+- own-summit-fade-109-resultat.jpg (1577041476951605261, 12 s, dossier Drive, clip le plus proche (MedalTVValorant20261130201854204.mp4)) : 160189 octets
+- own-summit-fade-110-position.jpg (1577042802574106741, 19.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 145213 octets
+- own-summit-fade-110-visee.jpg (1577042802574106741, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 148208 octets
+- own-summit-fade-110-resultat.jpg (1577042802574106741, 28 s, dossier Drive, clip le plus proche (MedalTVValorant20261130202335644.mp4)) : 177911 octets
