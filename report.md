@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-11-30T19:09:58.483Z
+# Tâche « montage » — 2026-11-30T19:14:48.573Z
 
 - Dossier Drive : 42 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -43,89 +43,63 @@
   40. MedalTVValorant20261130193547950.mp4
   41. MedalTVValorant20261130194917440.mp4
   42. MedalTVValorant20261130195740666.mp4
-## Images pour le site
+## Montage — étape 1 : récupération
 
-- x-2882-12.50.jpg (1577029929638432882, 12.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 123595 octets
-- x-2882-13.00.jpg (1577029929638432882, 13 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 137154 octets
-- x-2882-13.50.jpg (1577029929638432882, 13.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 132660 octets
-- x-2882-14.00.jpg (1577029929638432882, 14 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 138060 octets
-- x-2882-14.50.jpg (1577029929638432882, 14.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 147350 octets
-- x-2882-15.00.jpg (1577029929638432882, 15 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 144461 octets
-- x-2882-15.50.jpg (1577029929638432882, 15.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 129738 octets
-- x-2882-16.00.jpg (1577029929638432882, 16 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 132774 octets
-- x-2882-20.00.jpg (1577029929638432882, 20 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 141866 octets
-- x-2882-20.25.jpg (1577029929638432882, 20.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 141743 octets
-- x-2882-20.50.jpg (1577029929638432882, 20.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 142199 octets
-- x-2882-20.75.jpg (1577029929638432882, 20.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 141738 octets
-- x-2882-21.00.jpg (1577029929638432882, 21 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 139175 octets
-- x-2882-21.25.jpg (1577029929638432882, 21.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 141794 octets
-- x-2882-24.00.jpg (1577029929638432882, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 149822 octets
-- x-2882-24.25.jpg (1577029929638432882, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 158607 octets
-- x-2882-24.50.jpg (1577029929638432882, 24.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 160384 octets
-- x-2882-24.75.jpg (1577029929638432882, 24.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 168611 octets
-- x-2882-25.00.jpg (1577029929638432882, 25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 168924 octets
-- x-2882-25.25.jpg (1577029929638432882, 25.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 170091 octets
-- x-2882-25.50.jpg (1577029929638432882, 25.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4)) : 167664 octets
-- x-2082-12.50.jpg (1577030751226962082, 12.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 138319 octets
-- x-2082-13.00.jpg (1577030751226962082, 13 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 142385 octets
-- x-2082-13.50.jpg (1577030751226962082, 13.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 121276 octets
-- x-2082-14.00.jpg (1577030751226962082, 14 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 121904 octets
-- x-2082-14.50.jpg (1577030751226962082, 14.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 122972 octets
-- x-2082-15.00.jpg (1577030751226962082, 15 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 123017 octets
-- x-2082-15.50.jpg (1577030751226962082, 15.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 124598 octets
-- x-2082-16.00.jpg (1577030751226962082, 16 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 122598 octets
-- x-2082-16.50.jpg (1577030751226962082, 16.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 123875 octets
-- x-2082-17.00.jpg (1577030751226962082, 17 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 96260 octets
-- x-2082-21.00.jpg (1577030751226962082, 21 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 143554 octets
-- x-2082-21.25.jpg (1577030751226962082, 21.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 144211 octets
-- x-2082-21.50.jpg (1577030751226962082, 21.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 143636 octets
-- x-2082-21.75.jpg (1577030751226962082, 21.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 142912 octets
-- x-2082-22.00.jpg (1577030751226962082, 22 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 142470 octets
-- x-2082-22.25.jpg (1577030751226962082, 22.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 135499 octets
-- x-2082-24.00.jpg (1577030751226962082, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 154203 octets
-- x-2082-24.25.jpg (1577030751226962082, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 144918 octets
-- x-2082-24.50.jpg (1577030751226962082, 24.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 140557 octets
-- x-2082-24.75.jpg (1577030751226962082, 24.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 149988 octets
-- x-2082-25.00.jpg (1577030751226962082, 25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 158394 octets
-- x-2082-25.25.jpg (1577030751226962082, 25.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 155350 octets
-- x-2082-25.50.jpg (1577030751226962082, 25.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130193547950.mp4)) : 161643 octets
-- x-5579-14.00.jpg (1577034219568365579, 14 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 99861 octets
-- x-5579-14.50.jpg (1577034219568365579, 14.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 98614 octets
-- x-5579-15.00.jpg (1577034219568365579, 15 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 129025 octets
-- x-5579-15.50.jpg (1577034219568365579, 15.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 143904 octets
-- x-5579-16.00.jpg (1577034219568365579, 16 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 138155 octets
-- x-5579-16.50.jpg (1577034219568365579, 16.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 117361 octets
-- x-5579-21.50.jpg (1577034219568365579, 21.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 110959 octets
-- x-5579-21.75.jpg (1577034219568365579, 21.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 111779 octets
-- x-5579-22.00.jpg (1577034219568365579, 22 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 110894 octets
-- x-5579-22.25.jpg (1577034219568365579, 22.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 110643 octets
-- x-5579-22.50.jpg (1577034219568365579, 22.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 108173 octets
-- x-5579-22.75.jpg (1577034219568365579, 22.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 109756 octets
-- x-5579-25.75.jpg (1577034219568365579, 25.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 170348 octets
-- x-5579-26.00.jpg (1577034219568365579, 26 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 172387 octets
-- x-5579-26.25.jpg (1577034219568365579, 26.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 174550 octets
-- x-5579-26.50.jpg (1577034219568365579, 26.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 177276 octets
-- x-5579-26.75.jpg (1577034219568365579, 26.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 174750 octets
-- x-5579-27.00.jpg (1577034219568365579, 27 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 177507 octets
-- x-5579-27.25.jpg (1577034219568365579, 27.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130194917440.mp4)) : 179166 octets
-- x-2951-06.50.jpg (1577036252828532951, 6.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 132246 octets
-- x-2951-07.00.jpg (1577036252828532951, 7 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 130820 octets
-- x-2951-07.50.jpg (1577036252828532951, 7.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 147048 octets
-- x-2951-08.00.jpg (1577036252828532951, 8 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 134887 octets
-- x-2951-08.50.jpg (1577036252828532951, 8.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 145497 octets
-- x-2951-09.00.jpg (1577036252828532951, 9 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 142819 octets
-- x-2951-09.50.jpg (1577036252828532951, 9.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 133653 octets
-- x-2951-10.00.jpg (1577036252828532951, 10 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 113042 octets
-- x-2951-16.00.jpg (1577036252828532951, 16 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 106694 octets
-- x-2951-16.25.jpg (1577036252828532951, 16.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 106491 octets
-- x-2951-16.50.jpg (1577036252828532951, 16.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 106414 octets
-- x-2951-16.75.jpg (1577036252828532951, 16.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 106371 octets
-- x-2951-17.00.jpg (1577036252828532951, 17 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 106064 octets
-- x-2951-17.25.jpg (1577036252828532951, 17.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 106218 octets
-- x-2951-23.00.jpg (1577036252828532951, 23 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 155035 octets
-- x-2951-23.25.jpg (1577036252828532951, 23.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 156892 octets
-- x-2951-23.50.jpg (1577036252828532951, 23.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 156725 octets
-- x-2951-23.75.jpg (1577036252828532951, 23.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 152667 octets
-- x-2951-24.00.jpg (1577036252828532951, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 147916 octets
-- x-2951-24.25.jpg (1577036252828532951, 24.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 151632 octets
-- x-2951-24.50.jpg (1577036252828532951, 24.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261130195740666.mp4)) : 154681 octets
+- Salon : #video-line-up-a-monter — 51 message(s) lus
+- Message 1577029929638432882 du 2026-11-30T18:33:55.025000+00:00
+- Consigne : EQUIVALENT DE LA #66 post plant A default summit depuis main , point de repere viseur
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261130193257775.mp4) : 39.6 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
+- Montage horizontal : 23.1 s, 17.8 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 23.1 s, 17.4 Mo → out/montage/montage-vertical.mp4
+- Envoi montage-horizontal.mp4 dans le fil : 200 ✅
+- Envoi montage-vertical.mp4 dans le fil : 200 ✅
+- 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
+## Line ups validées (✅)
+
+- validé : #156 · Lotus · Fade · Fast B reveal · from A Link (déjà dans la release)
+- validé : #157 · Lotus · Fade · Fast A Main reveal · defense (déjà dans la release)
+- validé : #1 · Haven · Brimstone · B default post-plant · from Windows (déjà dans la release)
+- validé : #219 · Haven · Brimstone · A default (left side) post-plant · from A Main (déjà dans la release)
+- validé : #209 · Corrode · Gekko · B default post-plant · from B Main (also KAY/O, Deadlock, Killjoy) (déjà dans la release)
+- validé : #40 · Abyss · Sova · B site reveal · from B Main (attack) (déjà dans la release)
+- validé : #38 · Abyss · Sova · A site reveal · from A Main (attack) (déjà dans la release)
+- validé : #41 · Abyss · Sova · B shock dart post-plant (plant for Long) · from B Main (déjà dans la release)
+- validé : #32 · Abyss · Brimstone · B default post-plant · from the B Main box (déjà dans la release)
+- validé : #35 · Abyss · Brimstone · B default post-plant · from under B Nest (déjà dans la release)
+- validé : #33 · Abyss · Brimstone · A default post-plant · from A Main (déjà dans la release)
+- validé : #39 · Abyss · Sova · A bridge post-plant (2 shock darts) · from A Main (déjà dans la release)
+- validé : #72 · Corrode · Brimstone · A default post-plant · from Mid (déjà dans la release)
+- validé : #71 · Corrode · Brimstone · B default post-plant · from B Main (déjà dans la release)
+- validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket (déjà dans la release)
+- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) (déjà dans la release)
+- validé : #132 · Corrode · Sova · B site reveal · from B Main (attack) (déjà dans la release)
+- validé : #92 · Lotus · Brimstone · C molly (for dune) · from C Main (déjà dans la release)
+- validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
+- validé : #4 · Bind · Brimstone (déjà dans la release)
+- validé : #5 · Bind · Brimstone (déjà dans la release)
+- validé : #152 · Lotus · Fade · A Door reveal · defense (déjà dans la release)
+- validé : #90 · Lotus · Brimstone · B under post-plant · from B Main (déjà dans la release)
+- validé : #64 · Lotus · Brimstone · C default post-plant · from C Main (déjà dans la release)
+- validé : #65 · Lotus · Brimstone · A default post-plant · from A Door (déjà dans la release)
+- validé : #63 · Lotus · Brimstone · A default fast post-plant · from the breakable door (déjà dans la release)
+- validé : #158 · Lotus · Fade · C Main reveal · from B Site (defense) (déjà dans la release)
+- validé : #227 · Haven · Sova · C Long reveal · from C Site (defense) (déjà dans la release)
+- validé : #144 · Haven · Sova · Fast A Main reveal · from A Site (defense) (déjà dans la release)
+- validé : #88 · Haven · Brimstone · C default post-plant · from C Long (déjà dans la release)
+- validé : #2 · Haven · Brimstone · C Long post-plant · from C Long (déjà dans la release)
+- validé : #86 · Haven · Brimstone · A default post-plant · from A Main (box) (déjà dans la release)
+- validé : #87 · Haven · Brimstone · C retake molly for Cubby · from C Site (defense) (déjà dans la release)
+- validé : #56 · Haven · Phoenix · Cubby molly · from C Long (attack) (déjà dans la release)
+- validé : #89 · Haven · Brimstone · B default post-plant · from Attacker Spawn (déjà dans la release)
+- validé : #62 · Haven · Brimstone · A Short post-plant · from A Long (déjà dans la release)
+- validé : #30 · Sunset · Brimstone · A default post-plant · from Elbow (déjà dans la release)
+- validé : #69 · Sunset · Brimstone · A open post-plant · from CT (déjà dans la release)
+- validé : #29 · Sunset · Brimstone · B default post-plant · from Spawn (déjà dans la release)
+- validé : #31 · Sunset · Brimstone · B default post-plant · from Mid (déjà dans la release)
+- validé : #203 · Haven · Waylay · Garage push nade · defense (déjà dans la release)
+- validé : #202 · Haven · Waylay · C box nade · from Cubby (déjà dans la release)
+- validé : #54 · Haven · Phoenix · Invisible Blaze for Heaven · from A Site (attack) (déjà dans la release)
+- validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
+- validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
+
+45 line up(s) validée(s) sur 48 fil(s).
