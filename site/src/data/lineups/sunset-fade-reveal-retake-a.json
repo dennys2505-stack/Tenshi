@@ -1,0 +1,23 @@
+{
+  "id": "sunset-fade-reveal-retake-a",
+  "num": 237,
+  "map": "Sunset",
+  "agent": "Fade",
+  "side": "Défense",
+  "site": "A",
+  "title": "Reveal retake A",
+  "notes": [],
+  "reveal": true,
+  "images": [],
+  "from": null,
+  "to": [
+    0.814,
+    0.386
+  ],
+  "video": "https://www.instagram.com/reel/Df3hv4otgXN/?jplx=OXBqenlsNTFldDRx",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1574960699594121271"
+  }
+}

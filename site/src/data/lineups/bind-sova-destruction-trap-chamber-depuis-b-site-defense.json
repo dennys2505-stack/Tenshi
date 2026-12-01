@@ -1,0 +1,28 @@
+{
+  "id": "bind-sova-destruction-trap-chamber-depuis-b-site-defense",
+  "num": 234,
+  "map": "Bind",
+  "agent": "Sova",
+  "side": "Défense",
+  "site": "B",
+  "title": "Destruction trap chamber depuis B site ( défense)",
+  "notes": [],
+  "reveal": false,
+  "images": [
+    {
+      "src": "/img/lineups/e34e48afdc7b.jpg",
+      "cap": ""
+    }
+  ],
+  "from": [
+    0.292,
+    0.281
+  ],
+  "to": null,
+  "video": "https://x.com/ProLineups/status/2124919106893656176?a=JsYVZw9-7xwrasHjJAQ&s=19",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1574750243860381726"
+  }
+}

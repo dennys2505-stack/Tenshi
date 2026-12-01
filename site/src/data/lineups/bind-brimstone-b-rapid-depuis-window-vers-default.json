@@ -1,0 +1,26 @@
+{
+  "id": "bind-brimstone-b-rapid-depuis-window-vers-default",
+  "num": 233,
+  "map": "Bind",
+  "agent": "Brimstone",
+  "side": "Attaque",
+  "site": "B",
+  "title": "B rapid depuis window vers default",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": [
+    0.335,
+    0.429
+  ],
+  "to": [
+    0.27,
+    0.306
+  ],
+  "video": "https://www.instagram.com/reel/DetkaYpv2hI/?dmpr=MTg4cW1rbGUxN2dvcw==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1575779186356789358"
+  }
+}
