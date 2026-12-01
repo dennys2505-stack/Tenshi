@@ -10,7 +10,24 @@
     "Fonction aussi pour kayo, killjoye et deadlock"
   ],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/ce4c39763401.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/62783cef8d54.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/3fcedeb91b2c.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/65f96e0c77a0.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.743,
     0.493

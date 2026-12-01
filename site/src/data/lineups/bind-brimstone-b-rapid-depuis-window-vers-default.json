@@ -8,7 +8,24 @@
   "title": "B rapid depuis window vers default",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/65c6d9ff360d.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/26cefa3066c9.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/e660751798d8.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/08948a71c617.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.335,
     0.429

@@ -8,7 +8,24 @@
   "title": "Reveal retake A",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/5997ebb1dc2d.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/71ae35fafa95.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/1128ca937dc0.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/a0f7915df689.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.814,

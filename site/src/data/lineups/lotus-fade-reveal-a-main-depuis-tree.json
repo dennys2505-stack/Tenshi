@@ -8,7 +8,24 @@
   "title": "Reveal A main depuis tree",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/28b15791528b.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/126fdaac6f96.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/05275c9ffd67.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/a6c39b4b23a8.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.871,
     0.466
