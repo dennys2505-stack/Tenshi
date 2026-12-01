@@ -7,25 +7,21 @@
   "site": "A",
   "title": "Post plant A open depuis Main",
   "notes": [
-    "Fonction aussi pour kayo, killjoye et deadlock"
+    "Marche aussi pour KAY/O, Killjoy et Deadlock."
   ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/ce4c39763401.jpg",
-      "cap": ""
+      "src": "/img/lineups/ce4c39763401u.jpg",
+      "cap": "Position"
     },
     {
       "src": "/img/lineups/62783cef8d54.jpg",
-      "cap": ""
+      "cap": "Visée (repère 25 m)"
     },
     {
-      "src": "/img/lineups/3fcedeb91b2c.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/65f96e0c77a0.jpg",
-      "cap": ""
+      "src": "/img/lineups/65f96e0c77a0u.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [

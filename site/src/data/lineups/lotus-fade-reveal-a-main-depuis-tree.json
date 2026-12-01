@@ -3,27 +3,26 @@
   "num": 235,
   "map": "Lotus",
   "agent": "Fade",
-  "side": "À classer",
+  "side": "Défense",
   "site": "A",
   "title": "Reveal A main depuis tree",
-  "notes": [],
+  "notes": [
+    "Viser le point indiqué sur l'arbre (A Tree).",
+    "Lancer normal (pas de lancer court)."
+  ],
   "reveal": true,
   "images": [
     {
       "src": "/img/lineups/28b15791528b.jpg",
-      "cap": ""
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/126fdaac6f96.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/05275c9ffd67.jpg",
-      "cap": ""
+      "src": "/img/lineups/126fdaac6f96u.jpg",
+      "cap": "Visée (point sur l'arbre)"
     },
     {
       "src": "/img/lineups/a6c39b4b23a8.jpg",
-      "cap": ""
+      "cap": "Résultat"
     }
   ],
   "from": [

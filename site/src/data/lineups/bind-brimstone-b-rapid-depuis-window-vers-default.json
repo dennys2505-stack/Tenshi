@@ -6,24 +6,23 @@
   "side": "Attaque",
   "site": "B",
   "title": "B rapid depuis window vers default",
-  "notes": [],
+  "notes": [
+    "Se placer contre le vase de B Window (repère « B Window 3 m »).",
+    "Viser le point entouré au plafond."
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/65c6d9ff360d.jpg",
-      "cap": ""
+      "src": "/img/lineups/e660751798d8u.jpg",
+      "cap": "Position : contre le vase à B Window"
     },
     {
-      "src": "/img/lineups/26cefa3066c9.jpg",
-      "cap": ""
+      "src": "/img/lineups/08948a71c617u.jpg",
+      "cap": "Visée"
     },
     {
-      "src": "/img/lineups/e660751798d8.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/08948a71c617.jpg",
-      "cap": ""
+      "src": "/img/lineups/26cefa3066c9u.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
