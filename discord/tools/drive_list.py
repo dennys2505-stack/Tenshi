@@ -31,9 +31,12 @@ def embedded(fid, path='', depth=0, seen=None):
             out += embedded(eid, f'{path}{name}/', depth + 1, seen)
         elif name.lower().endswith(EXT):
             out.append({'id': eid, 'name': name, 'folder': path.rstrip('/')})
+        else:
+            OTHERS.append(f'{path}{name}')
     return out
 
 
+OTHERS = []
 files = []
 used_gdown = False
 try:
@@ -50,5 +53,5 @@ if not files:
     if not files:
         msg = re.sub(r'[\w-]{25,}', '<id>', buf.getvalue())[-600:]
         print(msg.replace('\n', ' | '), file=sys.stderr)
-print(f'{len(files)} fichier(s), méthode : ' + ('vue embarquée' if not used_gdown else 'gdown (50 max)'), file=sys.stderr)
+print((f'autres fichiers (ni vidéo ni musique) : {OTHERS[:20]} ; ' if OTHERS else '') + f'{len(files)} fichier(s), méthode : ' + ('vue embarquée' if not used_gdown else 'gdown (50 max)'), file=sys.stderr)
 print(json.dumps(files, ensure_ascii=False))
