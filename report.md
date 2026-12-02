@@ -1,6 +1,6 @@
-# Tâche « montage » — 2026-12-02T20:15:32.002Z
+# Tâche « montage » — 2026-12-02T20:18:56.485Z
 
-- Dossier Drive : 49 vidéo(s)
+- Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
   2. MedalTVValorant20261125015306089.mp4
   3. MedalTVValorant20261125015950046.mp4
@@ -50,8 +50,60 @@
   47. MedalTVValorant20261202210239639.mp4
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
-## Planches
+  50. MedalTVValorant20261202211607252.mp4
+## Images pour le site
 
-- 1577776279976157386 : dossier Drive, clip le plus proche (MedalTVValorant20261202205829434.mp4)
-- 1577778740560142389 : dossier Drive, clip le plus proche (MedalTVValorant20261202210918978.mp4)
-- 1577779008207196261 : dossier Drive, clip le plus proche (MedalTVValorant20261202210239639.mp4)
+- x-5829-12.00.jpg (1577776279976157386, 12 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 119799 octets
+- x-5829-12.50.jpg (1577776279976157386, 12.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 107871 octets
+- x-5829-13.00.jpg (1577776279976157386, 13 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 130196 octets
+- x-5829-13.50.jpg (1577776279976157386, 13.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 121676 octets
+- x-5829-14.00.jpg (1577776279976157386, 14 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 130686 octets
+- x-5829-14.50.jpg (1577776279976157386, 14.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 131333 octets
+- x-5829-15.00.jpg (1577776279976157386, 15 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 118698 octets
+- x-5829-15.50.jpg (1577776279976157386, 15.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 105261 octets
+- x-5829-16.00.jpg (1577776279976157386, 16 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 74551 octets
+- x-5829-16.50.jpg (1577776279976157386, 16.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 88222 octets
+- x-5829-17.00.jpg (1577776279976157386, 17 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 113173 octets
+- x-5829-20.50.jpg (1577776279976157386, 20.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 147968 octets
+- x-5829-20.75.jpg (1577776279976157386, 20.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 148653 octets
+- x-5829-21.00.jpg (1577776279976157386, 21 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 151206 octets
+- x-5829-21.25.jpg (1577776279976157386, 21.25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 127203 octets
+- x-5829-21.50.jpg (1577776279976157386, 21.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 130672 octets
+- x-5829-21.75.jpg (1577776279976157386, 21.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 137344 octets
+- x-5829-22.00.jpg (1577776279976157386, 22 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 151435 octets
+- x-5829-24.50.jpg (1577776279976157386, 24.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 170641 octets
+- x-5829-24.75.jpg (1577776279976157386, 24.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 172333 octets
+- x-5829-25.00.jpg (1577776279976157386, 25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 174118 octets
+- x-5829-25.25.jpg (1577776279976157386, 25.25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 178652 octets
+- x-5829-25.50.jpg (1577776279976157386, 25.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 186817 octets
+- x-5829-25.75.jpg (1577776279976157386, 25.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188700 octets
+- x-5829-26.00.jpg (1577776279976157386, 26 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 187515 octets
+- x-5829-26.25.jpg (1577776279976157386, 26.25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188790 octets
+- x-5829-26.50.jpg (1577776279976157386, 26.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188976 octets
+- x-5829-07.00.jpg (1577776279976157386, 7 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 171070 octets
+- x-0239-15.00.jpg (1577778740560142389, 15 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 123901 octets
+- x-0239-15.50.jpg (1577778740560142389, 15.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 122102 octets
+- x-0239-16.00.jpg (1577778740560142389, 16 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 118070 octets
+- x-0239-16.50.jpg (1577778740560142389, 16.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 130305 octets
+- x-0239-17.00.jpg (1577778740560142389, 17 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 129703 octets
+- x-0239-17.50.jpg (1577778740560142389, 17.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 121822 octets
+- x-0239-18.00.jpg (1577778740560142389, 18 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 110900 octets
+- x-0239-20.50.jpg (1577778740560142389, 20.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 154297 octets
+- x-0239-20.75.jpg (1577778740560142389, 20.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 158679 octets
+- x-0239-21.00.jpg (1577778740560142389, 21 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 155939 octets
+- x-0239-21.25.jpg (1577778740560142389, 21.25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 156339 octets
+- x-0239-21.50.jpg (1577778740560142389, 21.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 160264 octets
+- x-0239-21.75.jpg (1577778740560142389, 21.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 126664 octets
+- x-0239-22.00.jpg (1577778740560142389, 22 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 133889 octets
+- x-0239-23.50.jpg (1577778740560142389, 23.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 153758 octets
+- x-0239-23.75.jpg (1577778740560142389, 23.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 136186 octets
+- x-0239-24.00.jpg (1577778740560142389, 24 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 152477 octets
+- x-0239-24.25.jpg (1577778740560142389, 24.25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 162738 octets
+- x-0239-24.50.jpg (1577778740560142389, 24.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 161959 octets
+- x-0239-24.75.jpg (1577778740560142389, 24.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 171732 octets
+- x-0239-25.00.jpg (1577778740560142389, 25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 183984 octets
+- x-0239-25.25.jpg (1577778740560142389, 25.25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 185423 octets
+- x-0239-25.50.jpg (1577778740560142389, 25.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 181316 octets
+- x-0239-25.75.jpg (1577778740560142389, 25.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 180094 octets
+- x-0239-26.00.jpg (1577778740560142389, 26 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 187968 octets
+- x-0239-08.00.jpg (1577778740560142389, 8 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 172447 octets
