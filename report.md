@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T20:29:19.372Z
+# Tâche « montage » — 2026-12-02T20:31:01.464Z
 
 - Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -51,11 +51,7 @@
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
   50. MedalTVValorant20261202211607252.mp4
-## Images pour le site
+## Vidéos en boucle pour le site
 
-- own-bind-kayo-14-position.jpg (1577776279976157386, 13.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 121676 octets
-- own-bind-kayo-14-visee.jpg (1577776279976157386, 21 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 153190 octets
-- own-bind-kayo-14-resultat.jpg (1577776279976157386, 26.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188976 octets
-- own-bind-kayo-12-position.jpg (1577778740560142389, 17.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 121822 octets
-- own-bind-kayo-12-visee.jpg (1577778740560142389, 21.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 162886 octets
-- own-bind-kayo-12-resultat.jpg (1577778740560142389, 27 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 186602 octets
+- bind-kayo-14.mp4 (1577776279976157386, 20.5→22.5 + 24.3→27.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 410 Ko
+- bind-kayo-12.mp4 (1577778740560142389, 21→23 + 24.5→28 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 401 Ko
