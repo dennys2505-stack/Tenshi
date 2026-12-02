@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T20:23:51.279Z
+# Tâche « montage » — 2026-12-02T20:27:05.310Z
 
 - Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -54,19 +54,19 @@
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 49 message(s) lus
-- Message 1577776279976157386 du 2026-12-02T19:59:38.812000+00:00
-- Consigne : equivalent #14 post plant A default avec kayo depuis main sur bind , point de viser le viseur (fonctionne pour kj et gekko )
-- Téléchargé via dossier Drive (MedalTVValorant20261202205829434.mp4) : 39.4 Mo, 1920×1080, 5000000/83333 ips, 30.3 s
-- Montage horizontal : 22.6 s, 17.5 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 22.6 s, 17.1 Mo → out/montage/montage-vertical.mp4
+- Message 1577778740560142389 du 2026-12-02T20:09:25.461000+00:00
+- Consigne : equivalent #12 post plant A depuis lobby vers plant pour bath , fonctionne aussi pour kj et gekko , point de repere viseur
+- Téléchargé via dossier Drive (MedalTVValorant20261202210239639.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.1 s
+- Montage horizontal : 20.1 s, 17.7 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 20.1 s, 17.3 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
-- validé : #110 · Summit · Fade · B site reveal (attack) · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-110-vertical.mp4
-- validé : #109 · Summit · Fade · B fast info (defense) · towards B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-109-vertical.mp4
-- validé : #111 · Summit · Fade · B retake reveal · from spawn → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-111-vertical.mp4
+- validé : #110 · Summit · Fade · B site reveal (attack) · from B Main (déjà dans la release)
+- validé : #109 · Summit · Fade · B fast info (defense) · towards B Main (déjà dans la release)
+- validé : #111 · Summit · Fade · B retake reveal · from spawn (déjà dans la release)
 - validé : #66 · Summit · Brimstone · A default post-plant · from A Main (déjà dans la release)
 - validé : #68 · Summit · Brimstone · B default post-plant · from B Tower (door closed) (déjà dans la release)
 - validé : #232 · Summit · Brimstone · B post-plant for Main · from B Main (déjà dans la release)
@@ -117,4 +117,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-52 line up(s) validée(s) sur 55 fil(s).
+52 line up(s) validée(s) sur 56 fil(s).
