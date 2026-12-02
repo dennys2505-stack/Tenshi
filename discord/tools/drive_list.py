@@ -35,11 +35,13 @@ def embedded(fid, path='', depth=0, seen=None):
 
 
 files = []
+used_gdown = False
 try:
     files = embedded(folder_id(url))
 except Exception as e:  # noqa: BLE001
-    print(f'vue embarquée illisible : {type(e).__name__}', file=sys.stderr)
+    print(f'vue embarquée illisible : {type(e).__name__} {str(e)[:150]}', file=sys.stderr)
 if not files:
+    used_gdown = True
     import gdown
     buf = io.StringIO()
     with contextlib.redirect_stdout(buf), contextlib.redirect_stderr(buf):
@@ -48,4 +50,5 @@ if not files:
     if not files:
         msg = re.sub(r'[\w-]{25,}', '<id>', buf.getvalue())[-600:]
         print(msg.replace('\n', ' | '), file=sys.stderr)
+print(f'{len(files)} fichier(s), méthode : ' + ('vue embarquée' if not used_gdown else 'gdown (50 max)'), file=sys.stderr)
 print(json.dumps(files, ensure_ascii=False))

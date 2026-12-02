@@ -110,12 +110,42 @@ export default async function montage({ log, rep, job }) {
       const ls = await run('python3', [new URL('../tools/drive_list.py', import.meta.url).pathname], { timeout: 120_000, maxBuffer: 1 << 24 });
       driveFiles = JSON.parse(ls.stdout.trim().split('\n').pop() || '[]').sort((a, b) => a.name.localeCompare(b.name));
       rep(`- Dossier Drive : ${driveFiles.length} fichier(s) (vidéos + musiques)`);
-      if (!driveFiles.length && ls.stderr) rep(`  (détail : ${ls.stderr.trim().slice(0, 600)})`);
+      if (ls.stderr) rep(`  (détail : ${ls.stderr.trim().slice(0, 600)})`);
       for (const [i, f] of driveFiles.entries()) rep(`  ${i + 1}. ${f.name}${f.folder ? ` (dossier ${f.folder})` : ''}`);
     } catch (e) { rep(`- Dossier Drive illisible : ${String(e.stderr || e.message).split('\n').filter(Boolean).pop()}`); }
     if (job.list) return;
   }
   // Lire les messages d'un fil (param « thread » = id du message de départ).
+  // Fil par numéro (« threadNum » : 3 → fil « #3 · … »), et message du bot dans un fil (« say » : {num | thread, content}) qui mentionne l'utilisateur.
+  const findThread = async (num) => {
+    const act = await discord(`/guilds/${chan.guild_id}/threads/active`);
+    let ts = (act.status === 200 ? act.data.threads : []).filter((t) => t.parent_id === chan.id);
+    let before = '';
+    for (let k = 0; k < 10; k++) {
+      const ar = await discord(`/channels/${chan.id}/threads/archived/public?limit=100${before ? '&before=' + before : ''}`);
+      if (ar.status !== 200) break;
+      ts = ts.concat(ar.data.threads);
+      if (!ar.data.has_more || !ar.data.threads.length) break;
+      before = ar.data.threads[ar.data.threads.length - 1].thread_metadata.archive_timestamp;
+    }
+    return ts.find((t) => new RegExp(`^#${num}\\s*·`).test(t.name || ''));
+  };
+  if (job.threadNum && !job.thread) {
+    const t = await findThread(job.threadNum);
+    if (!t) throw new Error(`fil « #${job.threadNum} · … » introuvable`);
+    rep(`- Fil #${job.threadNum} : ${t.name} (${t.id})`);
+    job.thread = t.id;
+  }
+  if (job.say) {
+    const t = job.say.thread || (await findThread(job.say.num))?.id;
+    if (!t) throw new Error(`fil « #${job.say.num} · … » introuvable`);
+    const st = await discord(`/channels/${chan.id}/messages/${t}`);
+    const uid = job.say.user || (st.status === 200 && !st.data.author?.bot ? st.data.author.id : null);
+    await discord(`/channels/${t}`, { method: 'PATCH', body: { archived: false } });
+    const r = await discord(`/channels/${t}/messages`, { method: 'POST', body: { content: `${uid ? `<@${uid}> ` : ''}${job.say.content}`, allowed_mentions: { users: uid ? [uid] : [] } } });
+    rep(`- Message dans le fil ${t}${uid ? ' (mention de l’utilisateur)' : ''} : ${r.status}${r.status < 300 ? ' ✅' : ' ❌'}`);
+    if (!job.thread) return;
+  }
   if (job.thread) {
     const t = await discord(`/channels/${job.thread}/messages?limit=50`);
     rep(`## Fil ${job.thread} (${t.status})\n`);
