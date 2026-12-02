@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T21:57:28.324Z
+# Tâche « montage » — 2026-12-02T21:58:38.969Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,11 +52,12 @@
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
   50. MedalTVValorant20261202211607252.mp4
-- Fil #3 : #3 · Bind · Brimstone · B Long default (1574202453287641088)
-## Fil 1574202453287641088 (200)
+## Fil 1577779008207196261 (200)
 
-- 2026-11-23T11:30 [bot] 
-- 2026-11-23T11:30 [bot] 🎬 Test n°3 (Bind · Brimstone · B default depuis B Long) : horizontale puis verticale. Les messages du chat sont effacés. [pièce jointe montage-horizontal.mp4]
-- 2026-11-23T11:30 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-11-27T08:17 [bot] #3 · Bind · Brimstone · B Long default
-- 2026-11-27T13:55 [bot] 📥 Vertical à publier : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/bind-brimstone-3-vertical.mp4
+- 2026-12-02T21:03 [bot] 
+- 2026-12-02T21:03 [bot] 🎬 Bind · KAY/O · Killjoy · Gekko · B default post-plant · from the B Short teleporter [pièce jointe montage-horizontal.mp4]
+- 2026-12-02T21:03 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-02T21:10 [toi] on vas modifier  plusieurs choses   deja mettre les 3 resultats au debut ( un apres l autre assez vite ) ensuite la viser pour les 3 c est le dessin au dessus du e donc le mosh , le couteau de kayo et la tourelle  donc on ne met que une fois l endroit ou se placer ( celui de kayo est tres bien ) ensuite une fois placer on met les 3 chacuns leur tour avec le placement de la viser , puis le trajet de un ou des 3 puis le resultat des 3  ca peux fonctionner ?
+- 2026-12-02T21:19 [bot] 🎬 v2 · Bind · KAY/O · Killjoy · Gekko · B default post-plant · from the B Short teleporter [pièce jointe montage-horizontal.mp4]
+- 2026-12-02T21:19 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-02T21:24 [toi] ok apres qu elle soit tomber laisse le temps et pas besoin de remettre en tout dernier plan la molly de gekko ,on la vois deja tomber
