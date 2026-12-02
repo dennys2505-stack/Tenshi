@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T20:18:56.485Z
+# Tâche « montage » — 2026-12-02T20:23:51.279Z
 
 - Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -51,59 +51,70 @@
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
   50. MedalTVValorant20261202211607252.mp4
-## Images pour le site
+## Montage — étape 1 : récupération
 
-- x-5829-12.00.jpg (1577776279976157386, 12 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 119799 octets
-- x-5829-12.50.jpg (1577776279976157386, 12.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 107871 octets
-- x-5829-13.00.jpg (1577776279976157386, 13 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 130196 octets
-- x-5829-13.50.jpg (1577776279976157386, 13.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 121676 octets
-- x-5829-14.00.jpg (1577776279976157386, 14 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 130686 octets
-- x-5829-14.50.jpg (1577776279976157386, 14.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 131333 octets
-- x-5829-15.00.jpg (1577776279976157386, 15 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 118698 octets
-- x-5829-15.50.jpg (1577776279976157386, 15.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 105261 octets
-- x-5829-16.00.jpg (1577776279976157386, 16 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 74551 octets
-- x-5829-16.50.jpg (1577776279976157386, 16.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 88222 octets
-- x-5829-17.00.jpg (1577776279976157386, 17 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 113173 octets
-- x-5829-20.50.jpg (1577776279976157386, 20.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 147968 octets
-- x-5829-20.75.jpg (1577776279976157386, 20.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 148653 octets
-- x-5829-21.00.jpg (1577776279976157386, 21 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 151206 octets
-- x-5829-21.25.jpg (1577776279976157386, 21.25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 127203 octets
-- x-5829-21.50.jpg (1577776279976157386, 21.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 130672 octets
-- x-5829-21.75.jpg (1577776279976157386, 21.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 137344 octets
-- x-5829-22.00.jpg (1577776279976157386, 22 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 151435 octets
-- x-5829-24.50.jpg (1577776279976157386, 24.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 170641 octets
-- x-5829-24.75.jpg (1577776279976157386, 24.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 172333 octets
-- x-5829-25.00.jpg (1577776279976157386, 25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 174118 octets
-- x-5829-25.25.jpg (1577776279976157386, 25.25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 178652 octets
-- x-5829-25.50.jpg (1577776279976157386, 25.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 186817 octets
-- x-5829-25.75.jpg (1577776279976157386, 25.75 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188700 octets
-- x-5829-26.00.jpg (1577776279976157386, 26 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 187515 octets
-- x-5829-26.25.jpg (1577776279976157386, 26.25 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188790 octets
-- x-5829-26.50.jpg (1577776279976157386, 26.5 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 188976 octets
-- x-5829-07.00.jpg (1577776279976157386, 7 s, dossier Drive (MedalTVValorant20261202205829434.mp4)) : 171070 octets
-- x-0239-15.00.jpg (1577778740560142389, 15 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 123901 octets
-- x-0239-15.50.jpg (1577778740560142389, 15.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 122102 octets
-- x-0239-16.00.jpg (1577778740560142389, 16 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 118070 octets
-- x-0239-16.50.jpg (1577778740560142389, 16.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 130305 octets
-- x-0239-17.00.jpg (1577778740560142389, 17 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 129703 octets
-- x-0239-17.50.jpg (1577778740560142389, 17.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 121822 octets
-- x-0239-18.00.jpg (1577778740560142389, 18 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 110900 octets
-- x-0239-20.50.jpg (1577778740560142389, 20.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 154297 octets
-- x-0239-20.75.jpg (1577778740560142389, 20.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 158679 octets
-- x-0239-21.00.jpg (1577778740560142389, 21 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 155939 octets
-- x-0239-21.25.jpg (1577778740560142389, 21.25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 156339 octets
-- x-0239-21.50.jpg (1577778740560142389, 21.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 160264 octets
-- x-0239-21.75.jpg (1577778740560142389, 21.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 126664 octets
-- x-0239-22.00.jpg (1577778740560142389, 22 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 133889 octets
-- x-0239-23.50.jpg (1577778740560142389, 23.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 153758 octets
-- x-0239-23.75.jpg (1577778740560142389, 23.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 136186 octets
-- x-0239-24.00.jpg (1577778740560142389, 24 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 152477 octets
-- x-0239-24.25.jpg (1577778740560142389, 24.25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 162738 octets
-- x-0239-24.50.jpg (1577778740560142389, 24.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 161959 octets
-- x-0239-24.75.jpg (1577778740560142389, 24.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 171732 octets
-- x-0239-25.00.jpg (1577778740560142389, 25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 183984 octets
-- x-0239-25.25.jpg (1577778740560142389, 25.25 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 185423 octets
-- x-0239-25.50.jpg (1577778740560142389, 25.5 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 181316 octets
-- x-0239-25.75.jpg (1577778740560142389, 25.75 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 180094 octets
-- x-0239-26.00.jpg (1577778740560142389, 26 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 187968 octets
-- x-0239-08.00.jpg (1577778740560142389, 8 s, dossier Drive (MedalTVValorant20261202210239639.mp4)) : 172447 octets
+- Salon : #video-line-up-a-monter — 49 message(s) lus
+- Message 1577776279976157386 du 2026-12-02T19:59:38.812000+00:00
+- Consigne : equivalent #14 post plant A default avec kayo depuis main sur bind , point de viser le viseur (fonctionne pour kj et gekko )
+- Téléchargé via dossier Drive (MedalTVValorant20261202205829434.mp4) : 39.4 Mo, 1920×1080, 5000000/83333 ips, 30.3 s
+- Montage horizontal : 22.6 s, 17.5 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 22.6 s, 17.1 Mo → out/montage/montage-vertical.mp4
+- Envoi montage-horizontal.mp4 dans le fil : 200 ✅
+- Envoi montage-vertical.mp4 dans le fil : 200 ✅
+- 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
+## Line ups validées (✅)
+
+- validé : #110 · Summit · Fade · B site reveal (attack) · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-110-vertical.mp4
+- validé : #109 · Summit · Fade · B fast info (defense) · towards B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-109-vertical.mp4
+- validé : #111 · Summit · Fade · B retake reveal · from spawn → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-111-vertical.mp4
+- validé : #66 · Summit · Brimstone · A default post-plant · from A Main (déjà dans la release)
+- validé : #68 · Summit · Brimstone · B default post-plant · from B Tower (door closed) (déjà dans la release)
+- validé : #232 · Summit · Brimstone · B post-plant for Main · from B Main (déjà dans la release)
+- validé : #228 · Summit · Brimstone · B default post-plant · from B Main (déjà dans la release)
+- validé : #156 · Lotus · Fade · Fast B reveal · from A Link (déjà dans la release)
+- validé : #157 · Lotus · Fade · Fast A Main reveal · defense (déjà dans la release)
+- validé : #1 · Haven · Brimstone · B default post-plant · from Windows (déjà dans la release)
+- validé : #219 · Haven · Brimstone · A default (left side) post-plant · from A Main (déjà dans la release)
+- validé : #209 · Corrode · Gekko · B default post-plant · from B Main (also KAY/O, Deadlock, Killjoy) (déjà dans la release)
+- validé : #40 · Abyss · Sova · B site reveal · from B Main (attack) (déjà dans la release)
+- validé : #38 · Abyss · Sova · A site reveal · from A Main (attack) (déjà dans la release)
+- validé : #41 · Abyss · Sova · B shock dart post-plant (plant for Long) · from B Main (déjà dans la release)
+- validé : #32 · Abyss · Brimstone · B default post-plant · from the B Main box (déjà dans la release)
+- validé : #35 · Abyss · Brimstone · B default post-plant · from under B Nest (déjà dans la release)
+- validé : #33 · Abyss · Brimstone · A default post-plant · from A Main (déjà dans la release)
+- validé : #39 · Abyss · Sova · A bridge post-plant (2 shock darts) · from A Main (déjà dans la release)
+- validé : #72 · Corrode · Brimstone · A default post-plant · from Mid (déjà dans la release)
+- validé : #71 · Corrode · Brimstone · B default post-plant · from B Main (déjà dans la release)
+- validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket (déjà dans la release)
+- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) (déjà dans la release)
+- validé : #132 · Corrode · Sova · B site reveal · from B Main (attack) (déjà dans la release)
+- validé : #92 · Lotus · Brimstone · C molly (for dune) · from C Main (déjà dans la release)
+- validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
+- validé : #4 · Bind · Brimstone (déjà dans la release)
+- validé : #5 · Bind · Brimstone (déjà dans la release)
+- validé : #152 · Lotus · Fade · A Door reveal · defense (déjà dans la release)
+- validé : #90 · Lotus · Brimstone · B under post-plant · from B Main (déjà dans la release)
+- validé : #64 · Lotus · Brimstone · C default post-plant · from C Main (déjà dans la release)
+- validé : #65 · Lotus · Brimstone · A default post-plant · from A Door (déjà dans la release)
+- validé : #63 · Lotus · Brimstone · A default fast post-plant · from the breakable door (déjà dans la release)
+- validé : #158 · Lotus · Fade · C Main reveal · from B Site (defense) (déjà dans la release)
+- validé : #227 · Haven · Sova · C Long reveal · from C Site (defense) (déjà dans la release)
+- validé : #144 · Haven · Sova · Fast A Main reveal · from A Site (defense) (déjà dans la release)
+- validé : #88 · Haven · Brimstone · C default post-plant · from C Long (déjà dans la release)
+- validé : #2 · Haven · Brimstone · C Long post-plant · from C Long (déjà dans la release)
+- validé : #86 · Haven · Brimstone · A default post-plant · from A Main (box) (déjà dans la release)
+- validé : #87 · Haven · Brimstone · C retake molly for Cubby · from C Site (defense) (déjà dans la release)
+- validé : #56 · Haven · Phoenix · Cubby molly · from C Long (attack) (déjà dans la release)
+- validé : #89 · Haven · Brimstone · B default post-plant · from Attacker Spawn (déjà dans la release)
+- validé : #62 · Haven · Brimstone · A Short post-plant · from A Long (déjà dans la release)
+- validé : #30 · Sunset · Brimstone · A default post-plant · from Elbow (déjà dans la release)
+- validé : #69 · Sunset · Brimstone · A open post-plant · from CT (déjà dans la release)
+- validé : #29 · Sunset · Brimstone · B default post-plant · from Spawn (déjà dans la release)
+- validé : #31 · Sunset · Brimstone · B default post-plant · from Mid (déjà dans la release)
+- validé : #203 · Haven · Waylay · Garage push nade · defense (déjà dans la release)
+- validé : #202 · Haven · Waylay · C box nade · from Cubby (déjà dans la release)
+- validé : #54 · Haven · Phoenix · Invisible Blaze for Heaven · from A Site (attack) (déjà dans la release)
+- validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
+- validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
+
+52 line up(s) validée(s) sur 55 fil(s).
