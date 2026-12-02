@@ -314,7 +314,8 @@ export default async function montage({ log, rep, job }) {
     fs.writeFileSync(mus, Buffer.from(await (await fetch(aud.url)).arrayBuffer()));
     const dur = parseFloat((await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src])).stdout);
     const L = it.lufs ?? -14, ML = it.musicLufs ?? -30, st = it.start ?? 0, fo = Math.max(0, dur - 1.5).toFixed(2);
-    const game = `[0:a]loudnorm=I=${L}:TP=-1.5:LRA=11,aresample=48000[g]`;
+    const mg = (it.muteGame || []).map(([a, b]) => `,volume=enable='between(t,${a},${b})':volume=0`).join('');
+    const game = `[0:a]loudnorm=I=${L}:TP=-1.5:LRA=11,aresample=48000${mg}[g]`;
     const outSon = path.join(d, 'montage-vertical-son.mp4'), outMus = path.join(d, 'montage-vertical-musique.mp4');
     await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-filter_complex', game, '-map', '0:v', '-map', '[g]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outSon], { timeout: 300_000 });
     await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-ss', String(st), '-i', mus, '-filter_complex',
