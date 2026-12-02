@@ -21,15 +21,18 @@
     },
     {
       "src": "/img/lineups/own-bind-kayo-240-visee.jpg",
-      "cap": "Repère KAY/O : l’icône du couteau (E) sur le bord du toit"
+      "cap": "Repère : l’icône du couteau (E) sur le bord du toit",
+      "agent": "KAY/O"
     },
     {
       "src": "/img/lineups/own-bind-kayo-240-visee-killjoy.jpg",
-      "cap": "Repère Killjoy : l’icône de la tourelle (E) sur le bord du toit"
+      "cap": "Repère : l’icône de la tourelle (E) sur le bord du toit",
+      "agent": "Killjoy"
     },
     {
       "src": "/img/lineups/own-bind-kayo-240-visee-gekko.jpg",
-      "cap": "Repère Gekko : l’icône du Mosh (E) sur le bord du toit"
+      "cap": "Repère : l’icône du Mosh (E) sur le bord du toit",
+      "agent": "Gekko"
     },
     {
       "src": "/img/lineups/own-bind-kayo-240-resultat.jpg",

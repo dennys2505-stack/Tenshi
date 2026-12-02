@@ -34,7 +34,8 @@ export const hiddenLineups = allLineups.filter((l) => l.hidden);
 // (« own »: true) ou dont l'auteur a donné son accord (« imgOk »: true). Sinon, le public voit
 // la mini map, les indications et le lien vers la vidéo d'origine (crédit).
 export const imagesOk = (l) => !PUBLIC || l.own === true || l.imgOk === true;
-export const shownImages = (l) => (imagesOk(l) ? l.images ?? [] : []);
+// « agent » sur une photo (ex. repère propre à Killjoy) : montrée seulement pour cet agent (page de l'agent, ou agent principal sur la fiche).
+export const shownImages = (l, agent) => (imagesOk(l) ? (l.images ?? []).filter((i) => !i.agent || i.agent === (agent ?? l.agent)) : []);
 
 // Nom du site d'une vidéo d'origine (pour « Vidéo d'origine sur Instagram » quand le crédit manque).
 export const videoHost = (url) => {

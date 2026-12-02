@@ -10,7 +10,7 @@ const Heading = detail ? 'h1' : 'h2';
 const title = tx(lang, 'titles', l.title);
 // La photo de visée (« Repère… » ou fichier « visee ») passe en premier, en grand ; sinon la 1re photo.
 // Site public : seulement les photos autorisées (voir shownImages dans lib/data.js).
-const imgs = shownImages(l);
+const imgs = shownImages(l, agent);
 let k = imgs.findIndex((i) => /^rep[eè]re/i.test(i.cap ?? '') || /visee/i.test(i.src ?? ''));
 if (k < 0) k = 0;
 let ordered = imgs.length ? [imgs[k], ...imgs.filter((_, j) => j !== k)] : [];

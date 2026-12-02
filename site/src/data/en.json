@@ -340,6 +340,9 @@
     "Position : devant le TP de B Short (pareil pour les 3 agents)": "Position: in front of the B Short teleporter (same for all 3 agents)",
     "Repère KAY/O : l’icône du couteau (E) sur le bord du toit": "KAY/O aim: knife icon (E) on the roof edge",
     "Repère Killjoy : l’icône de la tourelle (E) sur le bord du toit": "Killjoy aim: turret icon (E) on the roof edge",
-    "Repère Gekko : l’icône du Mosh (E) sur le bord du toit": "Gekko aim: Mosh icon (E) on the roof edge"
+    "Repère Gekko : l’icône du Mosh (E) sur le bord du toit": "Gekko aim: Mosh icon (E) on the roof edge",
+    "Repère : l’icône du couteau (E) sur le bord du toit": "Aim: knife icon (E) on the roof edge",
+    "Repère : l’icône de la tourelle (E) sur le bord du toit": "Aim: turret icon (E) on the roof edge",
+    "Repère : l’icône du Mosh (E) sur le bord du toit": "Aim: Mosh icon (E) on the roof edge"
   }
 }

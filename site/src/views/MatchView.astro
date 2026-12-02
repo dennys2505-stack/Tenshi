@@ -15,7 +15,7 @@ const ORD = { Attaque: 0, 'Attaque et défense': 1, 'Défense': 2 };
 const sorted = [...list].sort((a, b) => (ORD[a.side] ?? 3) - (ORD[b.side] ?? 3) || String(a.site ?? '').localeCompare(String(b.site ?? '')) || (a.num ?? 0) - (b.num ?? 0));
 const cap1 = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 const data = sorted.map((l, i) => {
-  const imgs = shownImages(l);
+  const imgs = shownImages(l, agentName);
   const aim = imgs.find((x) => AIM.test(x.cap ?? '')) ?? imgs[0];
   const pos = imgs.find((x) => x !== aim && POS.test(x.cap ?? '')) ?? null;
   const rep = tx(lang, 'caps', aim?.cap ?? '').replace(/^\s*(rep[eè]re( de vis[eé]e)?|vis[eé]e|aim( reference)?)\s*:?\s*/i, '');
