@@ -176,7 +176,8 @@ export default async function montage({ log, rep, job }) {
   // Chaque consigne prend le clip le plus récent enregistré AVANT elle, qui n'a pas déjà été pris par une consigne plus ancienne.
   const clipsT = driveFiles.map((f) => ({ ...f, t: clipTime(f.name) })).filter((f) => f.t).sort((a, b) => a.t - b.t);
   const assigned = new Map();
-  for (const m of [...msgs].filter((x) => !hasVideoRaw(x)).sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))) {
+  const hasAudio = (m) => (m.attachments || []).some((a) => /^audio\//.test(a.content_type || '') || /\.(mp3|wav|m4a|ogg|flac|aac|opus)$/i.test(a.filename));
+  for (const m of [...msgs].filter((x) => !hasVideoRaw(x) && !hasAudio(x)).sort((a, b) => new Date(a.timestamp) - new Date(b.timestamp))) {
     const used = new Set(assigned.values());
     const c = clipsT.filter((f) => f.t <= new Date(m.timestamp) && !used.has(f.id)).pop();
     if (c) assigned.set(m.id, c.id);
@@ -292,6 +293,42 @@ export default async function montage({ log, rep, job }) {
     fd.append('files[0]', new Blob([fs.readFileSync(out)], { type: 'video/mp4' }), 'montage-vertical.mp4');
     const pr = await fetch(`https://discord.com/api/v10/channels/${it.message}/messages`, { method: 'POST', headers: { Authorization: `Bot ${cleanToken()}` }, body: fd });
     rep(`- Envoi dans le fil : ${pr.status}`);
+    return;
+  }
+  // Musique (param « music » : {num | thread, music: id du message Discord avec le fichier audio, lufs?, musicLufs?, start?}) :
+  // son du jeu remis au bon niveau (−14 LUFS par défaut), musique en dessous (−30 LUFS par défaut), fondu au début et à la fin.
+  // Poste dans le fil 2 versions : son du jeu seul remonté, et avec musique. La release n'est pas touchée.
+  if (job.music) {
+    const it = job.music;
+    const tid = it.thread || (await findThread(it.num))?.id;
+    if (!tid) throw new Error(`fil « #${it.num} · … » introuvable`);
+    const t = await discord(`/channels/${tid}/messages?limit=100`);
+    const vids = (t.status === 200 ? t.data : []).filter((m) => m.author?.bot).flatMap((m) => m.attachments || []).filter((a) => /^montage-vertical\.mp4$/i.test(a.filename));
+    const att = it.original ? vids.pop() : vids[0]; // par défaut le plus récent montage vertical du fil
+    if (!att) { rep(`- ❌ pas de vertical dans le fil ${tid}`); return; }
+    const mm = await discord(`/channels/${chan.id}/messages/${it.music}`);
+    const aud = (mm.status === 200 ? mm.data.attachments || [] : []).find((a) => /^audio\//.test(a.content_type || '') || /\.(mp3|wav|m4a|ogg|flac|aac|opus)$/i.test(a.filename));
+    if (!aud) { rep(`- ❌ pas de fichier audio dans le message ${it.music}`); return; }
+    const d = fs.mkdtempSync('/tmp/mz-'), src = path.join(d, 'src.mp4'), mus = path.join(d, 'music' + path.extname(aud.filename));
+    fs.writeFileSync(src, Buffer.from(await (await fetch(att.url)).arrayBuffer()));
+    fs.writeFileSync(mus, Buffer.from(await (await fetch(aud.url)).arrayBuffer()));
+    const dur = parseFloat((await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src])).stdout);
+    const L = it.lufs ?? -14, ML = it.musicLufs ?? -30, st = it.start ?? 0, fo = Math.max(0, dur - 1.5).toFixed(2);
+    const game = `[0:a]loudnorm=I=${L}:TP=-1.5:LRA=11,aresample=48000[g]`;
+    const outSon = path.join(d, 'montage-vertical-son.mp4'), outMus = path.join(d, 'montage-vertical-musique.mp4');
+    await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-filter_complex', game, '-map', '0:v', '-map', '[g]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outSon], { timeout: 300_000 });
+    await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-ss', String(st), '-i', mus, '-filter_complex',
+      `${game};[1:a]atrim=0:${dur.toFixed(2)},asetpts=N/SR/TB,loudnorm=I=${ML}:TP=-6,aresample=48000,afade=t=in:d=0.5,afade=t=out:st=${fo}:d=1.5[m];[g][m]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.89[a]`,
+      '-map', '0:v', '-map', '[a]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outMus], { timeout: 300_000 });
+    const lv = async (f) => { const r = await run('ffmpeg', ['-v', 'info', '-i', f, '-af', 'ebur128', '-f', 'null', '-'], { maxBuffer: 1 << 26 }).catch((e) => e); const m = /I:\s+(-?[\d.]+) LUFS(?![\s\S]*I:\s)/.exec(r.stderr || ''); return m ? m[1] : '?'; };
+    rep(`- Musique : ${aud.filename} ; vertical ${att.filename} (${dur.toFixed(1)} s) ; niveau final : son seul ${await lv(outSon)} LUFS, avec musique ${await lv(outMus)} LUFS (avant : ${await lv(src)} LUFS)`);
+    const { cleanToken } = await import('../lib/discord.mjs');
+    const fd = new FormData();
+    fd.append('payload_json', JSON.stringify({ content: it.text || `🎵 Essai musique (${aud.filename}) : 1) son du jeu remonté seul, 2) avec la musique en dessous.` }));
+    fd.append('files[0]', new Blob([fs.readFileSync(outSon)], { type: 'video/mp4' }), 'montage-vertical-son.mp4');
+    fd.append('files[1]', new Blob([fs.readFileSync(outMus)], { type: 'video/mp4' }), 'montage-vertical-musique.mp4');
+    const pr = await fetch(`https://discord.com/api/v10/channels/${tid}/messages`, { method: 'POST', headers: { Authorization: `Bot ${cleanToken()}` }, body: fd });
+    rep(`- Envoi dans le fil : ${pr.status}${pr.ok ? ' ✅' : ' ❌ ' + (await pr.text()).slice(0, 200)}`);
     return;
   }
   // Renommer des fils existants (param « rename » : [{ message, name }] ; id du fil = id du message).

@@ -237,10 +237,11 @@ def main(src, plan_path, out, fmt='horizontal', quality='discord'):
         print(f'{os.path.getsize(out) / 1e6:.1f} Mo (hq)')
         return
     # Version finale sous ~18 Mo (limite Discord 20 Mo) : débit calculé sur la durée.
+    # Son remis au niveau des réseaux (−14 LUFS, YouTube / TikTok) : avant le 3 déc. les montages sortaient vers −30 LUFS (trop bas).
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', full], capture_output=True, text=True).stdout)
     kbps = int(18 * 8 * 1000 / dur) - 128
     ff('-i', full, '-c:v', 'libx264', '-preset', 'medium', '-b:v', f'{kbps}k', '-maxrate', f'{kbps}k', '-bufsize', f'{2 * kbps}k',
-       '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out)
+       '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out)
     print(f'{dur:.1f} s, {os.path.getsize(out) / 1e6:.1f} Mo')
 
 
