@@ -1,0 +1,46 @@
+{
+  "id": "bind-kay-o-post-plant-b-default-depuis-devant-le-tp",
+  "num": 240,
+  "map": "Bind",
+  "agent": "KAY/O",
+  "also": [
+    "Killjoy",
+    "Gekko"
+  ],
+  "side": "Attaque",
+  "site": "B",
+  "title": "Post plant B default depuis devant le TP",
+  "notes": [
+    "Marche aussi pour Killjoy et Gekko (même position, même visée)."
+  ],
+  "reveal": false,
+  "images": [
+    {
+      "src": "/img/lineups/own-bind-kayo-240-position.jpg",
+      "cap": "Position : devant le TP de B Short"
+    },
+    {
+      "src": "/img/lineups/own-bind-kayo-240-visee.jpg",
+      "cap": "Repère : le haut de l’icône du couteau sur le bout du bâtiment"
+    },
+    {
+      "src": "/img/lineups/own-bind-kayo-240-resultat.jpg",
+      "cap": "Résultat"
+    }
+  ],
+  "from": [
+    0.415,
+    0.424
+  ],
+  "to": [
+    0.27,
+    0.306
+  ],
+  "video": "",
+  "credit": "",
+  "own": true,
+  "ownAt": "2026-12-02T22:07",
+  "checked": true,
+  "impact": 4.5,
+  "loop": "/vid/bind-kayo-240.mp4"
+}

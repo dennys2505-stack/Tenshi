@@ -180,7 +180,8 @@
     "Destruction trap chamber depuis B site ( défense)": "Chamber trap destroy from B Site (defense)",
     "Reveal A main depuis tree": "A Main reveal from Tree",
     "Reveal retake A": "A retake reveal",
-    "Post plant A open depuis Main": "A open post-plant from Main"
+    "Post plant A open depuis Main": "A open post-plant from Main",
+    "Post plant B default depuis devant le TP": "B default post-plant from in front of the teleporter"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -234,7 +235,8 @@
     "Viser le point entouré au plafond.": "Aim at the circled point on the ceiling.",
     "Viser le point indiqué sur l'arbre (A Tree).": "Aim at the marked point on the tree (A Tree).",
     "Lancer normal (pas de lancer court).": "Normal throw (not a short throw).",
-    "Marche aussi pour KAY/O, Killjoy et Deadlock.": "Also works for KAY/O, Killjoy and Deadlock."
+    "Marche aussi pour KAY/O, Killjoy et Deadlock.": "Also works for KAY/O, Killjoy and Deadlock.",
+    "Marche aussi pour Killjoy et Gekko (même position, même visée).": "Also works for Killjoy and Gekko (same spot, same aim)."
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
@@ -331,6 +333,8 @@
     "Position : dans le coin de A Lobby": "Position: in the corner of A Lobby",
     "Visée (point sur l'arbre)": "Aim (point on the tree)",
     "Résultat (vu par l'ennemi)": "Result (enemy view)",
-    "Visée (repère 25 m)": "Aim (25 m marker)"
+    "Visée (repère 25 m)": "Aim (25 m marker)",
+    "Position : devant le TP de B Short": "Position: in front of the B Short teleporter",
+    "Repère : le haut de l’icône du couteau sur le bout du bâtiment": "Aim: top of the knife icon on the building tip"
   }
 }
