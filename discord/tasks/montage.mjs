@@ -351,6 +351,20 @@ export default async function montage({ log, rep, job }) {
   }
   // Étape 2 : montage selon le plan (param « render »), puis envoi dans un fil sous la vidéo (param « post »).
   if (job.render) {
+    // Segments avec « file » (nom d'un clip du dossier Drive) : la partie vient de cet autre clip (montage multi-clips).
+    const extra = new Map();
+    for (const seg of job.render.segments || []) {
+      if (!seg.file) continue;
+      if (!extra.has(seg.file)) {
+        const f = driveFiles.find((x) => x.name === seg.file) || driveFiles.find((x) => x.name.startsWith(seg.file));
+        if (!f) throw new Error(`clip « ${seg.file} » introuvable dans le dossier Drive`);
+        const dest = path.join(tmp, `extra${extra.size}.mp4`);
+        await downloadDrive(`https://drive.google.com/file/d/${f.id}/view`, dest, log);
+        rep(`- Clip en plus : ${f.name}`);
+        extra.set(seg.file, dest);
+      }
+      seg.src = extra.get(seg.file);
+    }
     const plan = path.join(tmp, 'plan.json');
     fs.writeFileSync(plan, JSON.stringify(job.render));
     const files = [];

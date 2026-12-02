@@ -175,7 +175,12 @@
     "B post plant default depuis main": "B default post-plant from Main",
     "A default depuis pocket": "A default from Pocket",
     "A default depuis mid": "A default from Mid",
-    "Post plant B pour Main depuis Main": "B post-plant for Main from Main"
+    "Post plant B pour Main depuis Main": "B post-plant for Main from Main",
+    "B rapid depuis window vers default": "B fast from Window to default",
+    "Destruction trap chamber depuis B site ( défense)": "Chamber trap destroy from B Site (defense)",
+    "Reveal A main depuis tree": "A Main reveal from Tree",
+    "Reveal retake A": "A retake reveal",
+    "Post plant A open depuis Main": "A open post-plant from Main"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -224,7 +229,12 @@
     "full charge 1 rebond": "full charge, 1 bounce",
     "sauter + courir": "jump + run",
     "une charge et demi": "1.5 charges",
-    "Sauter + courir": "Jump + run"
+    "Sauter + courir": "Jump + run",
+    "Se placer contre le vase de B Window (repère « B Window 3 m »).": "Stand against the vase at B Window (“B Window 3 m” marker).",
+    "Viser le point entouré au plafond.": "Aim at the circled point on the ceiling.",
+    "Viser le point indiqué sur l'arbre (A Tree).": "Aim at the marked point on the tree (A Tree).",
+    "Lancer normal (pas de lancer court).": "Normal throw (not a short throw).",
+    "Marche aussi pour KAY/O, Killjoy et Deadlock.": "Also works for KAY/O, Killjoy and Deadlock."
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
@@ -314,6 +324,13 @@
     "Position : près de la porte dans B Tower": "Position: by the door in B Tower",
     "Position : près des portes, côté spawn (B Gym)": "Position: by the doors, spawn side (B Gym)",
     "Position : dans le coin du site B": "Position: in the corner of B Site",
-    "Position : à côté de la caisse dans B Main": "Position: next to the box in B Main"
+    "Position : à côté de la caisse dans B Main": "Position: next to the box in B Main",
+    "Position : contre le vase à B Window": "Position: against the vase at B Window",
+    "Visée": "Aim",
+    "Position : dans le coin près des caisses de A Lobby": "Position: in the corner by the crates in A Lobby",
+    "Position : dans le coin de A Lobby": "Position: in the corner of A Lobby",
+    "Visée (point sur l'arbre)": "Aim (point on the tree)",
+    "Résultat (vu par l'ennemi)": "Result (enemy view)",
+    "Visée (repère 25 m)": "Aim (25 m marker)"
   }
 }

@@ -224,7 +224,8 @@ def main(src, plan_path, out, fmt='horizontal', quality='discord'):
         ov = os.path.join(tmp, f'ov{i}.png')
         overlay(ov, s, plan, i == 0)
         part = os.path.join(tmp, f'p{i}.mp4')
-        (freeze if s['type'] == 'freeze' else clip)(src, s, ov, part, tmp)
+        # « src » d'un segment = autre clip (montage avec plusieurs clips, ex. plusieurs agents) ; sinon le clip principal.
+        (freeze if s['type'] == 'freeze' else clip)(s.get('src') or src, s, ov, part, tmp)
         parts.append(part)
     lst = os.path.join(tmp, 'list.txt')
     open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))

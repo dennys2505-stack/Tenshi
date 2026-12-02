@@ -10,8 +10,16 @@
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/fca8a714ba80.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-bind-kayo-12-position.jpg",
+      "cap": "Position : dans le coin près des caisses de A Lobby"
+    },
+    {
+      "src": "/img/lineups/own-bind-kayo-12-visee.jpg",
+      "cap": "Repère : viseur"
+    },
+    {
+      "src": "/img/lineups/own-bind-kayo-12-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -24,5 +32,13 @@
   ],
   "video": "https://www.instagram.com/reel/DUiGDOsjpzs/",
   "credit": "Vidéo d’origine : LineupsFactory (@lineupsfactory)",
-  "checked": true
+  "checked": true,
+  "own": true,
+  "ownAt": "2026-12-02T21:31",
+  "loop": "/vid/bind-kayo-12.mp4",
+  "impact": 3.9,
+  "also": [
+    "Killjoy",
+    "Gekko"
+  ]
 }
