@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T20:34:32.840Z
+# Tâche « montage » — 2026-12-02T20:36:58.782Z
 
 - Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -51,53 +51,102 @@
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
   50. MedalTVValorant20261202211607252.mp4
-## Consignes
+## Images pour le site
 
-- 1574953062458589358 · 2026-11-25T01:01 🎬 · equivalent de #156 reveal B rapide lotus fade depuis A link  point de viser le viseur → MedalTVValorant20261125015950046.mp4
-- 1574954120178176081 · 2026-11-25T01:05 🎬 · j ai refait la #92 , je bougeais apres le point de repere se qui as fausser ta prise de photo , si tu sais reprendre les consigne que je t avais donner pour la #92 mais refaire avec cette video → MedalTVValorant20261125015306089.mp4
-- 1574958206684373135 · 2026-11-25T01:21 🎬 · eqivalent de la #158 regard viseur , reveal C main depuis B en defense lotus , je tu peux enlever toute les photos mise pour le clip et mettre celle ci a la place et valider la line up , je vais modifier les points sur la map → MedalTVValorant20261125021106911.mp4
-- 1575278035274567853 · 2026-11-25T22:32 🎬 · equivalent de #143 , reveal C backsite depuis long attaque , point de repere le viseur → MedalTVValorant20261125233113476.mp4
-- 1575279395571237005 · 2026-11-25T22:37 🎬 · equivalent de la #144 sova defense reveal depuis mur defense vers main A point de viser viseur → MedalTVValorant20261125233653371.mp4
-- 1575280324865294457 · 2026-11-25T22:41 🎬 · equivalent de la #227 reveal sova défense vers C long depuis site C point de repere le viseur → MedalTVValorant20261125233929782.mp4
-- 1575294686132834387 · 2026-11-25T23:38 🎬 · equivalent de la #88 , post plant C long sur default depuis long point de repere viseur → MedalTVValorant20261126003744243.mp4
-- 1575295160974311467 · 2026-11-25T23:40 🎬 · equivalent de la #2 post plant C long depuis long vers plant pour long , point de viseur au dessus de l image de la molly coller au sommer du piquet → MedalTVValorant20261126003930489.mp4
-- 1575297204296351809 · 2026-11-25T23:48 🎬 · equivalent de la #86 post plant A depuis main(caisse) sur default , pont de viser le viseur → MedalTVValorant20261126004718935.mp4
-- 1575299618067972138 · 2026-11-25T23:58 🎬 · equivalent de la #219 , j ai un peu changer le titre de la video , on est sur le default mais plus a gauche , post plant A  haven depuis main , point de repere le viseur → MedalTVValorant20261126005438771.mp4
-- 1575301011738857503 · 2026-11-26T00:03 🎬 · equivalent de la #87 , defense C vers cubby  depuis site , point de repere viseur → MedalTVValorant20261126010252806.mp4
-- 1575303752343097365 · 2026-11-26T00:14 🎬 · equivalent de la #62 depuis long A vers plant pour short , point de repere le viseur → MedalTVValorant20261126011319011.mp4
-- 1575306050649718898 · 2026-11-26T00:23 🎬 · equivalent de la #89 , post plant B milieux depuis spawn , point de viser sur le visueur , fonctionne aussi pour viper , miks et vyse → MedalTVValorant20261126012119962.mp4
-- 1575308112615706695 · 2026-11-26T00:32 🎬 · equivalent de la #1 post plant B depuis windws vers default , se metttre accroupi , point de repere le viseur → MedalTVValorant20261126013048625.mp4
-- 1575590731652014171 · 2026-11-26T19:15 🎬 · equivalent de la #56 pheonix haven , point de repere viseur , molly vers cubby attaque → MedalTVValorant20261126201407577.mp4
-- 1575591468020793486 · 2026-11-26T19:17 🎬 · equivalent de la #57 , tu peux regarder les points de reperer de la photo mise sur le site ? parce qu il y en a 2 . molly vers cubby depuis c site defense → MedalTVValorant20261126201653638.mp4
-- 1575592368915349638 · 2026-11-26T19:21 🎬 · equivalent de la #55 point de repere la le point au desssus de la souris de droite au dessus de la molly , pheonix haven molly sur log depuis mid → MedalTVValorant20261126202004163.mp4
-- 1575593277032366174 · 2026-11-26T19:25 🎬 · equivalent de la #54 feu invisible haven depuis site , attaque , point de repere viseur (a ne pas mettre dans les compilations ) → MedalTVValorant20261126202354194.mp4
-- 1575594911200182273 · 2026-11-26T19:31 🎬 · equivalent de la #202 point de repere viseur , nade de weyley depuis cubby vers C boite vers attaque → MedalTVValorant20261126202746941.mp4
-- 1575595452500545720 · 2026-11-26T19:33 🎬 · equivalent de la #203 defense weyley push garage depuis mur debut de round nade vers mid door → MedalTVValorant20261126203242509.mp4
-- 1575596754894594259 · 2026-11-26T19:38 🎬 · post plant a open depuis ct sur sunset avec brimsone equivalent de la #69 point de repere viseur → MedalTVValorant20261126203755259.mp4
-- 1575597519423934668 · 2026-11-26T19:42 🎬 · equivalent de la 30 post plant A default sunset depuis elbow , point de repere viseur → MedalTVValorant20261126204125522.mp4
-- 1575598088553369742 · 2026-11-26T19:44 🎬 · post plant B default depuis spawn , pont de repere le coin du carrer avec le coin du batiment , equivalent de la #29 , si point de repere pas sur regarder la #29 → MedalTVValorant20261126204302768.mp4
-- 1575599100856901765 · 2026-11-26T19:48 🎬 · equivalent de la #31 , point de repere la le bout de la flamme avec le coin de la boite , post plant B default sunset depuis mid → MedalTVValorant20261126204725310.mp4
-- 1576015132730073319 · 2026-11-27T23:21 🎬 · equivalent de la #33 post plant abyss A default depuis Main point de viser comme sur la photo (en haut a droite du carrer au dessus de la souris qui est au dessus de la molly ) → MedalTVValorant20261128002012117.mp4
-- 1576016655597969685 · 2026-11-27T23:27 🎬 · equivalent de la #32, j ai juste ajouter le viseur , c est la barre qui est en dessous de la souris et au dessus de la molly a droite avec le bout de la feuille qui manque  post plant B default depuis main caisse → MedalTVValorant20261128002556645.mp4
-- 1576020387290947728 · 2026-11-27T23:42 🎬 · equivalent de la #35 post plant abyss B default depuis under nest , point de repere viseur , reuissir a se situer grace au carrer au dessus de la molly puis viser le rocher avec son viseur → MedalTVValorant20261128004101405.mp4
-- 1576021317596086285 · 2026-11-27T23:46 🎬 · equivalent de la #41 post plant avec shock dart B (plant pour long) depuis under nest point de repere viseur ( si tu sais mettre le timer c est un +) → MedalTVValorant20261128004456450.mp4
-- 1576021959819526155 · 2026-11-27T23:48 🎬 · equivalent de la #38 attaque A reveal depuis main vers site A point de repere viseur → MedalTVValorant20261128004758477.mp4
-- 1576023123000823930 · 2026-11-27T23:53 🎬 · equivalent de la #40 reveal site B depuis caisse Main B attaque point de repere viseur → MedalTVValorant20261128005205911.mp4
-- 1576024445053702208 · 2026-11-27T23:58 🎬 · equivalent de #39 , il y a 2 point de repere avec 2 infos , premier sur le rocher en haut viseur un peu plus que 2 charges, point de repere 2 viseur full charge 2 rebond sur le coin jaune  post plant A sur le pont depuis main → MedalTVValorant20261128005635370.mp4
-- 1576728421705318605 · 2026-11-29T22:35 🎬 · EQUIVALENT #71 post plant abyss B avec brimstone depuis vers default point de repere le viseur → MedalTVValorant20261129233456801.mp4
-- 1576728999416303847 · 2026-11-29T22:38 🎬 · equivalent de la #72 post plant A default abyss brimstone depuis mid point de repere viseur → MedalTVValorant20261129233730743.mp4
-- 1576730201109569617 · 2026-11-29T22:42 🎬 · equivalent de la #230 post plant A default abyss depuis pocket , point de viser entre la barre entre la molly et la smoke , le coter gauche contre la pointe de la maison → MedalTVValorant20261129234143012.mp4
-- 1576731151027019848 · 2026-11-29T22:46 🎬 · equivalent #133 reveal defense fast info A depuis site A point de viseur le viseur , full charge 2 rebond → MedalTVValorant20261129234557327.mp4
-- 1576731968291213405 · 2026-11-29T22:49 🎬 · equivalent de la #132 reveal attaque B depuis main , point de viser le viseur , full charge 1 rebond → MedalTVValorant20261129234916368.mp4
-- 1576732837694935262 · 2026-11-29T22:53 🎬 · equivalent de la #209 post plant B default depuis main , point de viser le viseur , fonctionne aussi pour kayo , deadlock et killjoye → MedalTVValorant20261129235144646.mp4
-- 1577029929638432882 · 2026-11-30T18:33 🎬 · EQUIVALENT DE LA #66 post plant A default summit depuis main , point de repere viseur → MedalTVValorant20261130193257775.mp4
-- 1577030751226962082 · 2026-11-30T18:37 🎬 · EQUIVALENT DE LA #68 post plant B default depuis tower summit ( porte fermer) point de reperere viseur → MedalTVValorant20261130193547950.mp4
-- 1577034219568365579 · 2026-11-30T18:50 🎬 · nouvelle , post plant B pour main summit depuis main sur brimstone , point de repere la boule a droite de l icone de smoke sur le coin de l hexagone → MedalTVValorant20261130194917440.mp4
-- 1577036252828532951 · 2026-11-30T18:59 🎬 · equivalent de la #228 , post plant B default depuis main , point de repere la pointe de la flame alligner a la ligne → MedalTVValorant20261130195740666.mp4
-- 1577040849173217373 · 2026-11-30T19:17 🎬 · equivalent de la #111 reveal pour retaque B depuis spawn summit point de repere viseur → MedalTVValorant20261130201631989.mp4
-- 1577041476951605261 · 2026-11-30T19:19 🎬 · equivalent de la #109  point de repere viseur defense B summit info rapide Main → MedalTVValorant20261130201854204.mp4
-- 1577042802574106741 · 2026-11-30T19:25 🎬 · equivalent de la #110 reveal attaque B depuis Main reveal site summit ( sauter + courir ) point de repere le viseur → MedalTVValorant20261130202335644.mp4
-- 1577776279976157386 · 2026-12-02T19:59 🎬 · equivalent #14 post plant A default avec kayo depuis main sur bind , point de viser le viseur (fonctionne pour kj et gekko ) → MedalTVValorant20261202205829434.mp4
-- 1577778740560142389 · 2026-12-02T20:09 🎬 · equivalent #12 post plant A depuis lobby vers plant pour bath , fonctionne aussi pour kj et gekko , point de repere viseur → MedalTVValorant20261202210918978.mp4
-- 1577779008207196261 · 2026-12-02T20:10  · nouveau , post plant B depuis devant tp kayo , point de viser le haut de l image du couteau avec le bout du batiment  post plant B default bind → MedalTVValorant20261202210239639.mp4
-- 1577780532585046217 · 2026-12-02T20:16  · les 2 clips suivant sont la nouvelle avec kill joye et gekko → MedalTVValorant20261202211607252.mp4
+- x-0918-14.00.jpg (1577780532585046217, 14 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 119643 octets
+- x-0918-14.50.jpg (1577780532585046217, 14.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 127650 octets
+- x-0918-15.00.jpg (1577780532585046217, 15 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 128791 octets
+- x-0918-15.50.jpg (1577780532585046217, 15.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 121328 octets
+- x-0918-16.00.jpg (1577780532585046217, 16 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 113399 octets
+- x-0918-16.50.jpg (1577780532585046217, 16.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 86004 octets
+- x-0918-17.00.jpg (1577780532585046217, 17 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 83390 octets
+- x-0918-17.50.jpg (1577780532585046217, 17.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 123041 octets
+- x-0918-18.00.jpg (1577780532585046217, 18 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 141395 octets
+- x-0918-20.00.jpg (1577780532585046217, 20 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 133850 octets
+- x-0918-20.25.jpg (1577780532585046217, 20.25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 136025 octets
+- x-0918-20.50.jpg (1577780532585046217, 20.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 137754 octets
+- x-0918-20.75.jpg (1577780532585046217, 20.75 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 134540 octets
+- x-0918-21.00.jpg (1577780532585046217, 21 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 132266 octets
+- x-0918-21.25.jpg (1577780532585046217, 21.25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 123417 octets
+- x-0918-21.50.jpg (1577780532585046217, 21.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 119755 octets
+- x-0918-21.75.jpg (1577780532585046217, 21.75 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 118735 octets
+- x-0918-22.00.jpg (1577780532585046217, 22 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 124643 octets
+- x-0918-22.25.jpg (1577780532585046217, 22.25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 112605 octets
+- x-0918-22.50.jpg (1577780532585046217, 22.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 98676 octets
+- x-0918-24.50.jpg (1577780532585046217, 24.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 175060 octets
+- x-0918-24.75.jpg (1577780532585046217, 24.75 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 169704 octets
+- x-0918-25.00.jpg (1577780532585046217, 25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 165124 octets
+- x-0918-25.25.jpg (1577780532585046217, 25.25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 160583 octets
+- x-0918-25.50.jpg (1577780532585046217, 25.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 162818 octets
+- x-0918-25.75.jpg (1577780532585046217, 25.75 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 162485 octets
+- x-0918-26.00.jpg (1577780532585046217, 26 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 167973 octets
+- x-0918-26.25.jpg (1577780532585046217, 26.25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 167261 octets
+- x-0918-26.50.jpg (1577780532585046217, 26.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 168194 octets
+- x-0918-26.75.jpg (1577780532585046217, 26.75 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 169520 octets
+- x-0918-27.00.jpg (1577780532585046217, 27 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 169525 octets
+- x-0918-27.25.jpg (1577780532585046217, 27.25 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 170569 octets
+- x-0918-27.50.jpg (1577780532585046217, 27.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 167750 octets
+- x-0918-04.00.jpg (1577780532585046217, 4 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 160920 octets
+- x-0918-06.00.jpg (1577780532585046217, 6 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 167967 octets
+- x-1338-00.00.jpg (1577780532585046217, 0 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 122051 octets
+- x-1338-01.00.jpg (1577780532585046217, 1 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 156283 octets
+- x-1338-02.00.jpg (1577780532585046217, 2 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 168731 octets
+- x-1338-03.00.jpg (1577780532585046217, 3 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 167531 octets
+- x-1338-04.00.jpg (1577780532585046217, 4 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 171668 octets
+- x-1338-05.00.jpg (1577780532585046217, 5 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 146563 octets
+- x-1338-06.00.jpg (1577780532585046217, 6 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 160786 octets
+- x-1338-07.00.jpg (1577780532585046217, 7 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 154130 octets
+- x-1338-08.00.jpg (1577780532585046217, 8 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 121586 octets
+- x-1338-09.00.jpg (1577780532585046217, 9 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 120110 octets
+- x-1338-10.00.jpg (1577780532585046217, 10 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 125631 octets
+- x-1338-11.00.jpg (1577780532585046217, 11 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 102987 octets
+- x-1338-12.00.jpg (1577780532585046217, 12 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 127876 octets
+- x-1338-13.00.jpg (1577780532585046217, 13 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 128132 octets
+- x-1338-14.00.jpg (1577780532585046217, 14 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 115967 octets
+- x-1338-15.00.jpg (1577780532585046217, 15 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 130658 octets
+- x-1338-16.00.jpg (1577780532585046217, 16 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 117046 octets
+- x-1338-17.00.jpg (1577780532585046217, 17 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 128453 octets
+- x-1338-18.00.jpg (1577780532585046217, 18 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 118704 octets
+- x-1338-19.00.jpg (1577780532585046217, 19 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 116495 octets
+- x-1338-20.00.jpg (1577780532585046217, 20 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 126505 octets
+- x-1338-21.00.jpg (1577780532585046217, 21 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 155224 octets
+- x-1338-22.00.jpg (1577780532585046217, 22 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 150229 octets
+- x-1338-23.00.jpg (1577780532585046217, 23 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 146560 octets
+- x-1338-24.00.jpg (1577780532585046217, 24 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 151690 octets
+- x-1338-25.00.jpg (1577780532585046217, 25 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 150181 octets
+- x-1338-26.00.jpg (1577780532585046217, 26 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 152474 octets
+- x-1338-27.00.jpg (1577780532585046217, 27 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 150436 octets
+- x-1338-28.00.jpg (1577780532585046217, 28 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 150106 octets
+- x-1338-29.00.jpg (1577780532585046217, 29 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 149445 octets
+- x-1338-30.00.jpg (1577780532585046217, 30 s, dossier Drive (MedalTVValorant20261202211338690.mp4)) : 149571 octets
+- x-1607-00.00.jpg (1577780532585046217, 0 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 128329 octets
+- x-1607-01.00.jpg (1577780532585046217, 1 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 104809 octets
+- x-1607-02.00.jpg (1577780532585046217, 2 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 112920 octets
+- x-1607-03.00.jpg (1577780532585046217, 3 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 133286 octets
+- x-1607-04.00.jpg (1577780532585046217, 4 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 131770 octets
+- x-1607-05.00.jpg (1577780532585046217, 5 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 117406 octets
+- x-1607-06.00.jpg (1577780532585046217, 6 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 123449 octets
+- x-1607-07.00.jpg (1577780532585046217, 7 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 131353 octets
+- x-1607-08.00.jpg (1577780532585046217, 8 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 159889 octets
+- x-1607-09.00.jpg (1577780532585046217, 9 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 157452 octets
+- x-1607-10.00.jpg (1577780532585046217, 10 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 160956 octets
+- x-1607-11.00.jpg (1577780532585046217, 11 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 161070 octets
+- x-1607-12.00.jpg (1577780532585046217, 12 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 160996 octets
+- x-1607-13.00.jpg (1577780532585046217, 13 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 96185 octets
+- x-1607-14.00.jpg (1577780532585046217, 14 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 142863 octets
+- x-1607-15.00.jpg (1577780532585046217, 15 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 103291 octets
+- x-1607-16.00.jpg (1577780532585046217, 16 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 139290 octets
+- x-1607-17.00.jpg (1577780532585046217, 17 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 127409 octets
+- x-1607-18.00.jpg (1577780532585046217, 18 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 133727 octets
+- x-1607-19.00.jpg (1577780532585046217, 19 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 109376 octets
+- x-1607-20.00.jpg (1577780532585046217, 20 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 132014 octets
+- x-1607-21.00.jpg (1577780532585046217, 21 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 133120 octets
+- x-1607-22.00.jpg (1577780532585046217, 22 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 134185 octets
+- x-1607-23.00.jpg (1577780532585046217, 23 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 112949 octets
+- x-1607-24.00.jpg (1577780532585046217, 24 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 111826 octets
+- x-1607-25.00.jpg (1577780532585046217, 25 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 166756 octets
+- x-1607-26.00.jpg (1577780532585046217, 26 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 151334 octets
+- x-1607-27.00.jpg (1577780532585046217, 27 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 160382 octets
+- x-1607-28.00.jpg (1577780532585046217, 28 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 162269 octets
+- x-1607-29.00.jpg (1577780532585046217, 29 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 162470 octets
+- x-1607-30.00.jpg (1577780532585046217, 30 s, dossier Drive (MedalTVValorant20261202211607252.mp4)) : 161724 octets
