@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T21:06:23.904Z
+# Tâche « montage » — 2026-12-02T21:15:33.959Z
 
 - Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -51,6 +51,9 @@
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
   50. MedalTVValorant20261202211607252.mp4
-## Vidéos en boucle pour le site
+## Fil 1577779008207196261 (200)
 
-- bind-kayo-240.mp4 (1577779008207196261, 20.6→22.6 + 24.5→27.5 s, dossier Drive (MedalTVValorant20261202210918978.mp4)) : 366 Ko
+- 2026-12-02T21:03 [bot] 
+- 2026-12-02T21:03 [bot] 🎬 Bind · KAY/O · Killjoy · Gekko · B default post-plant · from the B Short teleporter [pièce jointe montage-horizontal.mp4]
+- 2026-12-02T21:03 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-02T21:10 [toi] on vas modifier  plusieurs choses   deja mettre les 3 resultats au debut ( un apres l autre assez vite ) ensuite la viser pour les 3 c est le dessin au dessus du e donc le mosh , le couteau de kayo et la tourelle  donc on ne met que une fois l endroit ou se placer ( celui de kayo est tres bien ) ensuite une fois placer on met les 3 chacuns leur tour avec le placement de la viser , puis le trajet de un ou des 3 puis le resultat des 3  ca peux fonctionner ?
