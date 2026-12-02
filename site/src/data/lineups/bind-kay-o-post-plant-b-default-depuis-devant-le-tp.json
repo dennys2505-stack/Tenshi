@@ -11,17 +11,25 @@
   "site": "B",
   "title": "Post plant B default depuis devant le TP",
   "notes": [
-    "Marche aussi pour Killjoy et Gekko (même position, même visée)."
+    "Marche aussi pour Killjoy et Gekko : même position, repère = l’icône au-dessus du E sur le bord du toit."
   ],
   "reveal": false,
   "images": [
     {
       "src": "/img/lineups/own-bind-kayo-240-position.jpg",
-      "cap": "Position : devant le TP de B Short"
+      "cap": "Position : devant le TP de B Short (pareil pour les 3 agents)"
     },
     {
       "src": "/img/lineups/own-bind-kayo-240-visee.jpg",
-      "cap": "Repère : le haut de l’icône du couteau sur le bout du bâtiment"
+      "cap": "Repère KAY/O : l’icône du couteau (E) sur le bord du toit"
+    },
+    {
+      "src": "/img/lineups/own-bind-kayo-240-visee-killjoy.jpg",
+      "cap": "Repère Killjoy : l’icône de la tourelle (E) sur le bord du toit"
+    },
+    {
+      "src": "/img/lineups/own-bind-kayo-240-visee-gekko.jpg",
+      "cap": "Repère Gekko : l’icône du Mosh (E) sur le bord du toit"
     },
     {
       "src": "/img/lineups/own-bind-kayo-240-resultat.jpg",
