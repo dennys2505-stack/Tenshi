@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T23:15:54.125Z
+# Tâche « montage » — 2026-12-02T23:23:53.293Z
 
 - Dossier Drive : 42 fichier(s) (vidéos + musiques)
   (détail : 42 fichier(s), méthode : vue embarquée)
@@ -44,5 +44,5 @@
   40. MedalTVValorant20261202210918978.mp4
   41. MedalTVValorant20261202211338690.mp4
   42. MedalTVValorant20261202211607252.mp4
-- Musique : Walen_-_Brazilian_Hype_freetouse.com.mp3 ; vertical montage-vertical.mp4 (21.2 s) ; niveau final : son seul -15.9 LUFS, avec musique -15.9 LUFS (avant : -33.0 LUFS)
+- Musique : Walen_-_Brazilian_Hype_freetouse.com.mp3 ; vertical montage-vertical.mp4 (21.2 s) ; niveau final : son seul -70.0 LUFS, avec musique -14.1 LUFS (avant : -33.0 LUFS)
 - Envoi dans le fil : 200 ✅
