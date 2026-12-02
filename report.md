@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-02T21:15:33.959Z
+# Tâche « montage » — 2026-12-02T21:20:34.695Z
 
 - Dossier Drive : 50 vidéo(s)
   1. MedalTVValorant20261123212447605.mp4
@@ -51,9 +51,75 @@
   48. MedalTVValorant20261202210918978.mp4
   49. MedalTVValorant20261202211338690.mp4
   50. MedalTVValorant20261202211607252.mp4
-## Fil 1577779008207196261 (200)
+## Montage — étape 1 : récupération
 
-- 2026-12-02T21:03 [bot] 
-- 2026-12-02T21:03 [bot] 🎬 Bind · KAY/O · Killjoy · Gekko · B default post-plant · from the B Short teleporter [pièce jointe montage-horizontal.mp4]
-- 2026-12-02T21:03 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-02T21:10 [toi] on vas modifier  plusieurs choses   deja mettre les 3 resultats au debut ( un apres l autre assez vite ) ensuite la viser pour les 3 c est le dessin au dessus du e donc le mosh , le couteau de kayo et la tourelle  donc on ne met que une fois l endroit ou se placer ( celui de kayo est tres bien ) ensuite une fois placer on met les 3 chacuns leur tour avec le placement de la viser , puis le trajet de un ou des 3 puis le resultat des 3  ca peux fonctionner ?
+- Salon : #video-line-up-a-monter — 48 message(s) lus
+- Message 1577779008207196261 du 2026-12-02T20:10:29.273000+00:00
+- Consigne : nouveau , post plant B depuis devant tp kayo , point de viser le haut de l image du couteau avec le bout du batiment 
+post plant B default bind
+- Téléchargé via dossier Drive (MedalTVValorant20261202210918978.mp4) : 39.2 Mo, 1920×1080, 5000000/83333 ips, 30.1 s
+- Clip en plus : MedalTVValorant20261202211338690.mp4
+- Clip en plus : MedalTVValorant20261202211607252.mp4
+- Montage horizontal : 34.3 s, 17.5 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 34.3 s, 17.4 Mo → out/montage/montage-vertical.mp4
+- Envoi montage-horizontal.mp4 dans le fil : 200 ✅
+- Envoi montage-vertical.mp4 dans le fil : 200 ✅
+- 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
+## Line ups validées (✅)
+
+- validé : #109 · Summit · Fade · B fast info (defense) · towards B Main (déjà dans la release)
+- validé : #111 · Summit · Fade · B retake reveal · from spawn (déjà dans la release)
+- validé : #110 · Summit · Fade · B site reveal (attack) · from B Main (déjà dans la release)
+- validé : #14 · Bind · KAY/O · A default post-plant · from A Lobby (also Killjoy, Gekko) (déjà dans la release)
+- validé : #12 · Bind · KAY/O · A post-plant for Bath · from A Lobby (also Killjoy, Gekko) (déjà dans la release)
+- validé : #66 · Summit · Brimstone · A default post-plant · from A Main (déjà dans la release)
+- validé : #68 · Summit · Brimstone · B default post-plant · from B Tower (door closed) (déjà dans la release)
+- validé : #232 · Summit · Brimstone · B post-plant for Main · from B Main (déjà dans la release)
+- validé : #228 · Summit · Brimstone · B default post-plant · from B Main (déjà dans la release)
+- validé : #156 · Lotus · Fade · Fast B reveal · from A Link (déjà dans la release)
+- validé : #157 · Lotus · Fade · Fast A Main reveal · defense (déjà dans la release)
+- validé : #1 · Haven · Brimstone · B default post-plant · from Windows (déjà dans la release)
+- validé : #219 · Haven · Brimstone · A default (left side) post-plant · from A Main (déjà dans la release)
+- validé : #209 · Corrode · Gekko · B default post-plant · from B Main (also KAY/O, Deadlock, Killjoy) (déjà dans la release)
+- validé : #40 · Abyss · Sova · B site reveal · from B Main (attack) (déjà dans la release)
+- validé : #38 · Abyss · Sova · A site reveal · from A Main (attack) (déjà dans la release)
+- validé : #41 · Abyss · Sova · B shock dart post-plant (plant for Long) · from B Main (déjà dans la release)
+- validé : #32 · Abyss · Brimstone · B default post-plant · from the B Main box (déjà dans la release)
+- validé : #35 · Abyss · Brimstone · B default post-plant · from under B Nest (déjà dans la release)
+- validé : #33 · Abyss · Brimstone · A default post-plant · from A Main (déjà dans la release)
+- validé : #39 · Abyss · Sova · A bridge post-plant (2 shock darts) · from A Main (déjà dans la release)
+- validé : #72 · Corrode · Brimstone · A default post-plant · from Mid (déjà dans la release)
+- validé : #71 · Corrode · Brimstone · B default post-plant · from B Main (déjà dans la release)
+- validé : #230 · Corrode · Brimstone · A default post-plant · from A Pocket (déjà dans la release)
+- validé : #133 · Corrode · Sova · A site info reveal · from A Site (defense) (déjà dans la release)
+- validé : #132 · Corrode · Sova · B site reveal · from B Main (attack) (déjà dans la release)
+- validé : #92 · Lotus · Brimstone · C molly (for dune) · from C Main (déjà dans la release)
+- validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
+- validé : #4 · Bind · Brimstone (déjà dans la release)
+- validé : #5 · Bind · Brimstone (déjà dans la release)
+- validé : #152 · Lotus · Fade · A Door reveal · defense (déjà dans la release)
+- validé : #90 · Lotus · Brimstone · B under post-plant · from B Main (déjà dans la release)
+- validé : #64 · Lotus · Brimstone · C default post-plant · from C Main (déjà dans la release)
+- validé : #65 · Lotus · Brimstone · A default post-plant · from A Door (déjà dans la release)
+- validé : #63 · Lotus · Brimstone · A default fast post-plant · from the breakable door (déjà dans la release)
+- validé : #158 · Lotus · Fade · C Main reveal · from B Site (defense) (déjà dans la release)
+- validé : #227 · Haven · Sova · C Long reveal · from C Site (defense) (déjà dans la release)
+- validé : #144 · Haven · Sova · Fast A Main reveal · from A Site (defense) (déjà dans la release)
+- validé : #88 · Haven · Brimstone · C default post-plant · from C Long (déjà dans la release)
+- validé : #2 · Haven · Brimstone · C Long post-plant · from C Long (déjà dans la release)
+- validé : #86 · Haven · Brimstone · A default post-plant · from A Main (box) (déjà dans la release)
+- validé : #87 · Haven · Brimstone · C retake molly for Cubby · from C Site (defense) (déjà dans la release)
+- validé : #56 · Haven · Phoenix · Cubby molly · from C Long (attack) (déjà dans la release)
+- validé : #89 · Haven · Brimstone · B default post-plant · from Attacker Spawn (déjà dans la release)
+- validé : #62 · Haven · Brimstone · A Short post-plant · from A Long (déjà dans la release)
+- validé : #30 · Sunset · Brimstone · A default post-plant · from Elbow (déjà dans la release)
+- validé : #69 · Sunset · Brimstone · A open post-plant · from CT (déjà dans la release)
+- validé : #29 · Sunset · Brimstone · B default post-plant · from Spawn (déjà dans la release)
+- validé : #31 · Sunset · Brimstone · B default post-plant · from Mid (déjà dans la release)
+- validé : #203 · Haven · Waylay · Garage push nade · defense (déjà dans la release)
+- validé : #202 · Haven · Waylay · C box nade · from Cubby (déjà dans la release)
+- validé : #54 · Haven · Phoenix · Invisible Blaze for Heaven · from A Site (attack) (déjà dans la release)
+- validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
+- validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
+
+54 line up(s) validée(s) sur 57 fil(s).
