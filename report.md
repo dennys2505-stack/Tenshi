@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T15:38:39.106Z
+# Tâche « montage » — 2026-12-04T15:40:50.713Z
 
 - Dossier Drive : 45 fichier(s) (vidéos + musiques)
   (détail : 45 fichier(s), méthode : vue embarquée)
@@ -47,8 +47,8 @@
   43. MedalTVValorant20261204162104580.mp4
   44. MedalTVValorant20261204162538103.mp4
   45. MedalTVValorant20261204163201285.mp4
-## Planches
+## Images pour le site
 
-- 1578431557096706049 : dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)
-- 1578432445030604974 : dossier Drive, clip le plus proche (MedalTVValorant20261204162538103.mp4)
-- 1578434103324180581 : dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)
+- ❌ 1578431557096706049 : ValueError: unknown file extension: .00
+- ❌ 1578432445030604974 : ValueError: unknown file extension: .00
+- ❌ 1578434103324180581 : ValueError: unknown file extension: .00
