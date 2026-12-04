@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T17:24:16.044Z
+# Tâche « montage » — 2026-12-04T17:28:34.180Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -55,11 +55,11 @@
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 49 message(s) lus
-- Message 1578436269925732538 du 2026-12-04T15:42:12.678000+00:00
-- Consigne : equivalent #225 soit post plant soit anti plant ( donc attaque et defense ) shock dart sova vers default A depuis cave sur summit
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204164107191.mp4) : 38.9 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
-- Montage horizontal : 15.9 s, 18.1 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 15.9 s, 17.9 Mo → out/montage/montage-vertical.mp4
+- Message 1578437337661313267 du 2026-12-04T15:46:27.246000+00:00
+- Consigne : equivalent de la #182 , post plant ou anti plant B default depuis B gym (porte fermer ) summit , point de repere viseur
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204164506483.mp4) : 39.3 Mo, 1920×1080, 5000000/83333 ips, 30.3 s
+- Montage horizontal : 16.3 s, 18.3 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 16.3 s, 17.5 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
