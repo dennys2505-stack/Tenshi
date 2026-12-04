@@ -1,70 +1,12 @@
-# Tâche « montage » — 2026-12-04T17:41:27.995Z
+# Tâche « montage » — 2026-12-04T18:14:35.613Z
 
-- Dossier Drive : 50 fichier(s) (vidéos + musiques)
-  (détail : 50 fichier(s), méthode : vue embarquée)
-  1. MedalTVValorant20261123212447605.mp4
-  2. MedalTVValorant20261125015306089.mp4
-  3. MedalTVValorant20261125015950046.mp4
-  4. MedalTVValorant20261125021106911.mp4
-  5. MedalTVValorant20261125233113476.mp4
-  6. MedalTVValorant20261125233653371.mp4
-  7. MedalTVValorant20261125233929782.mp4
-  8. MedalTVValorant20261126201407577.mp4
-  9. MedalTVValorant20261126201653638.mp4
-  10. MedalTVValorant20261126202004163.mp4
-  11. MedalTVValorant20261126202354194.mp4
-  12. MedalTVValorant20261126202746941.mp4
-  13. MedalTVValorant20261126203242509.mp4
-  14. MedalTVValorant20261126203755259.mp4
-  15. MedalTVValorant20261126204125522.mp4
-  16. MedalTVValorant20261126204302768.mp4
-  17. MedalTVValorant20261126204725310.mp4
-  18. MedalTVValorant20261128002012117.mp4
-  19. MedalTVValorant20261128002556645.mp4
-  20. MedalTVValorant20261128004101405.mp4
-  21. MedalTVValorant20261128004456450.mp4
-  22. MedalTVValorant20261128004758477.mp4
-  23. MedalTVValorant20261128005205911.mp4
-  24. MedalTVValorant20261128005635370.mp4
-  25. MedalTVValorant20261129233456801.mp4
-  26. MedalTVValorant20261129233730743.mp4
-  27. MedalTVValorant20261129234143012.mp4
-  28. MedalTVValorant20261129234557327.mp4
-  29. MedalTVValorant20261129234916368.mp4
-  30. MedalTVValorant20261129235144646.mp4
-  31. MedalTVValorant20261130193257775.mp4
-  32. MedalTVValorant20261130193547950.mp4
-  33. MedalTVValorant20261130194917440.mp4
-  34. MedalTVValorant20261130195740666.mp4
-  35. MedalTVValorant20261130201631989.mp4
-  36. MedalTVValorant20261130201854204.mp4
-  37. MedalTVValorant20261130202335644.mp4
-  38. MedalTVValorant20261202205829434.mp4
-  39. MedalTVValorant20261202210239639.mp4
-  40. MedalTVValorant20261202210918978.mp4
-  41. MedalTVValorant20261202211338690.mp4
-  42. MedalTVValorant20261202211607252.mp4
-  43. MedalTVValorant20261204162104580.mp4
-  44. MedalTVValorant20261204162538103.mp4
-  45. MedalTVValorant20261204163201285.mp4
-  46. MedalTVValorant20261204164107191.mp4
-  47. MedalTVValorant20261204164506483.mp4
-  48. MedalTVValorant20261204165743317.mp4
-  49. MedalTVValorant20261204170735541.mp4
-  50. MedalTVValorant20261204171008143.mp4
-## Montage — étape 1 : récupération
-
-- Salon : #video-line-up-a-monter — 49 message(s) lus
-- Message 1578443683546792101 du 2026-12-04T16:11:40.223000+00:00
-- Consigne : nouveau , pheonix attaque B molly derriere box droite B site , point de repere viseur sur l etoile depuis Main B
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204171008143.mp4) : 38.6 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
-- Montage horizontal : 17.2 s, 17.7 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 17.2 s, 17.4 Mo → out/montage/montage-vertical.mp4
-- Envoi montage-horizontal.mp4 dans le fil : 200 ✅
-- Envoi montage-vertical.mp4 dans le fil : 200 ✅
-- 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
+- validé : #242 · Summit · Phoenix · B default molly · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-242-vertical.mp4
+- validé : #241 · Summit · Phoenix · A default molly · from A Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-241-vertical.mp4
+- validé : #182 · Summit · Sova · B default shock dart · from B Gym → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-sova-182-vertical.mp4
+- validé : #225 · Summit · Sova · A default shock dart · from A Cave → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-sova-225-vertical.mp4
+- validé : #243 · Summit · Phoenix · B molly behind the right box · from B Main → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-243-vertical.mp4
 - validé : #59 · Summit · Phoenix · A main defense — molly + flash (déjà dans la release)
 - validé : #58 · Summit · Phoenix · B defense — molly on the push (déjà dans la release)
 - validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
@@ -123,4 +65,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-57 line up(s) validée(s) sur 65 fil(s).
+62 line up(s) validée(s) sur 65 fil(s).
