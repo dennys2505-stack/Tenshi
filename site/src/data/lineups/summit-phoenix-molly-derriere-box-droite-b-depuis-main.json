@@ -1,0 +1,41 @@
+{
+  "map": "Summit",
+  "agent": "Phoenix",
+  "also": [],
+  "side": "Attaque",
+  "reveal": false,
+  "video": "",
+  "credit": "",
+  "id": "summit-phoenix-molly-derriere-box-droite-b-depuis-main",
+  "num": 243,
+  "site": "B",
+  "title": "Molly derrière la box droite de B depuis Main",
+  "notes": [],
+  "images": [
+    {
+      "src": "/img/lineups/own-summit-phoenix-243-position.jpg",
+      "cap": "Position : se placer sur l'endroit tiré (B Main)"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-243-visee.jpg",
+      "cap": "Repère : viseur sur l'étoile"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-243-resultat.jpg",
+      "cap": "Résultat"
+    }
+  ],
+  "from": [
+    0.207,
+    0.53
+  ],
+  "to": [
+    0.185,
+    0.36
+  ],
+  "checked": true,
+  "own": true,
+  "ownAt": "2026-12-04T18:20:00+01:00",
+  "loop": "/vid/summit-phoenix-243.mp4",
+  "impact": 3.6
+}

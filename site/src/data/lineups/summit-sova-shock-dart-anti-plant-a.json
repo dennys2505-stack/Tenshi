@@ -5,19 +5,23 @@
   "agent": "Sova",
   "side": "Défense",
   "site": "A",
-  "title": "shock dart anti plant A",
+  "title": "Shock dart A default depuis A Cave (post plant ou anti plant)",
   "notes": [
     "Full charge 2 rebond"
   ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/05c1758c70e2.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-summit-sova-225-position.jpg",
+      "cap": "Position : se placer sur l'endroit tiré (A Cave)"
     },
     {
-      "src": "/img/lineups/7b241656e81b.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-summit-sova-225-visee.jpg",
+      "cap": "Repère : viseur (charge pleine, 2 rebonds)"
+    },
+    {
+      "src": "/img/lineups/own-summit-sova-225-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -36,5 +40,13 @@
       ]
     }
   ],
-  "ability": "shock"
+  "ability": "shock",
+  "own": true,
+  "ownAt": "2026-12-04T18:20:00+01:00",
+  "loop": "/vid/summit-sova-225.mp4",
+  "impact": 3.0,
+  "to": [
+    0.886,
+    0.441
+  ]
 }

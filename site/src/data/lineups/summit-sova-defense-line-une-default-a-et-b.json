@@ -5,19 +5,23 @@
   "agent": "Sova",
   "side": "Défense",
   "site": "B",
-  "title": "Défense, line une default A et B",
+  "title": "Shock dart B default depuis B Gym (post plant ou anti plant)",
   "notes": [
     "Full charge 2 rebonds"
   ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/0597a37cfdb3.jpg",
-      "cap": "Repère de visée"
+      "src": "/img/lineups/own-summit-sova-182-position.jpg",
+      "cap": "Position : se placer sur l'endroit tiré (B Gym, porte fermée)"
     },
     {
-      "src": "/img/lineups/bb9d4ab716a4.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-sova-182-visee.jpg",
+      "cap": "Repère : viseur (charge pleine, 2 rebonds)"
+    },
+    {
+      "src": "/img/lineups/own-summit-sova-182-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -40,5 +44,13 @@
         0.334
       ]
     }
+  ],
+  "own": true,
+  "ownAt": "2026-12-04T18:20:00+01:00",
+  "loop": "/vid/summit-sova-182.mp4",
+  "impact": 2.7,
+  "to": [
+    0.155,
+    0.337
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "map": "Summit",
+  "agent": "Phoenix",
+  "also": [],
+  "side": "Attaque",
+  "reveal": false,
+  "video": "",
+  "credit": "",
+  "id": "summit-phoenix-post-plant-a-default-depuis-main",
+  "num": 241,
+  "site": "A",
+  "title": "Molly post plant A default depuis Main",
+  "notes": [
+    "Marche aussi pour clear le coin droit du site A"
+  ],
+  "images": [
+    {
+      "src": "/img/lineups/own-summit-phoenix-241-position.jpg",
+      "cap": "Position : se placer sur l'endroit tiré (A Main)"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-241-visee.jpg",
+      "cap": "Repère : viseur"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-241-resultat.jpg",
+      "cap": "Résultat"
+    }
+  ],
+  "from": [
+    0.77,
+    0.555
+  ],
+  "to": [
+    0.886,
+    0.441
+  ],
+  "checked": true,
+  "own": true,
+  "ownAt": "2026-12-04T18:20:00+01:00",
+  "loop": "/vid/summit-phoenix-241.mp4",
+  "impact": 3.0
+}

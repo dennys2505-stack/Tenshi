@@ -183,7 +183,12 @@
     "Post plant A open depuis Main": "A open post-plant from Main",
     "Post plant B default depuis devant le TP": "B default post-plant from in front of the teleporter",
     "Molly push défense B": "B defense molly on the push",
-    "Molly + flash défense A main": "A Main defense molly + flash"
+    "Molly + flash défense A main": "A Main defense molly + flash",
+    "Molly derrière la box droite de B depuis Main": "Molly behind the right B box from B Main",
+    "Molly post plant A default depuis Main": "A default post-plant molly from A Main",
+    "Molly post plant B default depuis Main": "B default post-plant molly from B Main",
+    "Shock dart B default depuis B Gym (post plant ou anti plant)": "B default shock dart from B Gym (post-plant or anti-plant)",
+    "Shock dart A default depuis A Cave (post plant ou anti plant)": "A default shock dart from A Cave (post-plant or anti-plant)"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -240,7 +245,8 @@
     "Marche aussi pour KAY/O, Killjoy et Deadlock.": "Also works for KAY/O, Killjoy and Deadlock.",
     "Marche aussi pour Killjoy et Gekko (même position, même visée).": "Also works for Killjoy and Gekko (same spot, same aim).",
     "Marche aussi pour Killjoy et Gekko : même position, repère = l’icône au-dessus du E sur le bord du toit.": "Also works for Killjoy and Gekko: same spot, aim = the icon above E on the roof edge.",
-    "Regarder le point indiqué avant de lancer la flash": "Look at the marked spot before throwing the flash"
+    "Regarder le point indiqué avant de lancer la flash": "Look at the marked spot before throwing the flash",
+    "Marche aussi pour clear le coin droit du site A": "Also works to clear the right corner of A site"
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
@@ -352,6 +358,12 @@
     "Résultat : molly dans B Main": "Result: molly in B Main",
     "Position : se placer sur l'endroit tiré": "Position: stand on the spot you shot",
     "Repère molly : viseur sur la pointe du rocher": "Molly aim: crosshair on the rock tip",
-    "Flash en main : regarder ce point puis la lancer": "Flash in hand: look at this spot, then throw it"
+    "Flash en main : regarder ce point puis la lancer": "Flash in hand: look at this spot, then throw it",
+    "Position : se placer sur l'endroit tiré (B Main)": "Position: stand on the marked spot (B Main)",
+    "Repère : viseur sur l'étoile": "Aim: crosshair on the star",
+    "Position : se placer sur l'endroit tiré (A Main)": "Position: stand on the marked spot (A Main)",
+    "Repère : viseur (courir, sauter, lancer)": "Aim: crosshair (run, jump, throw)",
+    "Position : se placer sur l'endroit tiré (B Gym, porte fermée)": "Position: stand on the marked spot (B Gym, door closed)",
+    "Position : se placer sur l'endroit tiré (A Cave)": "Position: stand on the marked spot (A Cave)"
   }
 }

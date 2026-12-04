@@ -1,0 +1,43 @@
+{
+  "map": "Summit",
+  "agent": "Phoenix",
+  "also": [],
+  "side": "Attaque",
+  "reveal": false,
+  "video": "",
+  "credit": "",
+  "id": "summit-phoenix-post-plant-b-default-depuis-main",
+  "num": 242,
+  "site": "B",
+  "title": "Molly post plant B default depuis Main",
+  "notes": [
+    "Courir, sauter, lancer"
+  ],
+  "images": [
+    {
+      "src": "/img/lineups/own-summit-phoenix-242-position.jpg",
+      "cap": "Position : se placer sur l'endroit tiré (B Main)"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-242-visee.jpg",
+      "cap": "Repère : viseur (courir, sauter, lancer)"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-242-resultat.jpg",
+      "cap": "Résultat"
+    }
+  ],
+  "from": [
+    0.197,
+    0.517
+  ],
+  "to": [
+    0.155,
+    0.337
+  ],
+  "checked": true,
+  "own": true,
+  "ownAt": "2026-12-04T18:20:00+01:00",
+  "loop": "/vid/summit-phoenix-242.mp4",
+  "impact": 4.7
+}
