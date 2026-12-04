@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T16:35:37.724Z
+# Tâche « montage » — 2026-12-04T16:37:43.009Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -54,15 +54,22 @@
   50. MedalTVValorant20261204171008143.mp4
 ## Images pour le site
 
-- z-a-00.jpg (1578431557096706049, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 113433 octets
-- z-a-01.jpg (1578431557096706049, 24.1 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 117913 octets
-- z-a-02.jpg (1578431557096706049, 24.2 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121394 octets
-- z-a-03.jpg (1578431557096706049, 24.3 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121945 octets
-- z-a-04.jpg (1578431557096706049, 24.4 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121367 octets
-- z-a-05.jpg (1578431557096706049, 24.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 104586 octets
-- z-a-06.jpg (1578431557096706049, 24.6 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 120959 octets
-- z-a-07.jpg (1578431557096706049, 24.7 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 119071 octets
-- z-a-08.jpg (1578431557096706049, 24.8 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121484 octets
-- z-c-29.jpg (1578434103324180581, 29 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 143459 octets
-- z-c-30.jpg (1578434103324180581, 30 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 153309 octets
-- ❌ 1578434103324180581 : FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp25ieegpy/f.png'
+- z-c0-00.jpg (1578434103324180581, 0 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78386 octets
+- z-c0-01.jpg (1578434103324180581, 0.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78583 octets
+- z-c0-02.jpg (1578434103324180581, 0.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78194 octets
+- z-c0-03.jpg (1578434103324180581, 0.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 81515 octets
+- z-c0-04.jpg (1578434103324180581, 1 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 81403 octets
+- z-c0-05.jpg (1578434103324180581, 1.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 81393 octets
+- z-c0-06.jpg (1578434103324180581, 1.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78017 octets
+- z-c0-07.jpg (1578434103324180581, 1.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 77843 octets
+- z-c0-08.jpg (1578434103324180581, 2 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 77864 octets
+- z-c0-09.jpg (1578434103324180581, 2.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78965 octets
+- z-c0-10.jpg (1578434103324180581, 2.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78847 octets
+- z-c0-11.jpg (1578434103324180581, 2.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 79054 octets
+- z-c0-12.jpg (1578434103324180581, 3 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78712 octets
+- z-c0-13.jpg (1578434103324180581, 3.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78565 octets
+- z-c0-14.jpg (1578434103324180581, 3.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78908 octets
+- z-c0-15.jpg (1578434103324180581, 3.75 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78712 octets
+- z-c0-16.jpg (1578434103324180581, 4 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 79044 octets
+- z-c0-17.jpg (1578434103324180581, 4.25 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 78804 octets
+- z-c0-18.jpg (1578434103324180581, 4.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 163680 octets
