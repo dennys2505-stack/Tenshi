@@ -1,7 +1,6 @@
 {
   "map": "Summit",
   "agent": "Phoenix",
-  "also": [],
   "side": "Attaque",
   "reveal": false,
   "video": "",
@@ -30,8 +29,8 @@
     0.53
   ],
   "to": [
-    0.185,
-    0.36
+    0.211,
+    0.419
   ],
   "checked": true,
   "own": true,
