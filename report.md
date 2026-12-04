@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T16:33:03.436Z
+# Tâche « montage » — 2026-12-04T16:34:07.687Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,10 +52,10 @@
   48. MedalTVValorant20261204165743317.mp4
   49. MedalTVValorant20261204170735541.mp4
   50. MedalTVValorant20261204171008143.mp4
-- Fil #58 : #58 · Summit · Phoenix · B defense — molly on the push (1578432445030604974)
-## Fil 1578432445030604974 (200)
+- Fil #179 : #179 · Summit · Viper · B defense — one way (1578434103324180581)
+## Fil 1578434103324180581 (200)
 
-- 2026-12-04T16:00 [bot] 
-- 2026-12-04T16:00 [bot] 🎬 #58 Summit Phoenix — molly push défense B [pièce jointe montage-horizontal.mp4]
-- 2026-12-04T16:00 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-04T16:06 [bot] ✅ Validé — vertical à publier : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-58-vertical.mp4
+- 2026-12-04T16:05 [bot] 
+- 2026-12-04T16:05 [bot] 🎬 #179 Summit Viper — one way défense B [pièce jointe montage-horizontal.mp4]
+- 2026-12-04T16:06 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-04T16:06 [toi] tu n as pas mis comment mettre l orb
