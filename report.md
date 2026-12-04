@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T20:37:21.779Z
+# Tâche « montage » — 2026-12-04T20:38:38.260Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,12 +52,12 @@
   48. MedalTVValorant20261204165743317.mp4 (dossier Montée)
   49. MedalTVValorant20261204170735541.mp4 (dossier Montée)
   50. MedalTVValorant20261204171008143.mp4 (dossier Montée)
-- Fil #242 : #242 · Summit · Phoenix · B default molly · from B Main (1578442863577145479)
-## Fil 1578442863577145479 (200)
+- Fil #243 : #243 · Summit · Phoenix · B molly behind the right box · from B Main (1578443683546792101)
+## Fil 1578443683546792101 (200)
 
-- 2026-12-04T17:10 [bot] 
-- 2026-12-04T17:10 [bot] 🎬 #242 · Summit · Phoenix · B default molly · from B Main — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
-- 2026-12-04T17:10 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-04T17:36 [bot] 🎬 v2 (sans retour en arrière) #242 · Summit · Phoenix · B default molly · from B Main — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
-- 2026-12-04T17:36 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-04T18:13 [bot] ✅ Validé — vertical à publier : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-242-vertical.mp4
+- 2026-12-04T17:14 [bot] 
+- 2026-12-04T17:14 [bot] 🎬 #243 · Summit · Phoenix · B molly behind the right box · from B Main — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
+- 2026-12-04T17:14 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-04T17:40 [bot] 🎬 v2 (sans retour en arrière) #243 · Summit · Phoenix · B molly behind the right box · from B Main — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
+- 2026-12-04T17:40 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-04T18:13 [bot] ✅ Validé — vertical à publier : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-243-vertical.mp4
