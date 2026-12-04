@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T17:33:38.432Z
+# Tâche « montage » — 2026-12-04T17:37:56.162Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -55,12 +55,11 @@
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 49 message(s) lus
-- Message 1578440504595709975 du 2026-12-04T15:59:02.302000+00:00
-- Consigne : nouveau , post plant A default depuis Main ou clear le corner droit du site A depuis main 
-molly , point de repere viseur summit
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204165743317.mp4) : 39.1 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
-- Montage horizontal : 16.2 s, 17.8 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 16.2 s, 17.2 Mo → out/montage/montage-vertical.mp4
+- Message 1578442863577145479 du 2026-12-04T16:08:24.727000+00:00
+- Consigne : nouveau , molly post plant summit B default depuis main avec pheonix , point de viser viseur , courir sauter lancer
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204170735541.mp4) : 39.3 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
+- Montage horizontal : 16.7 s, 18.0 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 16.7 s, 17.3 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
