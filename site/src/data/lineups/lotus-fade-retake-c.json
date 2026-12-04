@@ -8,7 +8,24 @@
   "title": "Retake C",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/61b32440d731.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/a04fdc6cebfd.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/50a735fa6685.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/c52cd991870d.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.144,

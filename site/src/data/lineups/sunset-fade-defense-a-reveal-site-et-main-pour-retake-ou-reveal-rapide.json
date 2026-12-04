@@ -8,7 +8,24 @@
   "title": "Défense A reveal site et main pour retake ou reveal rapide",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/61a954ee9d77.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/663ddcfae813.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/f5536479515d.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/008acb9fce3e.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": null,
   "video": "https://www.instagram.com/reel/DgfYBmsMFPR/?evlk=OXd5YmxvNnVrZTNu",

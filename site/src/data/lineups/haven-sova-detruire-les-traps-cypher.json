@@ -10,7 +10,24 @@
     "Depuis la défense vers l attaque A haven"
   ],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/c0971398cbee.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/12f2f08ffed9.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/cbd80814ebde.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/d658e347d442.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.364,

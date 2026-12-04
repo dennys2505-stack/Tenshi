@@ -8,7 +8,24 @@
   "title": "Défense info rapide en A reveal fade",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/a70d3fde76ac.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/e83d35422e1e.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/783f4d5f9418.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/c97ad86015a3.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.726,
