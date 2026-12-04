@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T17:17:14.251Z
+# Tâche « montage » — 2026-12-04T17:20:03.271Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,20 +52,10 @@
   48. MedalTVValorant20261204165743317.mp4
   49. MedalTVValorant20261204170735541.mp4
   50. MedalTVValorant20261204171008143.mp4
-## Images pour le site
+## Vidéos en boucle pour le site
 
-- own-summit-sova-225-position.jpg (1578436269925732538, 21.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164107191.mp4)) : 85312 octets
-- own-summit-sova-225-visee.jpg (1578436269925732538, 25.4 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164107191.mp4)) : 134873 octets
-- own-summit-sova-225-resultat.jpg (1578436269925732538, 28.8 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164107191.mp4)) : 126196 octets
-- own-summit-sova-182-position.jpg (1578437337661313267, 20.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164506483.mp4)) : 106399 octets
-- own-summit-sova-182-visee.jpg (1578437337661313267, 26.3 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164506483.mp4)) : 158439 octets
-- own-summit-sova-182-resultat.jpg (1578437337661313267, 29.2 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164506483.mp4)) : 150831 octets
-- own-summit-phoenix-241-position.jpg (1578440504595709975, 19 s, dossier Drive, clip le plus proche (MedalTVValorant20261204165743317.mp4)) : 108985 octets
-- own-summit-phoenix-241-visee.jpg (1578440504595709975, 21.9 s, dossier Drive, clip le plus proche (MedalTVValorant20261204165743317.mp4)) : 133739 octets
-- own-summit-phoenix-241-resultat.jpg (1578440504595709975, 25.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204165743317.mp4)) : 155265 octets
-- own-summit-phoenix-242-position.jpg (1578442863577145479, 20 s, dossier Drive, clip le plus proche (MedalTVValorant20261204170735541.mp4)) : 88768 octets
-- own-summit-phoenix-242-visee.jpg (1578442863577145479, 22.3 s, dossier Drive, clip le plus proche (MedalTVValorant20261204170735541.mp4)) : 150541 octets
-- own-summit-phoenix-242-resultat.jpg (1578442863577145479, 27 s, dossier Drive, clip le plus proche (MedalTVValorant20261204170735541.mp4)) : 163365 octets
-- own-summit-phoenix-243-position.jpg (1578443683546792101, 19.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204171008143.mp4)) : 132795 octets
-- own-summit-phoenix-243-visee.jpg (1578443683546792101, 23.2 s, dossier Drive, clip le plus proche (MedalTVValorant20261204171008143.mp4)) : 136902 octets
-- own-summit-phoenix-243-resultat.jpg (1578443683546792101, 27.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204171008143.mp4)) : 140859 octets
+- summit-sova-225.mp4 (1578436269925732538, 25→29.8 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164107191.mp4)) : 429 Ko
+- summit-sova-182.mp4 (1578437337661313267, 25.8→30 s, dossier Drive, clip le plus proche (MedalTVValorant20261204164506483.mp4)) : 502 Ko
+- summit-phoenix-241.mp4 (1578440504595709975, 21→27 s, dossier Drive, clip le plus proche (MedalTVValorant20261204165743317.mp4)) : 465 Ko
+- summit-phoenix-242.mp4 (1578442863577145479, 21.8→28.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204170735541.mp4)) : 659 Ko
+- summit-phoenix-243.mp4 (1578443683546792101, 22.5→29.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204171008143.mp4)) : 668 Ko
