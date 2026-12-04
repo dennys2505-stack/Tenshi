@@ -181,7 +181,9 @@
     "Reveal A main depuis tree": "A Main reveal from Tree",
     "Reveal retake A": "A retake reveal",
     "Post plant A open depuis Main": "A open post-plant from Main",
-    "Post plant B default depuis devant le TP": "B default post-plant from in front of the teleporter"
+    "Post plant B default depuis devant le TP": "B default post-plant from in front of the teleporter",
+    "Molly push défense B": "B defense molly on the push",
+    "Molly + flash défense A main": "A Main defense molly + flash"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -237,7 +239,8 @@
     "Lancer normal (pas de lancer court).": "Normal throw (not a short throw).",
     "Marche aussi pour KAY/O, Killjoy et Deadlock.": "Also works for KAY/O, Killjoy and Deadlock.",
     "Marche aussi pour Killjoy et Gekko (même position, même visée).": "Also works for Killjoy and Gekko (same spot, same aim).",
-    "Marche aussi pour Killjoy et Gekko : même position, repère = l’icône au-dessus du E sur le bord du toit.": "Also works for Killjoy and Gekko: same spot, aim = the icon above E on the roof edge."
+    "Marche aussi pour Killjoy et Gekko : même position, repère = l’icône au-dessus du E sur le bord du toit.": "Also works for Killjoy and Gekko: same spot, aim = the icon above E on the roof edge.",
+    "Regarder le point indiqué avant de lancer la flash": "Look at the marked spot before throwing the flash"
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
@@ -343,6 +346,15 @@
     "Repère Gekko : l’icône du Mosh (E) sur le bord du toit": "Gekko aim: Mosh icon (E) on the roof edge",
     "Repère : l’icône du couteau (E) sur le bord du toit": "Aim: knife icon (E) on the roof edge",
     "Repère : l’icône de la tourelle (E) sur le bord du toit": "Aim: turret icon (E) on the roof edge",
-    "Repère : l’icône du Mosh (E) sur le bord du toit": "Aim: Mosh icon (E) on the roof edge"
+    "Repère : l’icône du Mosh (E) sur le bord du toit": "Aim: Mosh icon (E) on the roof edge",
+    "Position : sur le symbole au sol": "Position: on the floor symbol",
+    "Repère : le viseur": "Aim: the crosshair",
+    "Résultat : molly dans B Main": "Result: molly in B Main",
+    "Position : se placer sur l'endroit tiré": "Position: stand on the spot you shot",
+    "Repère molly : viseur sur la pointe du rocher": "Molly aim: crosshair on the rock tip",
+    "Flash : regarder ce point puis lancer la flash": "Flash: look at this spot, then throw the flash",
+    "Position : fenêtre de B Tower": "Position: B Tower window",
+    "Poser l'orbe sur le haut de la caisse": "Place the orb on top of the box",
+    "Résultat : one way vu depuis B Main": "Result: one way seen from B Main"
   }
 }

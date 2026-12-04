@@ -4,22 +4,28 @@
   "map": "Summit",
   "agent": "Phoenix",
   "side": "Défense",
-  "site": "B",
-  "title": "Grenade push defense A",
-  "notes": [],
+  "site": "A",
+  "title": "Molly + flash défense A main",
+  "notes": [
+    "Regarder le point indiqué avant de lancer la flash"
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/93beec3f04c7.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-phoenix-59-position.jpg",
+      "cap": "Position : se placer sur l'endroit tiré"
     },
     {
-      "src": "/img/lineups/be4daab34ceec.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-phoenix-59-visee.jpg",
+      "cap": "Repère molly : viseur sur la pointe du rocher"
     },
     {
-      "src": "/img/lineups/b51705e2a8c2c.jpg",
-      "cap": ""
+      "src": "/img/lineups/own-summit-phoenix-59-flash.jpg",
+      "cap": "Flash : regarder ce point puis lancer la flash"
+    },
+    {
+      "src": "/img/lineups/own-summit-phoenix-59-resultat.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [
@@ -36,5 +42,9 @@
   "source": {
     "message": "1529564678387138591"
   },
-  "checked": true
+  "checked": true,
+  "loop": "/vid/summit-phoenix-59.mp4",
+  "own": true,
+  "ownAt": "2026-12-04T17:00:00+01:00",
+  "impact": 4.0
 }
