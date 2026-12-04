@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T20:33:56.874Z
+# Tâche « montage » — 2026-12-04T20:35:58.094Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,12 +52,12 @@
   48. MedalTVValorant20261204165743317.mp4 (dossier Montée)
   49. MedalTVValorant20261204170735541.mp4 (dossier Montée)
   50. MedalTVValorant20261204171008143.mp4 (dossier Montée)
-- Fil #182 : #182 · Summit · Sova · B default shock dart · from B Gym (1578437337661313267)
-## Fil 1578437337661313267 (200)
+- Fil #241 : #241 · Summit · Phoenix · A default molly · from A Main (1578440504595709975)
+## Fil 1578440504595709975 (200)
 
-- 2026-12-04T17:01 [bot] 
-- 2026-12-04T17:01 [bot] 🎬 #182 · Summit · Sova · B default shock dart · from B Gym — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
-- 2026-12-04T17:01 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-04T17:27 [bot] 🎬 v2 (sans retour en arrière) #182 · Summit · Sova · B default shock dart · from B Gym — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
-- 2026-12-04T17:27 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-04T18:13 [bot] ✅ Validé — vertical à publier : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-sova-182-vertical.mp4
+- 2026-12-04T17:06 [bot] 
+- 2026-12-04T17:06 [bot] 🎬 #241 · Summit · Phoenix · A default molly · from A Main — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
+- 2026-12-04T17:06 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-04T17:32 [bot] 🎬 v2 (sans retour en arrière) #241 · Summit · Phoenix · A default molly · from A Main — dis-moi ce qu'il faut corriger 🙂 [pièce jointe montage-horizontal.mp4]
+- 2026-12-04T17:32 [bot]  [pièce jointe montage-vertical.mp4]
+- 2026-12-04T18:13 [bot] ✅ Validé — vertical à publier : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-241-vertical.mp4
