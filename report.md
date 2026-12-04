@@ -1,7 +1,7 @@
-# Tâche « montage » — 2026-12-04T15:55:26.179Z
+# Tâche « montage » — 2026-12-04T16:01:26.313Z
 
-- Dossier Drive : 47 fichier(s) (vidéos + musiques)
-  (détail : 47 fichier(s), méthode : vue embarquée)
+- Dossier Drive : 48 fichier(s) (vidéos + musiques)
+  (détail : 48 fichier(s), méthode : vue embarquée)
   1. MedalTVValorant20261123212447605.mp4
   2. MedalTVValorant20261125015306089.mp4
   3. MedalTVValorant20261125015950046.mp4
@@ -49,15 +49,15 @@
   45. MedalTVValorant20261204163201285.mp4
   46. MedalTVValorant20261204164107191.mp4
   47. MedalTVValorant20261204164506483.mp4
+  48. MedalTVValorant20261204165743317.mp4
 ## Montage — étape 1 : récupération
 
 - Salon : #video-line-up-a-monter — 51 message(s) lus
-- Message 1578431557096706049 du 2026-12-04T15:23:29.052000+00:00
-- Consigne : equivalent #59 defense A main agressif avec molly et flash 
-pheonix summut , point de repere le viseur (je regarde un endroit avant de flash , tu sais prendre cette image et mettre un point pour dire que je flash ?) on test
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4) : 39.3 Mo, 1920×1080, 5000000/83333 ips, 30.2 s
-- Montage horizontal : 19.3 s, 17.6 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 19.3 s, 17.3 Mo → out/montage/montage-vertical.mp4
+- Message 1578432445030604974 du 2026-12-04T15:27:00.752000+00:00
+- Consigne : equivalent de la #58 , molly push defense B sur summit , point de viser le viseur ( je ne saute pas dans ma video donc tu peux enlever la mantion)
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204162538103.mp4) : 39.0 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
+- Montage horizontal : 17.1 s, 17.8 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 17.1 s, 17.7 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
@@ -119,4 +119,4 @@ pheonix summut , point de repere le viseur (je regarde un endroit avant de flash
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-55 line up(s) validée(s) sur 58 fil(s).
+55 line up(s) validée(s) sur 59 fil(s).
