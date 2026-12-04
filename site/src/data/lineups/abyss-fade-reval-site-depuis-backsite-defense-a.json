@@ -1,0 +1,23 @@
+{
+  "id": "abyss-fade-reval-site-depuis-backsite-defense-a",
+  "num": 244,
+  "map": "Abyss",
+  "agent": "Fade",
+  "side": "Défense",
+  "site": "A",
+  "title": "Reval site depuis backsite défense A",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.424,
+    0.095
+  ],
+  "video": "https://www.instagram.com/reel/DfcFGHCujQN/?knvt=MW83c3R1cWI5aWF6Yw==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1578508089294979152"
+  }
+}

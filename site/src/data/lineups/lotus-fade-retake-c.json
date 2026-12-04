@@ -1,0 +1,23 @@
+{
+  "id": "lotus-fade-retake-c",
+  "num": 247,
+  "map": "Lotus",
+  "agent": "Fade",
+  "side": "Défense",
+  "site": "C",
+  "title": "Retake C",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.144,
+    0.412
+  ],
+  "video": "https://www.instagram.com/reel/Dgc1U_0MOC6/?bqrl=MWl2cDV5bzlqMG0wYg==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1577810002553602088"
+  }
+}

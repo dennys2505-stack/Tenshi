@@ -1,0 +1,23 @@
+{
+  "id": "bind-fade-defense-info-rapide-en-a-reveal-fade",
+  "num": 245,
+  "map": "Bind",
+  "agent": "Fade",
+  "side": "Défense",
+  "site": "A",
+  "title": "Défense info rapide en A reveal fade",
+  "notes": [],
+  "reveal": true,
+  "images": [],
+  "from": null,
+  "to": [
+    0.726,
+    0.324
+  ],
+  "video": "https://www.instagram.com/reel/DetfAkhOPcQ/?jplx=MWY1azhpY2h4bWcyOA==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1578471878979362927"
+  }
+}

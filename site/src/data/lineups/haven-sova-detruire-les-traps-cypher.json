@@ -1,0 +1,25 @@
+{
+  "id": "haven-sova-detruire-les-traps-cypher",
+  "num": 246,
+  "map": "Haven",
+  "agent": "Sova",
+  "side": "Défense",
+  "site": "A",
+  "title": "Détruire les traps cypher",
+  "notes": [
+    "Depuis la défense vers l attaque A haven"
+  ],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.364,
+    0.165
+  ],
+  "video": "https://www.instagram.com/reel/DgZ9jwqh0_Q/?lqvp=NDduOWE2b2hkbmll",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1578208300804219000"
+  }
+}
