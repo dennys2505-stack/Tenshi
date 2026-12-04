@@ -10,22 +10,15 @@
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/own-summit-viper-179-position.jpg",
-      "cap": "Position : fenêtre de B Tower"
+      "src": "/img/lineups/b03d09194e5d.jpg",
+      "cap": ""
     },
     {
-      "src": "/img/lineups/own-summit-viper-179-visee.jpg",
-      "cap": "Poser l'orbe sur le haut de la caisse"
-    },
-    {
-      "src": "/img/lineups/own-summit-viper-179-resultat.jpg",
-      "cap": "Résultat : one way vu depuis B Main"
+      "src": "/img/lineups/9f1ec1520ec0u.jpg",
+      "cap": ""
     }
   ],
-  "from": [
-    0.121,
-    0.211
-  ],
+  "from": null,
   "to": [
     0.153,
     0.305
@@ -35,10 +28,5 @@
   "auto": true,
   "source": {
     "message": "1531602926114701445"
-  },
-  "loop": "/vid/summit-viper-179.mp4",
-  "own": true,
-  "ownAt": "2026-12-04T17:00:00+01:00",
-  "checked": true,
-  "impact": 2.3
+  }
 }
