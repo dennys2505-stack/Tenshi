@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T16:01:26.313Z
+# Tâche « montage » — 2026-12-04T16:07:00.838Z
 
 - Dossier Drive : 48 fichier(s) (vidéos + musiques)
   (détail : 48 fichier(s), méthode : vue embarquée)
@@ -52,17 +52,19 @@
   48. MedalTVValorant20261204165743317.mp4
 ## Montage — étape 1 : récupération
 
-- Salon : #video-line-up-a-monter — 51 message(s) lus
-- Message 1578432445030604974 du 2026-12-04T15:27:00.752000+00:00
-- Consigne : equivalent de la #58 , molly push defense B sur summit , point de viser le viseur ( je ne saute pas dans ma video donc tu peux enlever la mantion)
-- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204162538103.mp4) : 39.0 Mo, 1920×1080, 5000000/83333 ips, 30.0 s
-- Montage horizontal : 17.1 s, 17.8 Mo → out/montage/montage-horizontal.mp4
-- Montage vertical : 17.1 s, 17.7 Mo → out/montage/montage-vertical.mp4
+- Salon : #video-line-up-a-monter — 52 message(s) lus
+- Message 1578434103324180581 du 2026-12-04T15:33:36.120000+00:00
+- Consigne : #equivalent de la 179 viper one way defense B , point de repere viseur 
+la video est un peu particuliere , au debut il faut montrer le point de depare puis l endroit ou je vise pour la mettre et seulement apres je montre le resultat
+- Téléchargé via dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4) : 38.4 Mo, 1920×1080, 5000000/83333 ips, 30.1 s
+- Montage horizontal : 14.1 s, 18.7 Mo → out/montage/montage-horizontal.mp4
+- Montage vertical : 14.1 s, 18.5 Mo → out/montage/montage-vertical.mp4
 - Envoi montage-horizontal.mp4 dans le fil : 200 ✅
 - Envoi montage-vertical.mp4 dans le fil : 200 ✅
 - 2 planche(s) d'images (1 image/s) dans bot-logs (montage/) ; apercu.mp4 et montages mp4 en artefact privé « videos-bot » (3 jours)
 ## Line ups validées (✅)
 
+- validé : #58 · Summit · Phoenix · B defense — molly on the push → déposé https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-58-vertical.mp4
 - validé : #3 · Bind · Brimstone · B Long default (déjà dans la release)
 - validé : #240 · Bind · KAY/O · Killjoy · Gekko · B default post-plant · from the B Short teleporter (déjà dans la release)
 - validé : #109 · Summit · Fade · B fast info (defense) · towards B Main (déjà dans la release)
@@ -119,4 +121,4 @@
 - validé : #55 · Haven · Phoenix · Molly on the logs · from Mid (C retake) (déjà dans la release)
 - validé : #57 · Haven · Phoenix · Cubby molly · from C Site (defense) (déjà dans la release)
 
-55 line up(s) validée(s) sur 59 fil(s).
+56 line up(s) validée(s) sur 60 fil(s).
