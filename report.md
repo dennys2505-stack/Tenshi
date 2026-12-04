@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T16:46:12.586Z
+# Tâche « montage » — 2026-12-04T16:48:22.824Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,6 +52,10 @@
   48. MedalTVValorant20261204165743317.mp4
   49. MedalTVValorant20261204170735541.mp4
   50. MedalTVValorant20261204171008143.mp4
-## Images pour le site
+## Planches
 
-- own-summit-phoenix-59-flash.jpg (1578431557096706049, 24.6 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 122011 octets
+- 1578436269925732538 : dossier Drive, clip le plus proche (MedalTVValorant20261204164107191.mp4)
+- 1578437337661313267 : dossier Drive, clip le plus proche (MedalTVValorant20261204164506483.mp4)
+- 1578440504595709975 : dossier Drive, clip le plus proche (MedalTVValorant20261204165743317.mp4)
+- 1578442863577145479 : dossier Drive, clip le plus proche (MedalTVValorant20261204170735541.mp4)
+- 1578443683546792101 : dossier Drive, clip le plus proche (MedalTVValorant20261204171008143.mp4)
