@@ -188,7 +188,12 @@
     "Molly post plant A default depuis Main": "A default post-plant molly from A Main",
     "Molly post plant B default depuis Main": "B default post-plant molly from B Main",
     "Shock dart B default depuis B Gym (post plant ou anti plant)": "B default shock dart from B Gym (post-plant or anti-plant)",
-    "Shock dart A default depuis A Cave (post plant ou anti plant)": "A default shock dart from A Cave (post-plant or anti-plant)"
+    "Shock dart A default depuis A Cave (post plant ou anti plant)": "A default shock dart from A Cave (post-plant or anti-plant)",
+    "Reveal site depuis backsite défense A": "Site reveal from backsite, A defense",
+    "Défense info rapide en A reveal fade": "Fast info on A defense, Fade reveal",
+    "Détruire les traps cypher": "Destroy Cypher traps",
+    "Retake C": "C retake",
+    "Attaque A depuis Elbow reveal site": "A attack site reveal from Elbow"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -246,7 +251,8 @@
     "Marche aussi pour Killjoy et Gekko (même position, même visée).": "Also works for Killjoy and Gekko (same spot, same aim).",
     "Marche aussi pour Killjoy et Gekko : même position, repère = l’icône au-dessus du E sur le bord du toit.": "Also works for Killjoy and Gekko: same spot, aim = the icon above E on the roof edge.",
     "Regarder le point indiqué avant de lancer la flash": "Look at the marked spot before throwing the flash",
-    "Marche aussi pour clear le coin droit du site A": "Also works to clear the right corner of A site"
+    "Marche aussi pour clear le coin droit du site A": "Also works to clear the right corner of A site",
+    "Depuis la défense vers l'attaque A": "From defender side toward A attack"
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
