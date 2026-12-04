@@ -1,7 +1,7 @@
-# Tâche « montage » — 2026-12-04T15:40:50.713Z
+# Tâche « montage » — 2026-12-04T15:42:31.277Z
 
-- Dossier Drive : 45 fichier(s) (vidéos + musiques)
-  (détail : 45 fichier(s), méthode : vue embarquée)
+- Dossier Drive : 46 fichier(s) (vidéos + musiques)
+  (détail : 46 fichier(s), méthode : vue embarquée)
   1. MedalTVValorant20261123212447605.mp4
   2. MedalTVValorant20261125015306089.mp4
   3. MedalTVValorant20261125015950046.mp4
@@ -47,8 +47,9 @@
   43. MedalTVValorant20261204162104580.mp4
   44. MedalTVValorant20261204162538103.mp4
   45. MedalTVValorant20261204163201285.mp4
+  46. MedalTVValorant20261204164107191.mp4
 ## Images pour le site
 
-- ❌ 1578431557096706049 : ValueError: unknown file extension: .00
-- ❌ 1578432445030604974 : ValueError: unknown file extension: .00
-- ❌ 1578434103324180581 : ValueError: unknown file extension: .00
+- ❌ 1578431557096706049 : ValueError: unknown file extension: 
+- ❌ 1578432445030604974 : ValueError: unknown file extension: 
+- ❌ 1578434103324180581 : ValueError: unknown file extension: 
