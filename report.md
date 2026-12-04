@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-04T16:34:07.687Z
+# Tâche « montage » — 2026-12-04T16:35:37.724Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,10 +52,17 @@
   48. MedalTVValorant20261204165743317.mp4
   49. MedalTVValorant20261204170735541.mp4
   50. MedalTVValorant20261204171008143.mp4
-- Fil #179 : #179 · Summit · Viper · B defense — one way (1578434103324180581)
-## Fil 1578434103324180581 (200)
+## Images pour le site
 
-- 2026-12-04T16:05 [bot] 
-- 2026-12-04T16:05 [bot] 🎬 #179 Summit Viper — one way défense B [pièce jointe montage-horizontal.mp4]
-- 2026-12-04T16:06 [bot]  [pièce jointe montage-vertical.mp4]
-- 2026-12-04T16:06 [toi] tu n as pas mis comment mettre l orb
+- z-a-00.jpg (1578431557096706049, 24 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 113433 octets
+- z-a-01.jpg (1578431557096706049, 24.1 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 117913 octets
+- z-a-02.jpg (1578431557096706049, 24.2 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121394 octets
+- z-a-03.jpg (1578431557096706049, 24.3 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121945 octets
+- z-a-04.jpg (1578431557096706049, 24.4 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121367 octets
+- z-a-05.jpg (1578431557096706049, 24.5 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 104586 octets
+- z-a-06.jpg (1578431557096706049, 24.6 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 120959 octets
+- z-a-07.jpg (1578431557096706049, 24.7 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 119071 octets
+- z-a-08.jpg (1578431557096706049, 24.8 s, dossier Drive, clip le plus proche (MedalTVValorant20261204162104580.mp4)) : 121484 octets
+- z-c-29.jpg (1578434103324180581, 29 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 143459 octets
+- z-c-30.jpg (1578434103324180581, 30 s, dossier Drive, clip le plus proche (MedalTVValorant20261204163201285.mp4)) : 153309 octets
+- ❌ 1578434103324180581 : FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmp25ieegpy/f.png'
