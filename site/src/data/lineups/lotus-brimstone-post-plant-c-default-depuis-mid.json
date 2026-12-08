@@ -1,0 +1,23 @@
+{
+  "id": "lotus-brimstone-post-plant-c-default-depuis-mid",
+  "num": 253,
+  "map": "Lotus",
+  "agent": "Brimstone",
+  "side": "Attaque",
+  "site": "C",
+  "title": "Post plant C default depuis mid",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.069,
+    0.468
+  ],
+  "video": "https://www.instagram.com/reel/DgfnvCPC3H-/?evlk=emZmNnBuajMwbzZu",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1578520690997338122"
+  }
+}

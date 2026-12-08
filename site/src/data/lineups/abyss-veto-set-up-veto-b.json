@@ -1,0 +1,23 @@
+{
+  "id": "abyss-veto-set-up-veto-b",
+  "num": 251,
+  "map": "Abyss",
+  "agent": "Veto",
+  "side": "Défense",
+  "site": "B",
+  "title": "Set up veto B",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.395,
+    0.922
+  ],
+  "video": "https://www.instagram.com/reel/DgbKwcYtSHR/?evlk=YXRocnk0MXMyazl0",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1579240439830286416"
+  }
+}

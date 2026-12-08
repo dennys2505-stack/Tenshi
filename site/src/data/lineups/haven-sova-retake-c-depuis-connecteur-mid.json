@@ -1,0 +1,26 @@
+{
+  "id": "haven-sova-retake-c-depuis-connecteur-mid",
+  "num": 252,
+  "map": "Haven",
+  "agent": "Sova",
+  "side": "Défense",
+  "site": "C",
+  "title": "Retake C depuis connecteur mid",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": [
+    0.622,
+    0.563
+  ],
+  "to": [
+    0.359,
+    0.856
+  ],
+  "video": "https://www.instagram.com/reel/Df0dnRqNbXI/?fqnt=NzE4ejl6ZmwxNDhy",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1578680679204651062"
+  }
+}
