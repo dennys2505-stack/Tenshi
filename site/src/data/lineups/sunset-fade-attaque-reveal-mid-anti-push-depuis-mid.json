@@ -10,20 +10,16 @@
   "reveal": true,
   "images": [
     {
-      "src": "/img/lineups/b0e55e536e09.jpg",
-      "cap": ""
+      "src": "/img/lineups/b0e55e536e09u.jpg",
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/47cbc87341eb.jpg",
-      "cap": ""
+      "src": "/img/lineups/47cbc87341ebu.jpg",
+      "cap": "Visée"
     },
     {
-      "src": "/img/lineups/8c7ede6dbb26.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/c1563f31b3ef.jpg",
-      "cap": ""
+      "src": "/img/lineups/c1563f31b3efu.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": null,

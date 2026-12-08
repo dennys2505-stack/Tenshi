@@ -193,7 +193,10 @@
     "Défense info rapide en A reveal fade": "Fast info on A defense, Fade reveal",
     "Détruire les traps cypher": "Destroy Cypher traps",
     "Retake C": "C retake",
-    "Attaque A depuis Elbow reveal site": "A attack site reveal from Elbow"
+    "Attaque A depuis Elbow reveal site": "A attack site reveal from Elbow",
+    "Set up veto B": "Veto B setup",
+    "Retake C depuis connecteur mid": "C retake from Mid connector",
+    "Post plant C default depuis mid": "C Default post-plant from Mid"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -370,6 +373,7 @@
     "Position : se placer sur l'endroit tiré (A Main)": "Position: stand on the marked spot (A Main)",
     "Repère : viseur (courir, sauter, lancer)": "Aim: crosshair (run, jump, throw)",
     "Position : se placer sur l'endroit tiré (B Gym, porte fermée)": "Position: stand on the marked spot (B Gym, door closed)",
-    "Position : se placer sur l'endroit tiré (A Cave)": "Position: stand on the marked spot (A Cave)"
+    "Position : se placer sur l'endroit tiré (A Cave)": "Position: stand on the marked spot (A Cave)",
+    "Visée (sans rebond)": "Aim (no bounce)"
   }
 }

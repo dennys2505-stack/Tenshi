@@ -6,24 +6,18 @@
   "side": "Défense",
   "site": "C",
   "title": "Retake C depuis connecteur mid",
-  "notes": [],
+  "notes": [
+    "Sans rebond"
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/934d6bcd9fe8.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/3e156693fdea.jpg",
-      "cap": ""
-    },
-    {
       "src": "/img/lineups/6f7575ff1487.jpg",
-      "cap": ""
+      "cap": "Visée"
     },
     {
       "src": "/img/lineups/55ff75ad5d63.jpg",
-      "cap": ""
+      "cap": "Visée (sans rebond)"
     }
   ],
   "from": [

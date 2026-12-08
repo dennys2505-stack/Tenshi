@@ -4,26 +4,24 @@
   "map": "Sunset",
   "agent": "Fade",
   "side": "À classer",
-  "site": "",
-  "title": "( à tester)",
-  "notes": [],
+  "site": "B",
+  "title": "Reveal B depuis market (à tester)",
+  "notes": [
+    "Lancer simple (sans saut)."
+  ],
   "reveal": false,
   "images": [
     {
       "src": "/img/lineups/c6dd1369be7e.jpg",
-      "cap": ""
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/0baa23487a90.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/42600203bc0f.jpg",
-      "cap": ""
+      "src": "/img/lineups/0baa23487a90u.jpg",
+      "cap": "Visée"
     },
     {
       "src": "/img/lineups/989177012c21.jpg",
-      "cap": ""
+      "cap": "Résultat"
     }
   ],
   "from": null,
