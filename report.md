@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-08T19:22:10.132Z
+# Tâche « montage » — 2026-12-08T19:23:27.021Z
 
 - Dossier Drive : 50 fichier(s) (vidéos + musiques)
   (détail : 50 fichier(s), méthode : vue embarquée)
@@ -52,4 +52,4 @@
   48. MedalTVValorant20261204165743317.mp4 (dossier Montée)
   49. MedalTVValorant20261204170735541.mp4 (dossier Montée)
   50. MedalTVValorant20261204171008143.mp4 (dossier Montée)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/abyss-sova-38-vertical.mp4 (son remis à −14 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-gekko-209-vertical.mp4 (son remis à −14 LUFS)
