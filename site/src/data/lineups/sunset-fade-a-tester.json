@@ -8,7 +8,24 @@
   "title": "( à tester)",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/c6dd1369be7e.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/0baa23487a90.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/42600203bc0f.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/989177012c21.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": null,
   "video": "https://www.instagram.com/reel/Dgh9u1isgo8/?fqnt=MWw1NjBtbGNwbW9nOA==",

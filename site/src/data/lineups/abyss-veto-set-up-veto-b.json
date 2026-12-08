@@ -8,7 +8,24 @@
   "title": "Set up veto B",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/7208b3e7a82f.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/9105c55c2c6e.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/72b08c5f16af.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/2d4584238c3b.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.395,

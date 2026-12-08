@@ -8,7 +8,24 @@
   "title": "Post plant C default depuis mid",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/3fedee4c11b2.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/5058f6020f17.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/2b4dca476700.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/cc5e8ad2c64f.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.069,
