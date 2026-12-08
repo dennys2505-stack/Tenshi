@@ -114,23 +114,52 @@ def overlay_full(path, seg, plan, first):
     im.save(path)
 
 
-def draw_outro(path, lines):
-    """Texte de fin (vertical) : grosse question + ligne du site, en haut, par-dessus la fin du résultat."""
-    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+CREAM = (236, 232, 225, 255)
+OUTRO_Y = 1290  # sous l'image du jeu (vertical) ; cache le chrono déjà fini
+
+
+def tri(d, cx, cy, r, fill):
+    d.polygon([(cx - r, cy - r * 0.6), (cx + r, cy - r * 0.6), (cx, cy + r * 0.7)], fill=fill)
+
+
+def draw_outro(path, lines, style='card'):
+    """Texte de fin (vertical), en bas sous l'image du jeu. Image = seulement la zone (W × 420), posée à OUTRO_Y."""
+    q, site = (lines + ['', ''])[:2]
+    im = Image.new('RGBA', (W, 420), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    y = 190
-    for i, t in enumerate(lines):
-        t = t.upper()
-        f = font(F_BOLD, 64 if i == 0 else 44)
-        h = 100 if i == 0 else 74
+    if style == 'card':      # carte crème (comme les tuiles du site), texte sombre, flèches rouges
+        x0, x1 = 70, W - 70
+        d.rounded_rectangle([x0, 20, x1, 300], 26, fill=CREAM)
+        d.rectangle([x0 + 26, 20, x1 - 26, 30], fill=RED)
+        f = font(F_BOLD, 84); t = q.upper()
+        d.text((W / 2 - d.textlength(t, font=f) / 2, 46), t, font=f, fill=(15, 25, 35, 255))
+        f2 = font(F_BOLD, 46); t2 = 'COMMENT BELOW'
+        w2 = d.textlength(t2, font=f2)
+        d.text((W / 2 - w2 / 2, 176), t2, font=f2, fill=RED)
+        for cx in (W / 2 - w2 / 2 - 50, W / 2 + w2 / 2 + 50):
+            tri(d, cx, 206, 22, RED)
+        f3 = font(F_BOLD, 40); t3 = site.upper()
+        w3 = d.textlength(t3, font=f3)
+        slanted(d, W / 2 - w3 / 2 - 40, 320, W / 2 + w3 / 2 + 40, 390, DARK)
+        d.text((W / 2 - w3 / 2, 328), t3, font=f3, fill=CREAM)
+    else:                    # bandeau turquoise penché, texte sombre
+        f = font(F_BOLD, 90); t = q.upper()
         tw = d.textlength(t, font=f)
-        x = W / 2 - (tw + 80) / 2
-        slanted(d, x, y, x + tw + 80, y + h, RED if i == 0 else DARK)
-        if i:
-            d.rectangle([x + 14, y + h - 6, x + tw + 66, y + h], fill=RED)
-        d.text((x + 40, y + (4 if i == 0 else 6)), t, font=f, fill=WHITE)
-        y += h + 22
+        x = W / 2 - (tw + 100) / 2
+        slanted(d, x, 30, x + tw + 100, 160, TEAL, k=30)
+        d.text((x + 50, 36), t, font=f, fill=(15, 25, 35, 255))
+        tri(d, W / 2, 210, 30, TEAL)
+        f3 = font(F_BOLD, 44); t3 = site.upper()
+        w3 = d.textlength(t3, font=f3)
+        slanted(d, W / 2 - w3 / 2 - 40, 270, W / 2 + w3 / 2 + 40, 350, WHITE)
+        d.text((W / 2 - w3 / 2, 280), t3, font=f3, fill=(15, 25, 35, 255))
     im.save(path)
+
+
+def outro_filter(st, y=OUTRO_Y):
+    """Entrée : glisse de 80 px vers le haut en 0,35 s avec fondu."""
+    return (f"[1:v]format=rgba,fade=t=in:st={st}:d=0.3:alpha=1[o];"
+            f"[0:v][o]overlay=x=0:y='{y}+80*max(0,1-(t-{st})/0.35)':enable='gte(t,{st})'[v]")
 
 
 def chrono_frame(e, stop, done):
@@ -256,12 +285,12 @@ def main(src, plan_path, out, fmt='horizontal', quality='discord'):
         lines = o.get('lines') or ['Which lineup next?', 'All lineups on my site - link in bio']
         od = float(o.get('dur', 2.5))
         png = os.path.join(tmp, 'outro.png')
-        draw_outro(png, lines)
+        draw_outro(png, lines, o.get('style', 'card'))
         fd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', full], capture_output=True, text=True).stdout)
         st = max(0, fd - od)
         full2 = os.path.join(tmp, 'full2.mp4')
         ff('-i', full, '-loop', '1', '-t', str(fd), '-i', png, '-filter_complex',
-           f"[1:v]format=rgba,fade=t=in:st={st}:d=0.3:alpha=1[o];[0:v][o]overlay=enable='gte(t,{st})'[v]",
+           outro_filter(st),
            '-map', '[v]', '-map', '0:a', '-t', str(fd), *ENC, full2)
         full = full2
     if quality == 'hq':  # pleine qualité (compilation YouTube)
