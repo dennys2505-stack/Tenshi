@@ -114,6 +114,25 @@ def overlay_full(path, seg, plan, first):
     im.save(path)
 
 
+def draw_outro(path, lines):
+    """Texte de fin (vertical) : grosse question + ligne du site, en haut, par-dessus la fin du résultat."""
+    im = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    y = 190
+    for i, t in enumerate(lines):
+        t = t.upper()
+        f = font(F_BOLD, 64 if i == 0 else 44)
+        h = 100 if i == 0 else 74
+        tw = d.textlength(t, font=f)
+        x = W / 2 - (tw + 80) / 2
+        slanted(d, x, y, x + tw + 80, y + h, RED if i == 0 else DARK)
+        if i:
+            d.rectangle([x + 14, y + h - 6, x + tw + 66, y + h], fill=RED)
+        d.text((x + 40, y + (4 if i == 0 else 6)), t, font=f, fill=WHITE)
+        y += h + 22
+    im.save(path)
+
+
 def chrono_frame(e, stop, done):
     """Chronomètre : cadran sombre, anneau qui se remplit, chiffres au centre."""
     S, R = 300, 112
@@ -231,6 +250,20 @@ def main(src, plan_path, out, fmt='horizontal', quality='discord'):
     open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
     full = os.path.join(tmp, 'full.mp4')
     ff('-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', full)
+    # Texte de fin (vertical seulement) sur les dernières secondes, pas d'écran de fin séparé.
+    if VERT and 'outro' in plan:
+        o = plan['outro'] or {}
+        lines = o.get('lines') or ['Which lineup next?', 'All lineups on my site - link in bio']
+        od = float(o.get('dur', 2.5))
+        png = os.path.join(tmp, 'outro.png')
+        draw_outro(png, lines)
+        fd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', full], capture_output=True, text=True).stdout)
+        st = max(0, fd - od)
+        full2 = os.path.join(tmp, 'full2.mp4')
+        ff('-i', full, '-loop', '1', '-t', str(fd), '-i', png, '-filter_complex',
+           f"[1:v]format=rgba,fade=t=in:st={st}:d=0.3:alpha=1[o];[0:v][o]overlay=enable='gte(t,{st})'[v]",
+           '-map', '[v]', '-map', '0:a', '-t', str(fd), *ENC, full2)
+        full = full2
     if quality == 'hq':  # pleine qualité (compilation YouTube)
         import shutil
         shutil.copy(full, out)

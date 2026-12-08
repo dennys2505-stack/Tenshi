@@ -332,6 +332,35 @@ export default async function montage({ log, rep, job }) {
     rep(`- Envoi dans le fil : ${pr.status}${pr.ok ? ' ✅' : ' ❌ ' + (await pr.text()).slice(0, 200)}`);
     return;
   }
+  // Texte de fin sur un vertical (param « outro » : {num, release: "abyss-sova-38-vertical.mp4", lines?, dur?, content?}) :
+  // ajoute « Which lineup next? / All lineups on my site » sur les dernières secondes et poste l'essai dans le fil (mention de l'utilisateur).
+  if (job.outro) {
+    const it = job.outro;
+    const tid = it.thread || (await findThread(it.num))?.id;
+    if (!tid) throw new Error(`fil « #${it.num} · … » introuvable`);
+    const d = fs.mkdtempSync('/tmp/oz-'), src = path.join(d, 'src.mp4'), png = path.join(d, 'outro.png'), out = path.join(d, 'montage-vertical-fin.mp4');
+    const url = `https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/${it.release}`;
+    const res = await fetch(url);
+    if (!res.ok) { rep(`- ❌ ${url} : ${res.status}`); return; }
+    fs.writeFileSync(src, Buffer.from(await res.arrayBuffer()));
+    const lines = it.lines || ['Which lineup next?', 'All lineups on my site - link in bio'];
+    await run('python3', ['-c', `import sys,json;sys.path.insert(0,'discord/tools');import montage as m;m.W,m.H,m.VERT=1080,1920,True;m.draw_outro(sys.argv[1],json.loads(sys.argv[2]))`, png, JSON.stringify(lines)]);
+    const dur = parseFloat((await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src])).stdout);
+    const st = Math.max(0, dur - (it.dur ?? 2.5)).toFixed(2);
+    await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-loop', '1', '-t', dur.toFixed(2), '-i', png, '-filter_complex',
+      `[1:v]format=rgba,fade=t=in:st=${st}:d=0.3:alpha=1[o];[0:v][o]overlay=enable='gte(t,${st})'[v]`, '-map', '[v]', '-map', '0:a', '-t', dur.toFixed(2),
+      '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', out], { timeout: 300_000 });
+    const sm = await discord(`/channels/${chan.id}/messages/${tid}`);
+    const uid = it.user || (sm.status === 200 && !sm.data.author?.bot ? sm.data.author.id : null);
+    await discord(`/channels/${tid}`, { method: 'PATCH', body: { archived: false } });
+    const { cleanToken } = await import('../lib/discord.mjs');
+    const fd = new FormData();
+    fd.append('payload_json', JSON.stringify({ content: `${uid ? `<@${uid}> ` : ''}${it.content || 'Essai texte de fin'}`, allowed_mentions: { users: uid ? [uid] : [] } }));
+    fd.append('files[0]', new Blob([fs.readFileSync(out)], { type: 'video/mp4' }), 'montage-vertical-fin.mp4');
+    const pr = await fetch(`https://discord.com/api/v10/channels/${tid}/messages`, { method: 'POST', headers: { Authorization: `Bot ${cleanToken()}` }, body: fd });
+    rep(`- Texte de fin : ${it.release} (${dur.toFixed(1)} s, texte à ${st} s) → fil ${tid} : ${pr.status}${pr.ok ? ' ✅' : ' ❌ ' + (await pr.text()).slice(0, 200)}`);
+    return;
+  }
   // Renommer des fils existants (param « rename » : [{ message, name }] ; id du fil = id du message).
   if (job.rename) {
     rep('## Fils renommés\n');
