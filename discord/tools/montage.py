@@ -142,7 +142,10 @@ def draw_outro(path, lines, style='card'):
         w3 = d.textlength(t3, font=f3)
         slanted(d, W / 2 - w3 / 2 - 40, 320, W / 2 + w3 / 2 + 40, 390, DARK)
         d.text((W / 2 - w3 / 2, 328), t3, font=f3, fill=CREAM)
-    else:                    # bandeau turquoise penché, texte sombre
+    else:                    # bandeau turquoise penché, texte sombre, sur un fond sombre (cache le chrono fini)
+        for yy in range(0, 400):
+            a = 250 if 40 <= yy <= 360 else int(250 * (yy / 40 if yy < 40 else (400 - yy) / 40))
+            d.line([(0, yy), (W, yy)], fill=(10, 16, 24, a))
         f = font(F_BOLD, 90); t = q.upper()
         tw = d.textlength(t, font=f)
         x = W / 2 - (tw + 100) / 2

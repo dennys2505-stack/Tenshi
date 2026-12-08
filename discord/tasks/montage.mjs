@@ -351,9 +351,16 @@ export default async function montage({ log, rep, job }) {
       const png = path.join(d, `outro-${style}.png`), out = path.join(d, `montage-vertical-fin-${style}.mp4`);
       await run('python3', ['-c', `import sys,json;sys.path.insert(0,'discord/tools');import montage as m;m.W,m.H,m.VERT=1080,1920,True;m.draw_outro(sys.argv[1],json.loads(sys.argv[2]),sys.argv[3]);print(m.outro_filter(sys.argv[4]))`, png, JSON.stringify(lines), style, st]).then(async (r) => {
         await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-loop', '1', '-t', dur.toFixed(2), '-i', png, '-filter_complex', r.stdout.trim(), '-map', '[v]', '-map', '0:a', '-t', dur.toFixed(2),
-          '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p', '-c:a', 'copy', '-movflags', '+faststart', out], { timeout: 300_000 });
+          '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
+          ...(it.loud ? ['-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '160k'] : ['-c:a', 'copy']), '-movflags', '+faststart', out], { timeout: 300_000 });
       });
       outs.push(out);
+    }
+    // « replace » : remplace le fichier de la release (même nom) par la version avec texte de fin (1er style).
+    if (it.replace) {
+      const { uploadVertical } = await import('../lib/release.mjs');
+      rep(`- Release remplacée : ${await uploadVertical(outs[0], it.release)}${it.loud ? ' (son remis à −14 LUFS)' : ''}`);
+      if (it.post === false) return;
     }
     const sm = await discord(`/channels/${chan.id}/messages/${tid}`);
     const uid = it.user || (sm.status === 200 && !sm.data.author?.bot ? sm.data.author.id : null);
