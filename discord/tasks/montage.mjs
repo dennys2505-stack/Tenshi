@@ -363,7 +363,7 @@ export default async function montage({ log, rep, job }) {
     // « replace » : remplace le fichier de la release (même nom) par la version avec texte de fin (1er style).
     if (it.replace) {
       const { uploadVertical } = await import('../lib/release.mjs');
-      rep(`- Release remplacée : ${await uploadVertical(outs[0], it.release)}${it.loud ? ' (son remis à −14 LUFS)' : ''}`);
+      rep(`- Release remplacée : ${await uploadVertical(outs[0], it.release)}${it.loud ? ' (son remis à −18 LUFS)' : ''}`);
       if (it.post === false) return;
     }
     const sm = await discord(`/channels/${chan.id}/messages/${tid}`);
