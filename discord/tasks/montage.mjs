@@ -313,9 +313,9 @@ export default async function montage({ log, rep, job }) {
     fs.writeFileSync(src, Buffer.from(await (await fetch(att.url)).arrayBuffer()));
     fs.writeFileSync(mus, Buffer.from(await (await fetch(aud.url)).arrayBuffer()));
     const dur = parseFloat((await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src])).stdout);
-    const L = it.lufs ?? -14, ML = it.musicLufs ?? -30, st = it.start ?? 0, fo = Math.max(0, dur - 1.5).toFixed(2);
+    const L = it.lufs ?? -18, ML = it.musicLufs ?? -34, st = it.start ?? 0, fo = Math.max(0, dur - 1.5).toFixed(2);
     const mg = (it.muteGame || []).map(([a, b]) => `,volume=enable='between(t,${a},${b})':volume=0`).join('');
-    const game = `[0:a]loudnorm=I=${L}:TP=-1.5:LRA=11,aresample=48000${mg}[g]`;
+    const game = `[0:a]loudnorm=I=${L}:TP=-2:LRA=11,aresample=48000${mg}[g]`;
     const outSon = path.join(d, 'montage-vertical-son.mp4'), outMus = path.join(d, 'montage-vertical-musique.mp4');
     await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-filter_complex', game, '-map', '0:v', '-map', '[g]', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outSon], { timeout: 300_000 });
     await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-ss', String(st), '-i', mus, '-filter_complex',
@@ -349,10 +349,14 @@ export default async function montage({ log, rep, job }) {
     const outs = [];
     for (const style of it.styles || ['card']) {
       const png = path.join(d, `outro-${style}.png`), out = path.join(d, `montage-vertical-fin-${style}.mp4`);
+      if (style === 'none') { // pas de texte : seulement le son remis au niveau (avec loud)
+        await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-c:v', 'copy', ...(it.loud ? ['-af', 'loudnorm=I=-18:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.79:level=false', '-c:a', 'aac', '-b:a', '160k'] : ['-c:a', 'copy']), '-movflags', '+faststart', out], { timeout: 300_000 });
+        outs.push(out); continue;
+      }
       await run('python3', ['-c', `import sys,json;sys.path.insert(0,'discord/tools');import montage as m;m.W,m.H,m.VERT=1080,1920,True;m.draw_outro(sys.argv[1],json.loads(sys.argv[2]),sys.argv[3]);print(m.outro_filter(sys.argv[4]))`, png, JSON.stringify(lines), style, st]).then(async (r) => {
         await run('ffmpeg', ['-y', '-v', 'error', '-i', src, '-loop', '1', '-t', dur.toFixed(2), '-i', png, '-filter_complex', r.stdout.trim(), '-map', '[v]', '-map', '0:a', '-t', dur.toFixed(2),
           '-c:v', 'libx264', '-preset', 'medium', '-crf', '20', '-pix_fmt', 'yuv420p',
-          ...(it.loud ? ['-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '160k'] : ['-c:a', 'copy']), '-movflags', '+faststart', out], { timeout: 300_000 });
+          ...(it.loud ? ['-af', 'loudnorm=I=-18:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.79:level=false', '-c:a', 'aac', '-b:a', '160k'] : ['-c:a', 'copy']), '-movflags', '+faststart', out], { timeout: 300_000 });
       });
       outs.push(out);
     }

@@ -306,7 +306,7 @@ def main(src, plan_path, out, fmt='horizontal', quality='discord'):
     dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', full], capture_output=True, text=True).stdout)
     kbps = int(18 * 8 * 1000 / dur) - 128
     ff('-i', full, '-c:v', 'libx264', '-preset', 'medium', '-b:v', f'{kbps}k', '-maxrate', f'{kbps}k', '-bufsize', f'{2 * kbps}k',
-       '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out)
+       '-pix_fmt', 'yuv420p', '-af', 'loudnorm=I=-18:TP=-2:LRA=11,aresample=48000,alimiter=limit=0.79:level=false', '-c:a', 'aac', '-b:a', '128k', '-movflags', '+faststart', out)
     print(f'{dur:.1f} s, {os.path.getsize(out) / 1e6:.1f} Mo')
 
 
