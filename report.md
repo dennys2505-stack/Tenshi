@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-11T00:49:53.539Z
+# Tâche « montage » — 2026-12-11T00:53:12.451Z
 
 - Dossier Drive : 51 fichier(s) (vidéos + musiques)
   (détail : 51 fichier(s), méthode : vue embarquée)
@@ -53,13 +53,13 @@
   49. MedalTVValorant20261204170735541.mp4 (dossier Montée)
   50. MedalTVValorant20261204171008143.mp4 (dossier Montée)
   51. MedalTVValorant20261211000604135.mp4
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/lotus-brimstone-64-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/lotus-brimstone-90-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/lotus-brimstone-92-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/lotus-fade-157-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-228-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-232-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-66-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-brimstone-68-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-109-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-110-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-fade-111-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-242-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-243-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-58-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-phoenix-59-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-sova-182-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/summit-sova-225-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/sunset-brimstone-29-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/sunset-brimstone-30-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/sunset-brimstone-31-vertical.mp4 (son remis à −18 LUFS)
