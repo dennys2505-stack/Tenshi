@@ -1,4 +1,4 @@
-# Tâche « montage » — 2026-12-11T00:41:16.981Z
+# Tâche « montage » — 2026-12-11T00:45:30.661Z
 
 - Dossier Drive : 51 fichier(s) (vidéos + musiques)
   (détail : 51 fichier(s), méthode : vue embarquée)
@@ -53,13 +53,13 @@
   49. MedalTVValorant20261204170735541.mp4 (dossier Montée)
   50. MedalTVValorant20261204171008143.mp4 (dossier Montée)
   51. MedalTVValorant20261211000604135.mp4
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/bind-kay-o-14-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/bind-kay-o-240-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-brimstone-230-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-brimstone-71-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-brimstone-72-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-sova-132-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/corrode-sova-133-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-1-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-2-vertical.mp4 (son remis à −18 LUFS)
-- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-219-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-62-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-86-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-87-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-88-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-brimstone-89-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-phoenix-54-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-phoenix-57-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-sova-227-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/haven-waylay-203-vertical.mp4 (son remis à −18 LUFS)
+- Release remplacée : https://github.com/dennys2505-stack/Tenshi/releases/download/verticaux/lotus-brimstone-63-vertical.mp4 (son remis à −18 LUFS)
