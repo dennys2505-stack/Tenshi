@@ -283,12 +283,12 @@ def main(src, plan_path, out, fmt='horizontal', quality='discord'):
     full = os.path.join(tmp, 'full.mp4')
     ff('-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', full)
     # Texte de fin (vertical seulement) sur les dernières secondes, pas d'écran de fin séparé.
-    if VERT and 'outro' in plan:
-        o = plan['outro'] or {}
+    if VERT and plan.get('outro', {}) is not False:  # texte de fin par défaut (style band), "outro": false pour l'enlever
+        o = plan.get('outro') or {}
         lines = o.get('lines') or ['Which lineup next?', 'All lineups on my site - link in bio']
         od = float(o.get('dur', 2.5))
         png = os.path.join(tmp, 'outro.png')
-        draw_outro(png, lines, o.get('style', 'card'))
+        draw_outro(png, lines, o.get('style', 'band'))
         fd = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', full], capture_output=True, text=True).stdout)
         st = max(0, fd - od)
         full2 = os.path.join(tmp, 'full2.mp4')
