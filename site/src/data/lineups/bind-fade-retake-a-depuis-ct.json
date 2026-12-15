@@ -1,0 +1,23 @@
+{
+  "id": "bind-fade-retake-a-depuis-ct",
+  "num": 262,
+  "map": "Bind",
+  "agent": "Fade",
+  "side": "Défense",
+  "site": "A",
+  "title": "Retake A depuis Ct",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.726,
+    0.324
+  ],
+  "video": "https://www.instagram.com/reel/Dfw2pGPsnTX/?bqrl=OTlpeGc0bGt3ZmJl",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1580202141996417195"
+  }
+}

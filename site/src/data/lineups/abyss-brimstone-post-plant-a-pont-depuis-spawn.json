@@ -1,0 +1,26 @@
+{
+  "id": "abyss-brimstone-post-plant-a-pont-depuis-spawn",
+  "num": 258,
+  "map": "Abyss",
+  "agent": "Brimstone",
+  "side": "Attaque",
+  "site": "A",
+  "title": "Post plant A (pont) depuis spawn",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": [
+    0.86,
+    0.294
+  ],
+  "to": [
+    0.424,
+    0.095
+  ],
+  "video": "https://www.instagram.com/reel/DgUkJs3vUhw/?jplx=MXJraHN5MGV2MmluZA==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1581287015507300362"
+  }
+}

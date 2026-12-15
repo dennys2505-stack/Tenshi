@@ -1,0 +1,26 @@
+{
+  "id": "abyss-fade-attaque-reveal-site-a-depuis-main",
+  "num": 261,
+  "map": "Abyss",
+  "agent": "Fade",
+  "side": "Attaque",
+  "site": "A",
+  "title": "Attaque reveal site A depuis main",
+  "notes": [],
+  "reveal": true,
+  "images": [],
+  "from": [
+    0.633,
+    0.107
+  ],
+  "to": [
+    0.424,
+    0.095
+  ],
+  "video": "https://www.instagram.com/reel/Dg28eAdsTY4/?lqvp=MWFoNnd1YnVkY2RrNA==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1581623505705771045"
+  }
+}

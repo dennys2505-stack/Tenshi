@@ -1,0 +1,28 @@
+{
+  "id": "sunset-brimstone-post-plant-a-depuis-main-vers-default",
+  "num": 265,
+  "map": "Sunset",
+  "agent": "Brimstone",
+  "side": "Attaque",
+  "site": "A",
+  "title": "Post plant A depuis main vers default",
+  "notes": [],
+  "reveal": false,
+  "images": [
+    {
+      "src": "/img/lineups/aabb913fc0d2.jpg",
+      "cap": ""
+    }
+  ],
+  "from": [
+    0.743,
+    0.493
+  ],
+  "to": null,
+  "video": "https://youtube.com/shorts/t4cv8nhnPyE?si=XLAlo7-TCP3hAr_M",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1581855085854597263"
+  }
+}

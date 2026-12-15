@@ -1,0 +1,23 @@
+{
+  "id": "sunset-sova-reveal-b-main-depuis-a-defense",
+  "num": 266,
+  "map": "Sunset",
+  "agent": "Sova",
+  "side": "Défense",
+  "site": "B",
+  "title": "Reveal B main depuis A défense",
+  "notes": [],
+  "reveal": true,
+  "images": [],
+  "from": null,
+  "to": [
+    0.168,
+    0.612
+  ],
+  "video": "https://www.instagram.com/reel/Dgk1YtExIPK/?jplx=dHlydXVjc2dlODlz",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1581249216746094593"
+  }
+}

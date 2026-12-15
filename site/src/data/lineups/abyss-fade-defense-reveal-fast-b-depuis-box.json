@@ -1,0 +1,23 @@
+{
+  "id": "abyss-fade-defense-reveal-fast-b-depuis-box",
+  "num": 260,
+  "map": "Abyss",
+  "agent": "Fade",
+  "side": "Défense",
+  "site": "B",
+  "title": "Défense reveal fast B depuis box",
+  "notes": [],
+  "reveal": true,
+  "images": [],
+  "from": null,
+  "to": [
+    0.395,
+    0.922
+  ],
+  "video": "https://www.instagram.com/reel/DgxPvM6Mnpd/?lqvp=eDFpa3puajVxdzEz",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1580686241051975802"
+  }
+}

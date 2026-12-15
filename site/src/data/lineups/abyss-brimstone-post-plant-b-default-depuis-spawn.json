@@ -1,0 +1,26 @@
+{
+  "id": "abyss-brimstone-post-plant-b-default-depuis-spawn",
+  "num": 257,
+  "map": "Abyss",
+  "agent": "Brimstone",
+  "side": "Attaque",
+  "site": "B",
+  "title": "Post plant B ( default)depuis spawn",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": [
+    0.872,
+    0.439
+  ],
+  "to": [
+    0.412,
+    0.955
+  ],
+  "video": "https://www.instagram.com/reel/Dgxy7Lzhg9q/?bqrl=MTh2b2tiZG8yamo4cw==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1580874222421418004"
+  }
+}

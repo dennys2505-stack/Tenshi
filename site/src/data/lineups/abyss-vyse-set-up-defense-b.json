@@ -1,0 +1,23 @@
+{
+  "id": "abyss-vyse-set-up-defense-b",
+  "num": 259,
+  "map": "Abyss",
+  "agent": "Vyse",
+  "side": "Défense",
+  "site": "B",
+  "title": "Set up défense B",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": [
+    0.395,
+    0.922
+  ],
+  "video": "https://www.instagram.com/reel/Dfk_T46Rxtf/?gwpx=b2ZlaDZiZXA5YzZk",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1580201760486854676"
+  }
+}
