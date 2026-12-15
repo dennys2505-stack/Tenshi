@@ -8,7 +8,24 @@
   "title": "Défense reveal fast B depuis box",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/635906c6021d.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/b7c67e740f16.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/903ff66bf095.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/34891b458d86.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.395,

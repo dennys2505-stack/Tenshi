@@ -8,7 +8,24 @@
   "title": "Post plant depuis Market vers B default",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/08d5893783e4.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/403cc4cb85f6.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/5f9bbee24d79.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/c31c13f3aa05.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.29,
     0.493

@@ -8,7 +8,24 @@
   "title": "Attaque reveal site A depuis main",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/2477d9ba96ef.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/ecd5469d1422.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/7a1945756160.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/1b6478e350f2.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.633,
     0.107

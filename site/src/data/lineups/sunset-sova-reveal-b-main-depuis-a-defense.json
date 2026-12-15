@@ -8,7 +8,24 @@
   "title": "Reveal B main depuis A défense",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/ccbde8a8df63.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/155fe073386b.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/003c1f052390.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/0f2cd6d4e07b.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.168,

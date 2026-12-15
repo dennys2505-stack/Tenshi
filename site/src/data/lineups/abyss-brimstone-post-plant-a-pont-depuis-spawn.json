@@ -8,7 +8,24 @@
   "title": "Post plant A (pont) depuis spawn",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/04f84f458928.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/c231339f9923.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/0dcf2214b497.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/60e02634033a.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.86,
     0.294

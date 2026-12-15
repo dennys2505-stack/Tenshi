@@ -8,7 +8,24 @@
   "title": "Post plant B ( default)depuis spawn",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/90ee5c7ca376.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/ec104b68944f.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/8e84680d4953.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/ba6aced82896.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.872,
     0.439
