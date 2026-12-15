@@ -6,24 +6,22 @@
   "side": "Défense",
   "site": "B",
   "title": "Défense reveal fast B depuis box",
-  "notes": [],
+  "notes": [
+    "Viser le bout du tuyau bleu, juste au-dessus du mur."
+  ],
   "reveal": true,
   "images": [
     {
       "src": "/img/lineups/635906c6021d.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/b7c67e740f16.jpg",
-      "cap": ""
+      "cap": "Position"
     },
     {
       "src": "/img/lineups/903ff66bf095.jpg",
-      "cap": ""
+      "cap": "Visée"
     },
     {
       "src": "/img/lineups/34891b458d86.jpg",
-      "cap": ""
+      "cap": "Résultat"
     }
   ],
   "from": null,

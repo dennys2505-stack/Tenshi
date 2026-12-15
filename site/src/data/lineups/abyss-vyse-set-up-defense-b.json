@@ -6,24 +6,22 @@
   "side": "Défense",
   "site": "B",
   "title": "Set up défense B",
-  "notes": [],
+  "notes": [
+    "Vidéo longue (73 s) avec plusieurs placements : regarder la vidéo."
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/fdbc8a7f7d0c.jpg",
-      "cap": ""
+      "src": "/img/lineups/fdbc8a7f7d0cu.jpg",
+      "cap": "Image de la vidéo"
     },
     {
-      "src": "/img/lineups/9ecf13e24eb5.jpg",
-      "cap": ""
+      "src": "/img/lineups/9ecf13e24eb5u.jpg",
+      "cap": "Image de la vidéo"
     },
     {
-      "src": "/img/lineups/b3c87082fa87.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/888f6814ce50.jpg",
-      "cap": ""
+      "src": "/img/lineups/888f6814ce50u.jpg",
+      "cap": "Image de la vidéo"
     }
   ],
   "from": null,

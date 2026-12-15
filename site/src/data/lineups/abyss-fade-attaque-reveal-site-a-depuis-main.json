@@ -11,19 +11,15 @@
   "images": [
     {
       "src": "/img/lineups/2477d9ba96ef.jpg",
-      "cap": ""
+      "cap": "Position"
     },
     {
       "src": "/img/lineups/ecd5469d1422.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/7a1945756160.jpg",
-      "cap": ""
+      "cap": "Visée"
     },
     {
       "src": "/img/lineups/1b6478e350f2.jpg",
-      "cap": ""
+      "cap": "Résultat"
     }
   ],
   "from": [

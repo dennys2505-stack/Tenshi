@@ -5,25 +5,21 @@
   "agent": "Brimstone",
   "side": "Attaque",
   "site": "B",
-  "title": "Post plant B ( default)depuis spawn",
+  "title": "Post plant B (default) depuis spawn",
   "notes": [],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/90ee5c7ca376.jpg",
-      "cap": ""
+      "src": "/img/lineups/90ee5c7ca376u.jpg",
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/ec104b68944f.jpg",
-      "cap": ""
+      "src": "/img/lineups/ec104b68944fu.jpg",
+      "cap": "Visée"
     },
     {
-      "src": "/img/lineups/8e84680d4953.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/ba6aced82896.jpg",
-      "cap": ""
+      "src": "/img/lineups/8e84680d4953u.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [

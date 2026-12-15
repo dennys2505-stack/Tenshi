@@ -6,24 +6,18 @@
   "side": "Défense",
   "site": "A",
   "title": "Retake A depuis Ct",
-  "notes": [],
+  "notes": [
+    "Viser ce point, puis lancer en courant + saut."
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/35a53fd6f646.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/193473ca6ffb.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/95a655a91dbe.jpg",
-      "cap": ""
+      "src": "/img/lineups/35a53fd6f646u.jpg",
+      "cap": "Visée"
     },
     {
       "src": "/img/lineups/6aecc1eb107a.jpg",
-      "cap": ""
+      "cap": "Résultat"
     }
   ],
   "from": null,

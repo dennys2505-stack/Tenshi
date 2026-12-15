@@ -5,25 +5,21 @@
   "agent": "Killjoy",
   "side": "Attaque",
   "site": "A",
-  "title": "Post plant box A ( à travers le mur )",
+  "title": "Post plant box A (à travers le mur)",
   "notes": [],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/b41bc10356fd.jpg",
-      "cap": ""
+      "src": "/img/lineups/b41bc10356fdu.jpg",
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/bd0b4dac3c8b.jpg",
-      "cap": ""
+      "src": "/img/lineups/bd0b4dac3c8bu.jpg",
+      "cap": "Visée"
     },
     {
-      "src": "/img/lineups/f673a767cb3b.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/b5151e81ad8e.jpg",
-      "cap": ""
+      "src": "/img/lineups/f673a767cb3bu.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": null,
