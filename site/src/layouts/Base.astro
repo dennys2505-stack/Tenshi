@@ -20,8 +20,8 @@ const bande = (i) => {
   const a = (i / N) * 100, b = ((i + 1) / N) * 100, d = 7; // d = inclinaison des bandes (en % de la largeur)
   return `polygon(${a + d - 2}% 0, ${b + d + 2}% 0, ${b + 2}% 100%, ${a - 2}% 100%)`;
 };
-// Bouton « Vidéos ON/OFF » (cacher les boucles) : en test sur le site des amis ; mettre true pour l'activer aussi sur le site public.
-const LOOP_TOGGLE = !PUBLIC;
+// Bouton « Vidéos ON/OFF » (cacher les boucles) : sur les 2 sites (validé le 16 déc.).
+const LOOP_TOGGLE = true;
 const fullTitle = title ? `${title} | ${SITE_NAME}` : `${SITE_NAME} – ${SITE_TAGLINE}`;
 const canonical = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : undefined;
 const ogImage = image && Astro.site ? new URL(image, Astro.site).href : image;
