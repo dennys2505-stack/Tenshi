@@ -182,3 +182,13 @@ h2.autres{margin-top:32px}
 .site-head{display:flex;align-items:center;gap:12px}
 .lang-switch{margin-left:auto;font:700 .85rem/1 "Barlow Condensed",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;text-decoration:none;color:var(--tx);border:1px solid var(--ln);padding:6px 10px;border-radius:20px;background:var(--bg)}
 .lang-switch:hover{border-color:var(--ac);color:var(--ac)}
+
+/* Bouton « Vidéos ON/OFF » (boucles des line ups) */
+.loop-switch{margin-left:auto;font:700 .85rem/1 "Barlow Condensed",system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--tx);border:1px solid var(--ln);padding:6px 10px;border-radius:20px;background:var(--bg);cursor:pointer}
+.loop-switch:hover{border-color:var(--ac)}
+.loop-switch b{color:var(--ac)}
+.loop-switch .off,.noloop .loop-switch .on{display:none}
+.noloop .loop-switch .off{display:inline;color:var(--tx);opacity:.6}
+.loop-switch + .lang-switch{margin-left:0}
+.vloop .cap-photo,.noloop .vloop .cap-loop{display:none}
+.noloop .vloop .cap-photo{display:inline}

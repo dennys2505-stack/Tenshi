@@ -36,7 +36,7 @@ const credit = creditOf(l, lang);
       i.loop ? (
       <figure class="vloop">
         <video class="p" data-src={i.loop} poster={i.poster} muted loop playsinline preload="none" aria-label={u.loopCap}></video>
-        <figcaption>{u.loopCap}</figcaption>
+        <figcaption><span class="cap-loop">{u.loopCap}</span><span class="cap-photo">{u.resultCap}</span></figcaption>
       </figure>
       ) : (
       <figure class={j === 0 ? 'key' : undefined}>
