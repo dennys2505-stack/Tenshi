@@ -1,25 +1,56 @@
-# Tâche « frames » — 2026-12-15T02:35:46.445Z
+# Tâche « montage » — 2026-12-17T12:39:46.049Z
 
-## Images tirées des vidéos
-
-| n° | titre | résultat |
-|---|---|---|
-| 258 | Post plant A (pont) depuis spawn | ✅ 4 images (vidéo 22 s) |
-| 257 | Post plant B ( default)depuis spawn | ✅ 4 images (vidéo 22 s) |
-| 261 | Attaque reveal site A depuis main | ✅ 4 images (vidéo 9 s) |
-| 260 | Défense reveal fast B depuis box | ✅ 4 images (vidéo 8 s) |
-| 259 | Set up défense B | ✅ 4 images (vidéo 73 s) |
-| 83 | Molly anti rush A depuis market | ❌ ERROR: [Instagram] DYBnAVFsFkG: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
-| 21 | Trap bath | ❌ ERROR: [Instagram] DXVpRieDGQ-: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
-| 262 | Retake A depuis Ct | ✅ 4 images (vidéo 10 s) |
-| 263 | 2 set up défense | ✅ 4 images (vidéo 79 s) |
-| 267 | Post plant box A ( à travers le mur ) | ✅ 4 images (vidéo 27 s) |
-| 192 | Reveal Site A depuis haeven | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
-| 201 | Viper Wall depuis (C) pour C/garage/door/window | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
-| 207 | Défense C vers cubby | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
-| 171 | Set up défense A | ❌ ERROR: [Instagram] DX_G1YRM2Ay: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
-| 164 | Line up reveal A depuis mid pour walbang | ❌ ERROR: [Instagram] DWx7TfYE6p5: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
-| 264 | Post plant depuis Market vers B default | ✅ 4 images (vidéo 19 s) |
-| 266 | Reveal B main depuis A défense | ✅ 4 images (vidéo 25 s) |
-
-10 line ups complétées, 7 échecs.
+- Dossier Drive : 51 fichier(s) (vidéos + musiques)
+  (détail : 51 fichier(s), méthode : vue embarquée)
+  1. MedalTVValorant20261123212447605.mp4 (dossier Montée)
+  2. MedalTVValorant20261125015306089.mp4 (dossier Montée)
+  3. MedalTVValorant20261125015950046.mp4 (dossier Montée)
+  4. MedalTVValorant20261125021106911.mp4 (dossier Montée)
+  5. MedalTVValorant20261125233113476.mp4 (dossier Montée)
+  6. MedalTVValorant20261125233653371.mp4 (dossier Montée)
+  7. MedalTVValorant20261125233929782.mp4 (dossier Montée)
+  8. MedalTVValorant20261126201407577.mp4 (dossier Montée)
+  9. MedalTVValorant20261126201653638.mp4 (dossier Montée)
+  10. MedalTVValorant20261126202004163.mp4 (dossier Montée)
+  11. MedalTVValorant20261126202354194.mp4 (dossier Montée)
+  12. MedalTVValorant20261126202746941.mp4 (dossier Montée)
+  13. MedalTVValorant20261126203242509.mp4 (dossier Montée)
+  14. MedalTVValorant20261126203755259.mp4 (dossier Montée)
+  15. MedalTVValorant20261126204125522.mp4 (dossier Montée)
+  16. MedalTVValorant20261126204302768.mp4 (dossier Montée)
+  17. MedalTVValorant20261126204725310.mp4 (dossier Montée)
+  18. MedalTVValorant20261128002012117.mp4 (dossier Montée)
+  19. MedalTVValorant20261128002556645.mp4 (dossier Montée)
+  20. MedalTVValorant20261128004101405.mp4 (dossier Montée)
+  21. MedalTVValorant20261128004456450.mp4 (dossier Montée)
+  22. MedalTVValorant20261128004758477.mp4 (dossier Montée)
+  23. MedalTVValorant20261128005205911.mp4 (dossier Montée)
+  24. MedalTVValorant20261128005635370.mp4 (dossier Montée)
+  25. MedalTVValorant20261129233456801.mp4 (dossier Montée)
+  26. MedalTVValorant20261129233730743.mp4 (dossier Montée)
+  27. MedalTVValorant20261129234143012.mp4 (dossier Montée)
+  28. MedalTVValorant20261129234557327.mp4 (dossier Montée)
+  29. MedalTVValorant20261129234916368.mp4 (dossier Montée)
+  30. MedalTVValorant20261129235144646.mp4 (dossier Montée)
+  31. MedalTVValorant20261130193257775.mp4 (dossier Montée)
+  32. MedalTVValorant20261130193547950.mp4 (dossier Montée)
+  33. MedalTVValorant20261130194917440.mp4 (dossier Montée)
+  34. MedalTVValorant20261130195740666.mp4 (dossier Montée)
+  35. MedalTVValorant20261130201631989.mp4 (dossier Montée)
+  36. MedalTVValorant20261130201854204.mp4 (dossier Montée)
+  37. MedalTVValorant20261130202335644.mp4 (dossier Montée)
+  38. MedalTVValorant20261202205829434.mp4 (dossier Montée)
+  39. MedalTVValorant20261202210239639.mp4 (dossier Montée)
+  40. MedalTVValorant20261202210918978.mp4 (dossier Montée)
+  41. MedalTVValorant20261202211338690.mp4 (dossier Montée)
+  42. MedalTVValorant20261202211607252.mp4 (dossier Montée)
+  43. MedalTVValorant20261204162104580.mp4 (dossier Montée)
+  44. MedalTVValorant20261204162538103.mp4 (dossier Montée)
+  45. MedalTVValorant20261204163201285.mp4 (dossier Montée)
+  46. MedalTVValorant20261204164107191.mp4 (dossier Montée)
+  47. MedalTVValorant20261204164506483.mp4 (dossier Montée)
+  48. MedalTVValorant20261204165743317.mp4 (dossier Montée)
+  49. MedalTVValorant20261204170735541.mp4 (dossier Montée)
+  50. MedalTVValorant20261204171008143.mp4 (dossier Montée)
+  51. MedalTVValorant20261211000604135.mp4
+- Message dans le fil 1575597519423934668 (mention de l’utilisateur) : 200 ✅
