@@ -196,7 +196,10 @@
     "Attaque A depuis Elbow reveal site": "A attack site reveal from Elbow",
     "Set up veto B": "Veto B setup",
     "Retake C depuis connecteur mid": "C retake from Mid connector",
-    "Post plant C default depuis mid": "C Default post-plant from Mid"
+    "Post plant C default depuis mid": "C Default post-plant from Mid",
+    "Flash A long": "A Long flash",
+    "ronce A Main": "A Main thorns",
+    "flash B garage": "B Garage flash"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -374,6 +377,14 @@
     "Repère : viseur (courir, sauter, lancer)": "Aim: crosshair (run, jump, throw)",
     "Position : se placer sur l'endroit tiré (B Gym, porte fermée)": "Position: stand on the marked spot (B Gym, door closed)",
     "Position : se placer sur l'endroit tiré (A Cave)": "Position: stand on the marked spot (A Cave)",
-    "Visée (sans rebond)": "Aim (no bounce)"
+    "Visée (sans rebond)": "Aim (no bounce)",
+    "Position : derrière la box": "Position: behind the box",
+    "Repère : poser le flash sur le mur": "Aim: place the flash on the wall",
+    "Placement": "Placement",
+    "Position : à la fenêtre": "Position: at the window",
+    "Repère : bord de la caisse": "Aim: edge of the crate",
+    "Résultat : ronce dans A Main": "Result: thorns in A Main",
+    "Position : coin à côté de la porte du Garage": "Position: corner next to the Garage door",
+    "Repère : placement du flash": "Aim: flash placement"
   }
 }

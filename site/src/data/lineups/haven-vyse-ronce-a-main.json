@@ -3,67 +3,23 @@
   "num": 269,
   "map": "Haven",
   "agent": "Vyse",
-  "side": "À classer",
+  "side": "Défense",
   "site": "A",
   "title": "ronce A Main",
   "notes": [],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/e38859ad9d62.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/ba776cb69cb1.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/424152870fbe.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/c879a5df62ea.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/dbb7900b9ca0.jpg",
-      "cap": ""
-    },
-    {
       "src": "/img/lineups/0733775b5659.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/518685d659ec.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/06372a009042.jpg",
-      "cap": ""
+      "cap": "Position : à la fenêtre"
     },
     {
       "src": "/img/lineups/6d041270d6b6.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/fbcd3139deeb.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/0307a4ddbdab.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/ee36122286e0.jpg",
-      "cap": ""
+      "cap": "Repère : bord de la caisse"
     },
     {
       "src": "/img/lineups/0bd4944af8dc.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/5098978b4030.jpg",
-      "cap": ""
+      "cap": "Résultat : ronce dans A Main"
     }
   ],
   "from": null,
@@ -78,27 +34,5 @@
     "message": "1583513979437719735",
     "part": 2,
     "parts": 3
-  },
-  "_old": [
-    {
-      "src": "/img/lineups/efbb358c66f2.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/1bd71a5efd64.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/fe785cf654fe.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/59b4702d99b3.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/6d79e5517182.jpg",
-      "cap": ""
-    }
-  ]
+  }
 }
