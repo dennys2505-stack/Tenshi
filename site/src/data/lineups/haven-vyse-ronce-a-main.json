@@ -8,7 +8,28 @@
   "title": "ronce A Main",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/efbb358c66f2.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/1bd71a5efd64.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/fe785cf654fe.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/59b4702d99b3.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/6d79e5517182.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.596,

@@ -8,7 +8,28 @@
   "title": "flash B garage",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/d4c00a2f4732.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/1c277a227b18.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/f97afad46926.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/9d72ce71b226.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/f827f16ddba0.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.496,

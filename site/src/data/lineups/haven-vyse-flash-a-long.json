@@ -8,7 +8,28 @@
   "title": "Flash A long",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/d2665346d93b.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/64ea542fdc41.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/cc4bcf971e6e.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/3cd1b818b1a7.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/136b6afc5a85.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.572,
