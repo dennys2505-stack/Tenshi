@@ -1,8 +1,8 @@
-# Tâche « import » — 2026-12-18T16:14:35.934Z
+# Tâche « import » — 2026-12-18T16:16:09.729Z
 
-## Import (simulation) — cartes : Haven, agents : Vyse, limite : aucune
+## Import — cartes : Haven, agents : Vyse, limite : aucune
 
-### 3 line ups simulées
+### 3 line ups créées
 
 | n° | map | agent | côté | site | titre | points | photos | vidéo |
 |---|---|---|---|---|---|---|---|---|
