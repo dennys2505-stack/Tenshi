@@ -8,7 +8,64 @@
   "title": "ronce A Main",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/e38859ad9d62.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/ba776cb69cb1.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/424152870fbe.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/c879a5df62ea.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/dbb7900b9ca0.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/0733775b5659.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/518685d659ec.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/06372a009042.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/6d041270d6b6.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/fbcd3139deeb.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/0307a4ddbdab.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/ee36122286e0.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/0bd4944af8dc.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/5098978b4030.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.596,

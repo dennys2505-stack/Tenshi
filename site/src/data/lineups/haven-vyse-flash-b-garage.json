@@ -8,7 +8,64 @@
   "title": "flash B garage",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/d1ff128f4abd.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/9e97d8ffb57b.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/71e64f43f1d9.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/d09c9402c3b4.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/b33201fe9f7c.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/4d99ce6d6f3d.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/1136d08e01e1.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/533021759d12.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/eb971e01dfbc.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/3ab54967dced.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/d79e96048282.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/a22c1c4ce832.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/3887aacc01e7.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/41a8409ebaae.jpg",
+      "cap": ""
+    }
+  ],
   "from": null,
   "to": [
     0.496,
