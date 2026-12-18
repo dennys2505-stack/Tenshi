@@ -8,7 +8,21 @@
   "title": "flash B garage",
   "notes": [],
   "reveal": false,
-  "images": [
+  "images": [],
+  "from": null,
+  "to": [
+    0.496,
+    0.652
+  ],
+  "video": "https://www.instagram.com/reel/Dg604rDA-dH/?evlk=MXRhOW83bGYxbWl3MQ==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1583513979437719735",
+    "part": 3,
+    "parts": 3
+  },
+  "_old": [
     {
       "src": "/img/lineups/d4c00a2f4732.jpg",
       "cap": ""
@@ -29,18 +43,5 @@
       "src": "/img/lineups/f827f16ddba0.jpg",
       "cap": ""
     }
-  ],
-  "from": null,
-  "to": [
-    0.496,
-    0.652
-  ],
-  "video": "https://www.instagram.com/reel/Dg604rDA-dH/?evlk=MXRhOW83bGYxbWl3MQ==",
-  "credit": "",
-  "auto": true,
-  "source": {
-    "message": "1583513979437719735",
-    "part": 3,
-    "parts": 3
-  }
+  ]
 }

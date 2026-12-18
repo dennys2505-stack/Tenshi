@@ -8,7 +8,21 @@
   "title": "ronce A Main",
   "notes": [],
   "reveal": false,
-  "images": [
+  "images": [],
+  "from": null,
+  "to": [
+    0.596,
+    0.156
+  ],
+  "video": "https://www.instagram.com/reel/Dg604rDA-dH/?evlk=MXRhOW83bGYxbWl3MQ==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1583513979437719735",
+    "part": 2,
+    "parts": 3
+  },
+  "_old": [
     {
       "src": "/img/lineups/efbb358c66f2.jpg",
       "cap": ""
@@ -29,18 +43,5 @@
       "src": "/img/lineups/6d79e5517182.jpg",
       "cap": ""
     }
-  ],
-  "from": null,
-  "to": [
-    0.596,
-    0.156
-  ],
-  "video": "https://www.instagram.com/reel/Dg604rDA-dH/?evlk=MXRhOW83bGYxbWl3MQ==",
-  "credit": "",
-  "auto": true,
-  "source": {
-    "message": "1583513979437719735",
-    "part": 2,
-    "parts": 3
-  }
+  ]
 }

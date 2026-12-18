@@ -8,7 +8,21 @@
   "title": "Flash A long",
   "notes": [],
   "reveal": false,
-  "images": [
+  "images": [],
+  "from": null,
+  "to": [
+    0.572,
+    0.22
+  ],
+  "video": "https://www.instagram.com/reel/Dg604rDA-dH/?evlk=MXRhOW83bGYxbWl3MQ==",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1583513979437719735",
+    "part": 1,
+    "parts": 3
+  },
+  "_old": [
     {
       "src": "/img/lineups/d2665346d93b.jpg",
       "cap": ""
@@ -29,18 +43,5 @@
       "src": "/img/lineups/136b6afc5a85.jpg",
       "cap": ""
     }
-  ],
-  "from": null,
-  "to": [
-    0.572,
-    0.22
-  ],
-  "video": "https://www.instagram.com/reel/Dg604rDA-dH/?evlk=MXRhOW83bGYxbWl3MQ==",
-  "credit": "",
-  "auto": true,
-  "source": {
-    "message": "1583513979437719735",
-    "part": 1,
-    "parts": 3
-  }
+  ]
 }
