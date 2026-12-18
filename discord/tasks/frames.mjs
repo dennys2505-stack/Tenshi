@@ -26,9 +26,12 @@ export default async function frames({ log, rep, job }) {
       await run('yt-dlp', ['--no-playlist', '--no-warnings', '-f', 'b[filesize<40M]/w', '--max-filesize', '40M', '-o', out, l.video], { timeout: 150_000 });
       const dur = parseFloat((await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', out])).stdout) || 0;
       const imgs = [];
+      // Message avec plusieurs line ups (source.part / source.parts) : on suppose qu'elles se suivent dans la vidéo
+      // → la partie i prend ses images dans le i-ème morceau de la vidéo.
+      const pn = l.source?.parts || 1, pi = (l.source?.part || 1) - 1;
       for (const m of marks) {
         const name = crypto.createHash('sha1').update(l.id + m).digest('hex').slice(0, 12) + '.jpg';
-        await run('ffmpeg', ['-y', '-v', 'error', '-ss', (dur * m).toFixed(2), '-i', out, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '4', path.join(IMG_DIR, name)]);
+        await run('ffmpeg', ['-y', '-v', 'error', '-ss', (dur * (pi + m) / pn).toFixed(2), '-i', out, '-frames:v', '1', '-vf', 'scale=720:-2', '-q:v', '4', path.join(IMG_DIR, name)]);
         if (fs.existsSync(path.join(IMG_DIR, name))) imgs.push({ src: `/img/lineups/${name}`, cap: '' });
       }
       // Sova : le nombre de rebonds est affiché à l'écran (« BOUNCES : 2 ») pendant la visée → indication ajoutée.

@@ -118,12 +118,15 @@ export default async function importTask({ log, rep, job }) {
           if (video && seenVideo.has(normUrl(video))) { skipped.dejaLa++; ignores.push(`${catMap}/${c.name} : « ${(text.split('\n')[0] || '').slice(0, 60)} » (même vidéo)`); continue; }
 
           const clean = text.replace(URL_RE, '').replace(/<[@#:][^>]*>/g, '').split('\n').map((s) => s.trim()).filter(Boolean);
-          let title = (clean[0] || `${agent} – à compléter`).slice(0, 90);
-          const notes = clean.slice(1, 6);
-          const all_text = clean.join(' ');
-          const side = agent === 'Sova' && /reveal/i.test(all_text) && !/post ?plant|d[ée]faut|d[ée]fault|attaque|d[ée]fen[cs]e|atk|\bdef\b|retake|anti ?rush/i.test(all_text) ? 'Attaque et défense' : /\bd[ée]fen[cs]e\b|\bdef\b|anti ?rush|retake|set ?up/i.test(all_text) ? 'Défense' : /post ?plant|attaque|attaquant|\batk\b|d[ée]faut|d[ée]fault|depuis (le |la )?spawn|\bentry\b|one ?way|depuis (le |la )?([abc] )?main/i.test(all_text) ? 'Attaque' : 'À classer';
-          let site = (all_text.match(/\b(?:site\s*)?([ABC])\b/) || [])[1] || '';
-
+          // PLUSIEURS LINE UPS DANS UN MESSAGE (18 déc., demande de l'utilisateur) : une vidéo, plusieurs line ups.
+          // Séparateur « // » sur la 1re ligne (« Flash A Long // Ronce A Main // Flash B Garage »)
+          // ou lignes numérotées (« 1. Flash A Long », « 2) Ronce A Main »…). Chaque partie = une line up (même vidéo).
+          const NUM_RE = /^\s*(\d{1,2})\s*[.)\-:]\s+/;
+          let parts = null, common = [];
+          if (clean[0] && clean[0].includes('//')) { parts = clean[0].split('//').map((x) => x.trim()).filter(Boolean); common = clean.slice(1); }
+          else if (clean.filter((l) => NUM_RE.test(l)).length >= 2) { parts = clean.filter((l) => NUM_RE.test(l)).map((l) => l.replace(NUM_RE, '').trim()); common = clean.filter((l) => !NUM_RE.test(l)); }
+          if (parts && parts.length < 2) parts = null;
+          const pieces = parts ? parts.map((t) => [t, ...common]) : [clean];
           const images = [], pending = [];
           let mmPts = null;
           let dupImage = false;
@@ -156,7 +159,14 @@ export default async function importTask({ log, rep, job }) {
               images.push({ src: `/img/lineups/${name}`, cap: '' });
             }
           }
-          let id = slug(`${map}-${agent}-${title}`) || `${slug(map)}-${slug(agent)}-${m.id}`;
+          for (const [pi, cl] of pieces.entries()) {
+          let title = (cl[0] || `${agent} – à compléter`).slice(0, 90);
+          const notes = cl.slice(1, 6);
+          const all_text = cl.join(' ');
+          const side = agent === 'Sova' && /reveal/i.test(all_text) && !/post ?plant|d[ée]faut|d[ée]fault|attaque|d[ée]fen[cs]e|atk|\bdef\b|retake|anti ?rush/i.test(all_text) ? 'Attaque et défense' : /\bd[ée]fen[cs]e\b|\bdef\b|anti ?rush|retake|set ?up/i.test(all_text) ? 'Défense' : /post ?plant|attaque|attaquant|\batk\b|d[ée]faut|d[ée]fault|depuis (le |la )?spawn|\bentry\b|one ?way|depuis (le |la )?([abc] )?main/i.test(all_text) ? 'Attaque' : 'À classer';
+          let site = (all_text.match(/\b(?:site\s*)?([ABC])\b/) || [])[1] || '';
+
+          let id = slug(`${map}-${agent}-${title}`) || `${slug(map)}-${slug(agent)}-${m.id}${parts ? '-' + (pi + 1) : ''}`;
           if (ids.has(id)) id += '-' + m.id.slice(-5);
           ids.add(id);
           // Charge et rebonds écrits dans le message (« full charge un rebond », « charge pleine 2 rebonds »).
@@ -187,10 +197,11 @@ export default async function importTask({ log, rep, job }) {
           // départ ET arrivée lus sur sa mini map, côté et site connus, vrai titre. Au moindre doute → « À vérifier ».
           const sure = !poor && mmPts?.from && mmPts?.to && (m.attachments?.length ?? 0) > 0 && images.length > 0
             && side !== 'À classer' && !!site && title.split(/\s+/).length >= 3;
-          const lu = { id, num: ++num, map, agent, side, site, title, notes, reveal: (agent === 'Fade' || agent === 'Sova') && /reveal|recon/i.test(all_text), ...(shared && !prop ? { also: shared.slice(1) } : {}), images, from: pts.from || null, to: pts.to || null, ...(marks.length ? { marks } : {}), video, credit: '', auto: true, ...(poor || prop ? { hidden: true } : {}), ...(prop ? { proposed: true } : {}), ...(sure && !prop ? { checked: true } : {}), source: { message: m.id } };
+          const lu = { id, num: ++num, map, agent, side, site, title, notes, reveal: (agent === 'Fade' || agent === 'Sova') && /reveal|recon/i.test(all_text), ...(shared && !prop ? { also: shared.slice(1) } : {}), images, from: pts.from || null, to: pts.to || null, ...(marks.length ? { marks } : {}), video, credit: '', auto: true, ...(poor || prop ? { hidden: true } : {}), ...(prop ? { proposed: true } : {}), ...(sure && !prop ? { checked: true } : {}), source: { message: m.id, ...(parts ? { part: pi + 1, parts: parts.length } : {}) } };
           if (!dry) fs.writeFileSync(path.join(LU_DIR, id + '.json'), JSON.stringify(lu, null, 2) + '\n');
           seenMsg.add(m.id); if (video) seenVideo.add(normUrl(video));
           created.push({ ...lu, imgCount: images.length || imgUrls.length, zones: `${pts.fromZone || '?'} → ${pts.toZone || '?'}` });
+          }
         }
       }
     }
