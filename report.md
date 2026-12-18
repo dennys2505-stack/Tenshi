@@ -1,18 +1,18 @@
-# Tâche « import » — 2026-12-18T16:16:09.729Z
+# Tâche « frames » — 2026-12-18T16:17:43.143Z
 
-## Import — cartes : Haven, agents : Vyse, limite : aucune
+## Images tirées des vidéos
 
-### 3 line ups créées
+| n° | titre | résultat |
+|---|---|---|
+| 83 | Molly anti rush A depuis market | ❌ ERROR: [Instagram] DYBnAVFsFkG: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 21 | Trap bath | ❌ ERROR: [Instagram] DXVpRieDGQ-: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 192 | Reveal Site A depuis haeven | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
+| 201 | Viper Wall depuis (C) pour C/garage/door/window | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
+| 268 | Flash A long | ✅ 5 images (vidéo 58 s) |
+| 270 | flash B garage | ✅ 5 images (vidéo 58 s) |
+| 269 | ronce A Main | ✅ 5 images (vidéo 58 s) |
+| 207 | Défense C vers cubby | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
+| 171 | Set up défense A | ❌ ERROR: [Instagram] DX_G1YRM2Ay: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 164 | Line up reveal A depuis mid pour walbang | ❌ ERROR: [Instagram] DWx7TfYE6p5: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
 
-| n° | map | agent | côté | site | titre | points | photos | vidéo |
-|---|---|---|---|---|---|---|---|---|
-| 268 | Haven | Vyse | À classer | A | Flash A long | ? → A Long | 0 | instagram.com |
-| 269 | Haven | Vyse | À classer | A | ronce A Main | ? → A Main | 0 | instagram.com |
-| 270 | Haven | Vyse | À classer | B | flash B garage | ? → C Garage | 0 | instagram.com |
-
-Ignorés : 1 déjà présents (même message, même lien ou même image), 0 messages sans lien ni image.
-
-Détail des doublons (hors messages déjà importés) :
-- Haven/vyse : « https://www.instagram.com/reel/DWtJeujDnZg/?igsh=MXA2b2c3Mnd » (même vidéo)
-
-Salons spéciaux laissés de côté pour l'instant : Salons textuels/site-line-up, Salons textuels/video-line-up-a-monter, Haven/wallbang.
+3 line ups complétées, 7 échecs.
