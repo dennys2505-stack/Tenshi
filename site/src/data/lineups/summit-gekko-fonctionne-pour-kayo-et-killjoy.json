@@ -1,0 +1,23 @@
+{
+  "id": "summit-gekko-fonctionne-pour-kayo-et-killjoy",
+  "num": 271,
+  "map": "Summit",
+  "agent": "Gekko",
+  "side": "Attaque",
+  "site": "B",
+  "title": "\"Fonctionne pour kayo et killjoy\"",
+  "notes": [
+    "Post plant B default depuis B main"
+  ],
+  "reveal": false,
+  "images": [],
+  "from": null,
+  "to": null,
+  "video": "https://www.instagram.com/reel/DhLrdNyzlyc/?gwpx=MW56bjAyZWZ5YXN3cQ==",
+  "credit": "",
+  "auto": true,
+  "hidden": true,
+  "source": {
+    "message": "1584307007702179981"
+  }
+}

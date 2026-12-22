@@ -1,0 +1,26 @@
+{
+  "id": "corrode-brimstone-post-plant-a-open-mid-depuis-main",
+  "num": 272,
+  "map": "Corrode",
+  "agent": "Brimstone",
+  "side": "Attaque",
+  "site": "A",
+  "title": "Post plant A ( open mid )depuis Main",
+  "notes": [],
+  "reveal": false,
+  "images": [],
+  "from": [
+    0.536,
+    0.798
+  ],
+  "to": [
+    0.4,
+    0.769
+  ],
+  "video": "https://www.instagram.com/reel/Dg44dTDg25Y/?jplx=YXhoNmthc2NqbTZu",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1584712980623527978"
+  }
+}
