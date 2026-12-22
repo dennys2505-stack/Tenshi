@@ -8,7 +8,64 @@
   "title": "Post plant A ( open mid )depuis Main",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/b4810ff6e026.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/7b81bff6c227.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/833c50b95c32.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/4c5650cffd63.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/34926c7f39cf.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/2154718dca6a.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/b6a36f8dee6a.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/e494c7a54be5.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/850ea16e828c.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/9a51bf25d88e.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/cd1af8608adf.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/aaf71c50ac58.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/dade75cc03d9.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/816d3742be36.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.536,
     0.798
