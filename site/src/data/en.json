@@ -199,7 +199,17 @@
     "Post plant C default depuis mid": "C Default post-plant from Mid",
     "Flash A long": "A Long flash",
     "ronce A Main": "A Main thorns",
-    "flash B garage": "B Garage flash"
+    "flash B garage": "B Garage flash",
+    "Post plant A (pont) depuis spawn": "Post plant A (Bridge) from Spawn",
+    "Post plant B (default) depuis spawn": "Post plant B (default) from Spawn",
+    "Attaque reveal site A depuis main": "Attack reveal A site from Main",
+    "Défense reveal fast B depuis box": "Defense reveal fast B from Box",
+    "Retake A depuis Ct": "Retake A from CT",
+    "Post plant A (open mid) depuis Main": "Post plant A (open mid) from Main",
+    "Post plant box A (à travers le mur)": "Post plant A box (through the wall)",
+    "Post plant A depuis main vers default": "Post plant A from Main to default",
+    "Post plant depuis Market vers B default": "Post plant from Market to B default",
+    "Reveal B main depuis A défense": "Reveal B Main from A (defense)"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -258,7 +268,12 @@
     "Marche aussi pour Killjoy et Gekko : même position, repère = l’icône au-dessus du E sur le bord du toit.": "Also works for Killjoy and Gekko: same spot, aim = the icon above E on the roof edge.",
     "Regarder le point indiqué avant de lancer la flash": "Look at the marked spot before throwing the flash",
     "Marche aussi pour clear le coin droit du site A": "Also works to clear the right corner of A site",
-    "Depuis la défense vers l'attaque A": "From defender side toward A attack"
+    "Depuis la défense vers l'attaque A": "From defender side toward A attack",
+    "Viser le bout du tuyau bleu, juste au-dessus du mur.": "Aim at the end of the blue pipe, just above the wall.",
+    "Vidéo longue (73 s) avec plusieurs placements : regarder la vidéo.": "Long video (73 s) with several setups: watch the video.",
+    "Viser ce point, puis lancer en courant + saut.": "Aim at this spot, then throw while running + jumping.",
+    "Se placer face au portail en bois (mur orange), puis viser la petite fenêtre du toit de la maison (repère entouré sur l'image Visée).": "Stand facing the wooden gate (orange wall), then aim at the small roof window of the house (circled on the Aim image).",
+    "La molly tombe sous l'auvent vert, sur le spike planté en A.": "The molly lands under the green awning, on the spike planted at A."
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
