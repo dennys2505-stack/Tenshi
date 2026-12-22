@@ -30,13 +30,13 @@ def mix(src,out,key,pp,throw=None):
         M=lufs(['-ss',str(pos),'-t',str(D),'-i',mp]); gain=G-6-M
         fc=f"[1:a]atrim={pos}:{pos+D},asetpts=PTS-STARTPTS,volume={gain:.1f}dB,afade=t=in:d=0.05,afade=t=out:st={D-1}:d=1[m]"
     else:
-        cs=[c for c in cuts(src) if 1.5<c<throw-3]; H=cs[0] if cs else 2.0
-        B=pos-(throw-H); 
-        if B<0: return None
-        M=lufs(['-ss',str(pos),'-t','10','-i',mp]); gain=G-6-M; h0=HOOK[key]
-        fc=(f"[1:a]atrim={h0}:{h0+H+0.15},asetpts=PTS-STARTPTS,afade=t=in:d=0.05[h];[1:a]atrim={B}:{B+D-H+0.2},asetpts=PTS-STARTPTS[b];"
-            f"[h][b]acrossfade=d=0.15:c1=tri:c2=tri,volume={gain:.1f}dB,afade=t=out:st={D-1}:d=1[m]")
-    r=run(['ffmpeg','-v','error','-y','-i',src,'-i',mp,'-filter_complex',fc+";[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+        # v2 (22 dec): continuous energetic music, 3 s pre-drop tension, drop on the throw (2 inputs, no reuse of one input)
+        M=lufs(['-ss',str(pos),'-t','10','-i',mp]); gain=G-6-M; A=throw-3.0
+        if A<0.5: return None
+        fc=(f"[1:a]atrim={HOOK[key]}:{HOOK[key]+A+0.15},asetpts=PTS-STARTPTS,afade=t=in:d=0.05[e];"
+            f"[2:a]atrim={pos-3.0}:{pos+(D-throw)+0.3},asetpts=PTS-STARTPTS[p];"
+            f"[e][p]acrossfade=d=0.15:c1=tri:c2=tri,volume={gain:.1f}dB,afade=t=out:st={D-1}:d=1[m]")
+    r=run(['ffmpeg','-v','error','-y','-i',src,'-i',mp,'-i',mp,'-filter_complex',fc+";[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
          '-map','0:v','-map','[a]','-c:v','copy','-c:a','aac','-b:a','192k','-movflags','+faststart',out])
     if r.returncode: print(r.stderr); return None
     return key
