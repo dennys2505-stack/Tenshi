@@ -8,24 +8,7 @@
   "title": "Set up défense B",
   "notes": [],
   "reveal": false,
-  "images": [
-    {
-      "src": "/img/lineups/a82a7d20b471.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/1c727420e651.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/3441d85a3b24.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/8b2e17127d3e.jpg",
-      "cap": ""
-    }
-  ],
+  "images": [],
   "from": null,
   "to": [
     0.4,
