@@ -8,7 +8,24 @@
   "title": "One way site A depuis A site",
   "notes": [],
   "reveal": false,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/9d0a65cf8b08.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/21244b1dc4a9.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/41c57d4372eb.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/852648d2607b.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.4,
     0.769

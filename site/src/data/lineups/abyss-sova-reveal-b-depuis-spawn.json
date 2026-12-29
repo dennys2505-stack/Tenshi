@@ -8,7 +8,24 @@
   "title": "Reveal B depuis spawn",
   "notes": [],
   "reveal": true,
-  "images": [],
+  "images": [
+    {
+      "src": "/img/lineups/c99b662c97df.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/b875f7e6debd.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/fc2fbd5f17be.jpg",
+      "cap": ""
+    },
+    {
+      "src": "/img/lineups/3f609adc1970.jpg",
+      "cap": ""
+    }
+  ],
   "from": [
     0.872,
     0.439
