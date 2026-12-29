@@ -1,0 +1,26 @@
+{
+  "id": "abyss-sova-reveal-b-depuis-spawn",
+  "num": 273,
+  "map": "Abyss",
+  "agent": "Sova",
+  "side": "Attaque et défense",
+  "site": "B",
+  "title": "Reveal B depuis spawn",
+  "notes": [],
+  "reveal": true,
+  "images": [],
+  "from": [
+    0.872,
+    0.439
+  ],
+  "to": [
+    0.395,
+    0.922
+  ],
+  "video": "https://www.instagram.com/reel/DhfPSkpPQih/?jplx=dXFuMTcyNW4xNG1s",
+  "credit": "",
+  "auto": true,
+  "source": {
+    "message": "1587070375316164649"
+  }
+}
