@@ -5,49 +5,23 @@
   "agent": "Viper",
   "side": "Attaque",
   "site": "A",
-  "title": "One way site A depuis A site",
-  "notes": [],
+  "title": "One way site A",
+  "notes": [
+    "Se placer dans le coin du site A, puis viser le repère (voir photo Visée)"
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/ea9a4c02866c.jpg",
-      "cap": ""
+      "src": "/img/lineups/ea9a4c02866cu.jpg",
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/0e5c88e580fb.jpg",
-      "cap": ""
+      "src": "/img/lineups/4df041221e22u.jpg",
+      "cap": "Visée"
     },
     {
-      "src": "/img/lineups/4df041221e22.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/987a2b59090a.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/648808b8d20d.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/ab2faea578da.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/c4545fe0039e.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/5facc1c7156e.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/6e34bf60663e.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/a8a02a0ddda2.jpg",
-      "cap": ""
+      "src": "/img/lineups/c4545fe0039eu.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": [

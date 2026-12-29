@@ -6,48 +6,22 @@
   "side": "Défense",
   "site": "B",
   "title": "Set up défense B",
-  "notes": [],
+  "notes": [
+    "Alarmbot à côté de la porte, tourelle contre le mur (voir photos)"
+  ],
   "reveal": false,
   "images": [
     {
-      "src": "/img/lineups/530a50d0266b.jpg",
-      "cap": ""
+      "src": "/img/lineups/530a50d0266bu.jpg",
+      "cap": "Alarmbot près de la porte"
     },
     {
-      "src": "/img/lineups/e7b5096dfb57.jpg",
-      "cap": ""
+      "src": "/img/lineups/5b1b8e923c16u.jpg",
+      "cap": "Tourelle contre le mur"
     },
     {
-      "src": "/img/lineups/24d7975019a5.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/5b1b8e923c16.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/295dc54d7b29.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/b140e3ac596c.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/9e4f8e8471e0.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/0c7866521a7d.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/075bbd15019a.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/fbe1b31d10b2.jpg",
-      "cap": ""
+      "src": "/img/lineups/075bbd15019au.jpg",
+      "cap": "Résultat"
     }
   ],
   "from": null,

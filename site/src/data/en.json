@@ -209,7 +209,9 @@
     "Post plant box A (à travers le mur)": "Post plant A box (through the wall)",
     "Post plant A depuis main vers default": "Post plant A from Main to default",
     "Post plant depuis Market vers B default": "Post plant from Market to B default",
-    "Reveal B main depuis A défense": "Reveal B Main from A (defense)"
+    "Reveal B main depuis A défense": "Reveal B Main from A (defense)",
+    "Reveal B depuis spawn": "B reveal from spawn",
+    "One way site A": "A site one way"
   },
   "notes": {
     "(Molly sur logs)": "(Molly on Logs)",
@@ -273,7 +275,10 @@
     "Vidéo longue (73 s) avec plusieurs placements : regarder la vidéo.": "Long video (73 s) with several setups: watch the video.",
     "Viser ce point, puis lancer en courant + saut.": "Aim at this spot, then throw while running + jumping.",
     "Se placer face au portail en bois (mur orange), puis viser la petite fenêtre du toit de la maison (repère entouré sur l'image Visée).": "Stand facing the wooden gate (orange wall), then aim at the small roof window of the house (circled on the Aim image).",
-    "La molly tombe sous l'auvent vert, sur le spike planté en A.": "The molly lands under the green awning, on the spike planted at A."
+    "La molly tombe sous l'auvent vert, sur le spike planté en A.": "The molly lands under the green awning, on the spike planted at A.",
+    "2 charges (indiqué dans la vidéo)": "2 charges (shown in the video)",
+    "Alarmbot à côté de la porte, tourelle contre le mur (voir photos)": "Alarmbot next to the door, turret against the wall (see photos)",
+    "Se placer dans le coin du site A, puis viser le repère (voir photo Visée)": "Stand in the A site corner, then aim at the marker (see Aim photo)"
   },
   "caps": {
     "Bien se coller dans le coin": "Stand right in the corner",
@@ -400,6 +405,9 @@
     "Repère : bord de la caisse": "Aim: edge of the crate",
     "Résultat : ronce dans A Main": "Result: thorns in A Main",
     "Position : coin à côté de la porte du Garage": "Position: corner next to the Garage door",
-    "Repère : placement du flash": "Aim: flash placement"
+    "Repère : placement du flash": "Aim: flash placement",
+    "Trajet de la flèche": "Arrow path",
+    "Alarmbot près de la porte": "Alarmbot near the door",
+    "Tourelle contre le mur": "Turret against the wall"
   }
 }

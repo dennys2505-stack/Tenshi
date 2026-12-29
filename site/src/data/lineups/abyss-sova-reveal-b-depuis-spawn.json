@@ -6,48 +6,22 @@
   "side": "Attaque et défense",
   "site": "B",
   "title": "Reveal B depuis spawn",
-  "notes": [],
+  "notes": [
+    "2 charges (indiqué dans la vidéo)"
+  ],
   "reveal": true,
   "images": [
     {
-      "src": "/img/lineups/b4d0ce3a2ded.jpg",
-      "cap": ""
+      "src": "/img/lineups/16b4d6011a31u.jpg",
+      "cap": "Position"
     },
     {
-      "src": "/img/lineups/09ce1be88a63.jpg",
-      "cap": ""
+      "src": "/img/lineups/0bba1f2b06afu.jpg",
+      "cap": "Visée"
     },
     {
-      "src": "/img/lineups/b02fdd3d5f12.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/a8cfcc2b32ed.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/16b4d6011a31.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/d8b7b9c7e6d4.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/34334bed7ee2.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/a9cf61f61de1.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/0bba1f2b06af.jpg",
-      "cap": ""
-    },
-    {
-      "src": "/img/lineups/e4d28cd32edf.jpg",
-      "cap": ""
+      "src": "/img/lineups/09ce1be88a63u.jpg",
+      "cap": "Trajet de la flèche"
     }
   ],
   "from": [
