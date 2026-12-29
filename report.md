@@ -1,37 +1,19 @@
-# Tâche « import » — 2026-12-29T02:33:41.786Z
+# Tâche « frames » — 2026-12-29T02:35:45.822Z
 
-## Import — cartes : Summit, Bind, Haven, Corrode, Sunset, Abyss, Lotus, limite : aucune
+## Images tirées des vidéos
 
-### 4 line ups créées
+| n° | titre | résultat |
+|---|---|---|
+| 273 | Reveal B depuis spawn | ✅ 4 images (vidéo 22 s) |
+| 83 | Molly anti rush A depuis market | ❌ ERROR: [Instagram] DYBnAVFsFkG: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 21 | Trap bath | ❌ ERROR: [Instagram] DXVpRieDGQ-: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 275 | Set up défense B | ✅ 4 images (vidéo 23 s) |
+| 276 | One way site A depuis A site | ✅ 4 images (vidéo 25 s) |
+| 192 | Reveal Site A depuis haeven | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
+| 201 | Viper Wall depuis (C) pour C/garage/door/window | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
+| 207 | Défense C vers cubby | ❌ ERROR: Unsupported URL: https://www.tiktok.com/?_r=1 |
+| 171 | Set up défense A | ❌ ERROR: [Instagram] DX_G1YRM2Ay: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 164 | Line up reveal A depuis mid pour walbang | ❌ ERROR: [Instagram] DWx7TfYE6p5: Instagram sent an empty media response. Check if this post is accessible in your browser without being logge |
+| 274 | Brimstone – à compléter | ✅ 4 images (vidéo 21 s) |
 
-| n° | map | agent | côté | site | titre | points | photos | vidéo |
-|---|---|---|---|---|---|---|---|---|
-| 273 | Abyss | Sova | Attaque et défense | B | Reveal B depuis spawn | Attacker Side Spawn → B Site | 0 | instagram.com |
-| 274 | Summit | Brimstone | À classer | – | Brimstone – à compléter | ? → ? | 0 | instagram.com |
-| 275 | Corrode | Killjoy | Défense | B | Set up défense B | ? → B Site | 0 | instagram.com |
-| 276 | Corrode | Viper | Attaque | A | One way site A depuis A site | A Site → ? | 0 | instagram.com |
-
-Ignorés : 227 déjà présents (même message, même lien ou même image), 0 messages sans lien ni image.
-
-Détail des doublons (hors messages déjà importés) :
-- Bind/brimstone : « https://www.instagram.com/reel/DUXybBgjIKb/ » (même vidéo)
-- Bind/brimstone : « https://www.instagram.com/reel/DTQUWXZjMoC/ » (même vidéo)
-- Bind/brimstone : « https://www.instagram.com/reel/DVDvHcrDemv/?igsh=MTl1ankydHB » (même vidéo)
-- Bind/fade : « https://www.instagram.com/reel/DWyT25UIcHf/?igsh=Y2ViZnN1N3I » (même vidéo)
-- Bind/fade : « https://www.instagram.com/reel/DXRbEWrsLkK/?igsh=MTA4emo0aXh » (même vidéo)
-- Bind/gekko : « https://www.instagram.com/reel/DUiGDOsjpzs/?igsh=aXVsczZ4azc » (même vidéo)
-- Bind/gekko : « https://www.instagram.com/reel/DS9sQQsCkK0/?igsh=MXhmZ2pqc21 » (même vidéo)
-- Bind/kayo : « https://www.instagram.com/reel/DUiGDOsjpzs/?igsh=aXVsczZ4azc » (même vidéo)
-- Bind/kayo : « https://www.instagram.com/reel/DS9sQQsCkK0/?igsh=MXhmZ2pqc21 » (même vidéo)
-- Bind/kj : « https://www.instagram.com/reel/DUiGDOsjpzs/?igsh=aXVsczZ4azc » (même vidéo)
-- Bind/kj : « https://www.instagram.com/reel/DS9sQQsCkK0/?igsh=MXhmZ2pqc21 » (même vidéo)
-- Haven/brimstone : « https://www.instagram.com/reel/DWtuFE7iVD3/?igsh=MTRjdWtsODV » (même vidéo)
-- Haven/miks : « https://www.instagram.com/reel/DWtJeujDnZg/?igsh=MXA2b2c3Mnd » (même vidéo)
-- Haven/viper : « https://www.instagram.com/reel/DWtJeujDnZg/?igsh=MXA2b2c3Mnd » (même vidéo)
-- Haven/vyse : « https://www.instagram.com/reel/DWtJeujDnZg/?igsh=MXA2b2c3Mnd » (même vidéo)
-- Lotus/miks : « https://www.instagram.com/reel/DWVFSAlklQ7/?igsh=MTZjYjNjdWE » (même vidéo)
-- Lotus/viper : « https://www.instagram.com/reel/DWVFSAlklQ7/?igsh=MTZjYjNjdWE » (même vidéo)
-- Sunset/viper : « B default depuis spawn » (même vidéo)
-- Sunset/brimstone : « B default depuis spawn » (même vidéo)
-
-Salons spéciaux laissés de côté pour l'instant : Salons textuels/site-line-up, Salons textuels/video-line-up-a-monter, Bind/wallbang, Bind/multi-agent, Haven/wallbang, Lotus/wall-bang.
+4 line ups complétées, 7 échecs.
