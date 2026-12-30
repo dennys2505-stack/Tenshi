@@ -276,10 +276,10 @@
    "nom": "Heaven (A Tower)",
    "p": [
     0.772,
-    0.211
+    0.222
    ],
    "default": true,
-   "bloque": "La hauteur sur tout le site. Au fond du couloir, pour qu'on ne puisse pas la traverser en restant dans Heaven.",
+   "bloque": "Au bord du balcon : elle couvre toute la hauteur, sans dépasser vers le site.",
    "guides": [
     "turbosmurfs",
     "road2radiant",

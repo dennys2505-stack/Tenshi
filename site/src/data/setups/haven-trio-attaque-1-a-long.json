@@ -1,0 +1,258 @@
+{
+ "id": "haven-trio-attaque-1-a-long",
+ "map": "Haven",
+ "format": "trio",
+ "cote": "attaque",
+ "agents": [
+  "Fade",
+  "Waylay",
+  "Brimstone"
+ ],
+ "theme": "Simulés : attaque avec 2 randoms",
+ "site": "A",
+ "title": "A par Long, les randoms par Short",
+ "vue": [
+  0.24,
+  0,
+  0.47
+ ],
+ "noms": {
+  "2": "Waylay",
+  "3": "Brimstone"
+ },
+ "fumeur": "Brimstone",
+ "equipe": "Fade, Waylay, Brimstone à Long · 2 randoms à Short (Phoenix, Chamber)",
+ "smokes": [
+  {
+   "nom": "Heaven",
+   "type": "default",
+   "p": [
+    0.313,
+    0.095
+   ]
+  },
+  {
+   "nom": "CT",
+   "type": "default",
+   "p": [
+    0.297,
+    0.24
+   ],
+   "lab": "bas"
+  }
+ ],
+ "dangers": [
+  {
+   "nom": "Coin fond du site",
+   "p": [
+    0.35,
+    0.07
+   ],
+   "r": [
+    0.022,
+    0.03
+   ],
+   "pct": 28
+  },
+  {
+   "nom": "Sous Heaven",
+   "p": [
+    0.305,
+    0.19
+   ],
+   "r": [
+    0.03,
+    0.03
+   ],
+   "pct": 20
+  },
+  {
+   "nom": "Derrière la caisse",
+   "p": [
+    0.365,
+    0.145
+   ],
+   "r": [
+    0.015,
+    0.035
+   ],
+   "pct": 19
+  },
+  {
+   "nom": "Sortie de Long",
+   "p": [
+    0.447,
+    0.065
+   ],
+   "r": [
+    0.016,
+    0.025
+   ],
+   "pct": 15
+  },
+  {
+   "nom": "Côté Short",
+   "p": [
+    0.455,
+    0.165
+   ],
+   "r": [
+    0.02,
+    0.025
+   ],
+   "pct": 7
+  }
+ ],
+ "dangersTitre": "D'où vous mourez le plus (simulation)",
+ "dangersUnite": "des morts",
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.59,
+    0.215
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.562,
+    0.105
+   ]
+  },
+  {
+   "qui": "3",
+   "p": [
+    0.575,
+    0.16
+   ]
+  }
+ ],
+ "haunt": [
+  0.4,
+  0.165
+ ],
+ "prowlers": [
+  [
+   [
+    0.5,
+    0.1
+   ],
+   [
+    0.45,
+    0.09
+   ],
+   [
+    0.4,
+    0.075
+   ],
+   [
+    0.365,
+    0.075
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.562,
+    0.105
+   ],
+   [
+    0.49,
+    0.1
+   ],
+   [
+    0.43,
+    0.06
+   ],
+   [
+    0.385,
+    0.06
+   ]
+  ],
+  [
+   [
+    0.575,
+    0.16
+   ],
+   [
+    0.545,
+    0.115
+   ],
+   [
+    0.48,
+    0.105
+   ],
+   [
+    0.43,
+    0.11
+   ]
+  ]
+ ],
+ "randoms": [
+  [
+   [
+    0.478,
+    0.33
+   ],
+   [
+    0.478,
+    0.24
+   ],
+   [
+    0.47,
+    0.205
+   ],
+   [
+    0.41,
+    0.21
+   ],
+   [
+    0.345,
+    0.2
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "3",
+   "t": "Smoke Heaven et CT dès que les trois sont prêts à Long. Garde la 3e."
+  },
+  {
+   "qui": "Fade",
+   "t": "Haunt sur le site juste après (il se lance avec un saut)."
+  },
+  {
+   "qui": "Fade",
+   "t": "Prowler à la sortie de Long, sur la trace du Haunt, sinon vers le coin du fond."
+  },
+  {
+   "qui": "2",
+   "t": "Pose Refract à Long, lance Saturate dans le coin du fond, puis dash derrière le Prowler."
+  },
+  {
+   "qui": "Fade",
+   "t": "Entre moins d'une seconde après Waylay et check derrière la caisse."
+  },
+  {
+   "qui": "3",
+   "t": "Reste à la sortie de Long : trade, et surveille la smoke Heaven."
+  },
+  {
+   "qui": "Randoms",
+   "t": "Demandez-leur de sortir de Short environ 3 secondes après vous, flash de Phoenix devant, puis de check sous Heaven."
+  }
+ ],
+ "vu": "Waylay prend le duel, Fade trade. Si ça tourne mal, Waylay revient avec Refract et vous repartez à trois.",
+ "vide": "Waylay tient sous Heaven, Fade plante, Brimstone garde sa molly et sa 3e smoke pour l'après-plant.",
+ "lineup": 191,
+ "simu": [
+  "Smoker Heaven : on perd 0,9 joueur en moyenne, contre 1,4 si Heaven reste ouvert.",
+  "Haunt + Prowler : c'est l'aide la plus forte (1,4 → 1,0).",
+  "Short 3 secondes après Long : un peu mieux qu'ensemble (0,9 → 0,8), car les défenseurs regardent déjà Long.",
+  "Waylay ou Fade en premier : presque pareil. Waylay passe devant grâce à Refract, que la simulation ne compte pas."
+ ],
+ "note": "Simulation simplifiée : 2 défenseurs, tout bien exécuté, sans hauteurs ni renforts. La smoke CT sert justement contre les renforts. Compare les chiffres entre eux, ne les prends pas comme tes vraies chances.",
+ "aTester": true
+}

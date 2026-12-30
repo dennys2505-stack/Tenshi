@@ -114,7 +114,7 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
       var cas = K.length && !ed ? '<h2>Lesquelles choisir ?</h2><div class="row">' + chip('i', -1, 'Tout voir', casIx < 0 || !k0) + K.map(function (c, i) { return chip('i', i, esc(c.titre), i === casIx); }).join('') + '</div>' + (k0 ? '<div class="msg"><b>Quand :</b> ' + esc(k0.quand) + '<br><b>Pourquoi :</b> ' + esc(k0.pourquoi) + '</div>' : '') : '';
       var cach = guides().filter(function (s) { return s.masque && s.map === cur.name && s.cote === cote && (!site || s.site === site); });
       var bCach = cach.length && !ed ? '<h2>Cachées</h2>' + cach.map(function (s) { return '<button type="button" class="li a" data-ed="' + esc(s.id) + '"><b>' + esc(s.nom) + '</b><small>Touche pour la remettre</small></button>'; }).join('') : '';
-      var form = !ed ? '' : '<form id="fs"><h2>' + (ed.neuf ? 'Ma smoke' : G ? 'Corriger la smoke du guide' : 'Modifier ma smoke') + '</h2><p>' + (ed.p ? 'Touche la map pour la déplacer.' : 'Touche la map à l’endroit de la smoke.') + '</p>' +
+      var form = !ed ? '' : '<form id="fs"><h2>' + (ed.neuf ? 'Ma smoke' : G ? 'Corriger la smoke du guide' : 'Modifier ma smoke') + '</h2>' +
         '<label for="n">Nom</label><input id="n" maxlength="40" value="' + esc(ed.nom) + '" placeholder="Ex. gauche de la box">' +
         (G ? '<label for="g">Type</label><select id="g">' + [['d', 'Default'], ['a', 'Autre'], ['o', 'One-way']].map(function (x) { return '<option value="' + x[0] + '"' + (type(ed) === x[0] ? ' selected' : '') + '>' + x[1] + '</option>'; }).join('') + '</select>' : '<label for="c">Côté</label><select id="c">' + ['Attaque', 'Défense'].map(function (x) { return '<option' + (ed.cote === x ? ' selected' : '') + '>' + x + '</option>'; }).join('') + '</select>' +
         '<label for="s">Site</label><select id="s">' + sites.map(function (x) { return '<option' + (ed.site === x ? ' selected' : '') + '>' + x + '</option>'; }).join('') + '</select>' +
@@ -127,13 +127,13 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
         '<div class="deux"><div><svg class="map' + (ed ? ' pose' : '') + '" viewBox="' + v.join(' ') + '" role="img" aria-label="Smokes sur ' + esc(cur.name) + '"><image href="' + cur.mm + '" width="' + cur.dim[0] + '" height="' + cur.dim[1] + '"/>' +
         L.map(function (s) { return rond(s, type(s), v); }).join('') + (ed && ed.p ? rond(ed, 'm', v) : '') + '</svg>' +
         '<div class="row">' + chip('k', 'd', '<i class="pt"></i>Default', vus.d) + chip('k', 'a', '<i class="pt a"></i>Autres', vus.a) + chip('k', 'o', '<i class="pt o"></i>One-way', vus.o) + chip('k', 'm', '<i class="pt m"></i>Les miennes', vus.m) + '</div>' + (site && L.some(function (s) { return s.tenir; }) ? '<p>Point vert : d’où tenir l’angle.</p>' : '') +
-        (ed ? '' : '<button type="button" class="btn" id="add">+ Ajouter ma smoke</button>') + '</div><div>' + (form || cas + (bloc('m', 'Les miennes') + bloc('d', 'Default (les plus citées)') + bloc('a', 'Autres') + bloc('o', 'One-way (Omen)') || '<p class="empty">Aucune smoke ici pour l’instant.</p>') + bCach + (ref.notes[cur.name] ? '<p>' + esc(ref.notes[cur.name]) + '</p>' : '')) + '</div></div>';
+        (ed ? '<div class="msg"><b>Touche la map</b> pour placer la smoke, puis ajuste avec les flèches.</div><div class="row">' + [['0,-1', '↑', 'haut'], ['0,1', '↓', 'bas'], ['-1,0', '←', 'gauche'], ['1,0', '→', 'droite']].map(function (x) { return '<button type="button" class="chip" data-mv="' + x[0] + '" aria-label="Déplacer vers ' + x[2] + '"' + (ed.p ? '' : ' disabled') + '>' + x[1] + '</button>'; }).join('') + '<button type="button" class="btn" id="ok2">Enregistrer</button></div>' : '<button type="button" class="btn" id="add">+ Ajouter ma smoke</button><p>Pour modifier une smoke, touche-la sur la map ou dans la liste.</p>') + '</div><div>' + (form || cas + (bloc('m', 'Les miennes') + bloc('d', 'Default (les plus citées)') + bloc('a', 'Autres') + bloc('o', 'One-way (Omen)') || '<p class="empty">Aucune smoke ici pour l’instant.</p>') + bCach + (ref.notes[cur.name] ? '<p>' + esc(ref.notes[cur.name]) + '</p>' : '')) + '</div></div>';
       msg = '';
       on('[data-c]', function (b) { garder(); cote = b.dataset.c; casIx = -1; vueMap(); });
       on('[data-s]', function (b) { garder(); site = b.dataset.s; casIx = -1; vueMap(); });
       on('[data-k]', function (b) { garder(); vus[b.dataset.k] = !vus[b.dataset.k]; vueMap(); });
       on('[data-i]', function (b) { casIx = +b.dataset.i; vueMap(); });
-      on('#add', function () { ed = { neuf: true, id: 'moi-' + Date.now().toString(36), map: cur.name, nom: '', cote: cote, site: site || 'A', vue: true, note: '', p: null }; vus.m = true; vueMap(); });
+      on('#add', function () { ed = { neuf: true, id: 'moi-' + Date.now().toString(36), map: cur.name, nom: '', cote: cote, site: site || 'A', vue: true, note: '', p: null }; vus.m = true; vueMap(); voir(); });
       on('[data-ed]', function (b) { ouvrir(b.dataset.ed); });
       app.querySelector('svg.map').addEventListener('click', function (e) {
         if (!ed) { var i = e.target.getAttribute('data-id'); if (i) ouvrir(i); return; }
@@ -141,6 +141,8 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
         ed.p = [(v[0] + (e.clientX - r.left) / r.width * v[2]) / cur.dim[0], (v[1] + (e.clientY - r.top) / r.height * v[3]) / cur.dim[1]].map(function (n) { return Math.round(n * 1e4) / 1e4; }); vueMap();
       });
       if (!ed) return;
+      on('[data-mv]', function (b) { garder(); var q = b.dataset.mv.split(','); ed.p = [ed.p[0] + q[0] * 0.004, ed.p[1] + q[1] * 0.004].map(function (n) { return Math.round(Math.max(0, Math.min(1, n)) * 1e4) / 1e4; }); vueMap(); });
+      document.getElementById('ok2').onclick = function () { document.getElementById('fs').requestSubmit(); };
       document.getElementById('ann').onclick = function () { ed = null; vueMap(); };
       var sup = document.getElementById('sup');
       if (sup) sup.onclick = function () { if (confirm('Supprimer cette smoke ?')) sauver(function (d) { d.smokes = d.smokes.filter(function (s) { return s.id !== ed.id; }); }, 'suppression ' + cur.name, 'Smoke supprimée.'); };
@@ -160,7 +162,9 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
       };
     }
     function garder() { if (!ed || !document.getElementById('n')) return; var g = function (i) { return document.getElementById(i).value; }; ed.nom = g('n').trim(); ed.note = g('t').trim(); if (ed.guides) { ed.default = g('g') === 'd'; ed.oneway = g('g') === 'o'; } else { ed.cote = g('c'); ed.site = g('s'); ed.vue = !!g('v'); } }
-    function ouvrir(id) { var s = guides().concat(moi).filter(function (x) { return x.id === id; })[0]; if (s) { ed = Object.assign({}, s); vueMap(); } }
+    function ouvrir(id) { var s = guides().concat(moi).filter(function (x) { return x.id === id; })[0]; if (s) { ed = Object.assign({}, s); vueMap(); voir(); } }
+    // Remonte sur la map : c'est là qu'on déplace la smoke.
+    function voir() { var m = app.querySelector('svg.map'); if (m) m.scrollIntoView({ block: 'start' }); }
     var occupe = false;
     async function sauver(f, titre, ok, o) {
       if (occupe) return; occupe = true;
