@@ -16,10 +16,73 @@ const nom = `${nomF} · ${nomC}`;
   <meta name="robots" content="noindex,nofollow" slot="head" />
   <div class="top"><h1 class="grad">{map.name}</h1></div>
   <h2>{nom}</h2>
-  {liste.length > 0 && <div class="admin-only adminbox"><a href={`/smokes/#${map.slug}`}>✎ Modifier les smokes de {map.name}</a></div>}
+  {liste.length > 0 && <div class="admin-only adminbox"><span>✎ Touche une smoke sur un plan pour la déplacer.</span> <a href={`/smokes/#${map.slug}`}>Page Smokes de {map.name}</a></div>}
   {themes.map((t) => (<>
     {t && <h2 style="margin:20px 0 10px">{t}</h2>}
     {liste.filter((s) => (s.theme ?? '') === t).map((s) => <SetupCard setup={s} />)}
   </>))}
   {liste.length === 0 && <p class="empty">Aucun set-up pour l'instant.</p>}
+  <div id="barre" hidden role="dialog" aria-label="Déplacer la smoke">
+    <p id="bt" role="status"></p>
+    <div class="bl"><button type="button" data-m="0,-1" aria-label="Haut">↑</button><button type="button" data-m="0,1" aria-label="Bas">↓</button><button type="button" data-m="-1,0" aria-label="Gauche">←</button><button type="button" data-m="1,0" aria-label="Droite">→</button></div>
+    <div class="bl"><button type="button" class="btn" id="bok">Enregistrer</button><button type="button" class="btn ghost" id="bno">Annuler</button></div>
+  </div>
+  <style>
+    #barre{position:fixed;left:0;right:0;bottom:0;z-index:50;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:var(--bg,#fff);border-top:3px solid #ffb13c;box-shadow:0 -4px 20px #0005}
+    #barre[hidden]{display:none}
+    #barre p{margin:0 0 8px} #barre .bl{display:flex;gap:8px;margin-top:8px} #barre .btn{margin:0;cursor:pointer}
+    #barre [data-m]{flex:1;max-width:90px;min-height:44px;font:700 1.2rem/1 sans-serif;color:inherit;background:var(--pn);border:1px solid var(--ln);border-radius:8px;cursor:pointer}
+    :global(.sumap.pose){outline:3px solid #ffb13c;cursor:crosshair} :global(.smk.act circle){fill:#ffb13c;stroke:#ffb13c}
+  </style>
+  <script is:inline>
+  // Déplacer une smoke directement sur le plan d'un set-up (admin seulement). Enregistre dans src/data/setups/<id>.json.
+  (function () {
+    var pw = ''; try { pw = localStorage.getItem('tenshi_pw') || ''; } catch (e) {}
+    if (!pw) return;
+    var bar = document.getElementById('barre'), bt = document.getElementById('bt'), bok = document.getElementById('bok'), c = null, envoi = false;
+    function pose() { c.g.setAttribute('transform', 'translate(' + (c.p[0] - c.o[0]) * c.W + ' ' + (c.p[1] - c.o[1]) * c.H + ')'); }
+    function dit(t) { bt.textContent = t; }
+    function fin() { c.g.classList.remove('act'); c.svg.classList.remove('pose'); bar.hidden = true; document.body.style.paddingBottom = ''; c = null; }
+    async function gh(path, method, body) {
+      var ctl = new AbortController(), m = setTimeout(function () { ctl.abort(); }, 20000), r;
+      try { r = await fetch('/api/gh', { signal: ctl.signal, method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: pw, method: method, path: path, body: body }) }); }
+      catch (e) { throw new Error(e.name === 'AbortError' ? 'le serveur ne répond pas' : 'pas de connexion'); } finally { clearTimeout(m); }
+      var j = null; try { j = await r.json(); } catch (e) {}
+      if (!r.ok) throw new Error(((j && j.message) || 'erreur') + ' [code ' + r.status + ']');
+      return j;
+    }
+    document.querySelectorAll('.setup').forEach(function (art) {
+      var svg = art.querySelector('.sumap');
+      svg.addEventListener('click', function (e) {
+        if (envoi) return;
+        if (c && c.svg === svg) {
+          var q = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+          c.p = [q.x / c.W, q.y / c.H]; pose(); return dit(c.nom + ' : ajuste avec les flèches, puis enregistre.');
+        }
+        var g = e.target.closest('.smk'); if (!g) return;
+        if (c) { c.p = c.av; pose(); fin(); }
+        var o = [+g.dataset.x, +g.dataset.y], av = g.dataset.p ? JSON.parse(g.dataset.p) : o;
+        c = { g: g, svg: svg, id: art.id, n: +g.dataset.n, nom: g.dataset.nom, o: o, av: av, p: av, W: +art.dataset.w, H: +art.dataset.h };
+        g.classList.add('act'); svg.classList.add('pose'); bar.hidden = false; document.body.style.paddingBottom = bar.offsetHeight + 'px';
+        dit(c.nom + ' : touche l’endroit voulu sur le plan, ou utilise les flèches.'); svg.scrollIntoView({ block: 'start' });
+      });
+    });
+    bar.querySelectorAll('[data-m]').forEach(function (b) { b.addEventListener('click', function () { if (!c || envoi) return; var d = b.dataset.m.split(','); c.p = [c.p[0] + d[0] * .003, c.p[1] + d[1] * .003]; pose(); }); });
+    document.getElementById('bno').addEventListener('click', function () { if (envoi) return; c.p = c.av; pose(); fin(); });
+    bok.addEventListener('click', async function () {
+      if (envoi) return; envoi = true; bok.textContent = 'Envoi…';
+      try {
+        var f = '/contents/site/src/data/setups/' + c.id + '.json', x = await gh(f + '?ref=main&t=' + Date.now(), 'GET');
+        var d = JSON.parse(decodeURIComponent(escape(atob(x.content.replace(/\n/g, '')))));
+        if (!d.smokes[c.n] || d.smokes[c.n].nom !== c.nom) throw new Error('le set-up a changé, recharge la page');
+        c.p = c.p.map(function (v) { return Math.round(Math.max(0, Math.min(1, v)) * 1e4) / 1e4; }); d.smokes[c.n].p = c.p;
+        await gh(f, 'PUT', { message: 'Set-up : smoke ' + c.nom + ' déplacée (' + c.id + ')', content: btoa(unescape(encodeURIComponent(JSON.stringify(d, null, 1) + '\n'))), sha: x.sha, branch: 'main' });
+        c.g.dataset.p = JSON.stringify(c.p); pose(); var k = c; fin(); c = k; dit(k.nom + ' enregistrée ✔ Le site se met à jour dans 1 à 2 minutes.'); c = null;
+        bar.hidden = false; bar.querySelectorAll('.bl').forEach(function (b) { b.hidden = true; b.style.display = 'none'; });
+        setTimeout(function () { if (!c) bar.hidden = true; bar.querySelectorAll('.bl').forEach(function (b) { b.hidden = false; b.style.display = ''; }); }, 3500);
+      } catch (e) { dit('Pas enregistrée : ' + e.message + '. Réessaie.'); }
+      envoi = false; bok.textContent = 'Enregistrer';
+    });
+  })();
+  </script>
 </Base>
