@@ -64,6 +64,8 @@ const typeL = { default: 'smoke default', specifique: 'smoke spécifique' };
       <ol>{s.etapes.map((e) => <li><b class={cls(e.qui)}>{nom(e.qui)}</b> {e.t}</li>)}</ol>
       <h3>Ensuite</h3>
       <ul><li><b>Ennemi repéré :</b> {s.vu}</li><li><b>Personne :</b> {s.vide}</li></ul>
+      {s.cas && <><h3>Si ça change</h3>
+      <ul>{s.cas.map(([q, t]) => <li><b>{q} :</b> {t}</li>)}</ul></>}
       {s.simu && <><h3>Ce que dit la simulation</h3>
       <ul>{s.simu.map((x) => <li>{x}</li>)}</ul></>}
       {s.note && <p>{s.note}</p>}

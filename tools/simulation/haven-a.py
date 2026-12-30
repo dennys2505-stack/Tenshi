@@ -32,14 +32,15 @@ def traj(pts,t0,v):
     d=np.clip(np.interp(T,[0,t0,t0+1e3],[0,0,1e3*v]),0,s[-1]) if not callable(v) else np.clip(np.array([v(t) for t in T]),0,s[-1])
     return np.stack([np.interp(d,s,[p[i] for p in pts]) for i in(0,1)],1)
 AG=['Waylay','Fade','Brimstone','Phoenix','Chamber']
-def scen(smk=('Heaven','CT'),short=0.,haunt=True,prowl=True,sat=True,first='Waylay',flash=.5,go=3.5,cible=(.36,.08),way='fond'):
+def scen(smk=('Heaven','CT'),short=0.,haunt=True,prowl=True,sat=True,first='Waylay',flash=.5,go=3.5,cible=(.36,.08),way='fond',ordre=None,adv=None,arme=True,dflash=None):
     WP={'fond':[(.42,.06),(.375,.06)],'droite':[(.45,.13),(.43,.17)]}[way]
     S={'Heaven':(.313,.095),'CT':(.297,.24),'Box':(.36,.15),'Fond':(.345,.075),'Short/box':(.44,.165)}
-    sm=[P(S[x]) for x in smk]
+    S.update({'aLong':(.50,.10),'aShort':(.475,.285)});sm=[P(S[x]) for x in smk]+([P(S[adv])] if adv else [])
     L=[(.572,.17),(.555,.10),(.5,.1),(.455,.095)]
     ent={'Waylay':L+WP+[(.352,.1),(.34,.15)],'Fade':L+[(.43,.1),(.41,.1),(.355,.1),(.35,.16)],'Brimstone':L+[(.44,.11),(.42,.1)]}
     delai={'Waylay':0,'Fade':.8,'Brimstone':1.6}
     if first=='Fade':delai={'Fade':0,'Waylay':.8,'Brimstone':1.6}
+    if ordre:delai=ordre
     tr={}
     for a in('Fade','Brimstone'):tr[a]=traj(ent[a],go-1.2+delai[a],5.4)
     d0=go-1.2+delai['Waylay'] # Waylay court puis dash (2 x 9 m en 0,9 s) à la sortie de Long
@@ -65,7 +66,7 @@ def scen(smk=('Heaven','CT'),short=0.,haunt=True,prowl=True,sat=True,first='Wayl
     # Haunt : œil au-dessus du site ; marque ceux qui sont dans la zone ouverte
     oeil=P((.4,.15));rev=np.array([haunt and np.hypot(*(p-oeil))<22*M and (n not in('A Link','Fond de Heaven')) and not any(coupe(oeil,p,c,4.15*M*.97) for c in sm) for n,p in zip(PN,PP)])
     # Prowler lancé à la sortie de Long, 2,5 s à ~10 m/s ; atteint un poste marqué à portée, ou sur son chemin
-    ts=sortie-.6;pr=np.full(len(PN),np.inf)
+    ts=sortie-.6 if not (ordre and 'prowl' in ordre) else sortie+ordre['prowl'];pr=np.full(len(PN),np.inf)
     if prowl:
         for i,p in enumerate(PP):
             q=P((.49,.1));dm=np.hypot(*(p-q))/M
@@ -74,9 +75,10 @@ def scen(smk=('Heaven','CT'),short=0.,haunt=True,prowl=True,sat=True,first='Wayl
     if sat:
         for i,p in enumerate(PP):
             if np.hypot(*(p-P(cible)))/M<6:sa[i]=sortie-.2
-    fl=P((.455,.19));tf=sortie+short-.3
+    fl=P((.455,.19));tf=sortie+short-.3 if dflash is None else sortie+dflash
     fv=np.array([los(p,fl) and not any(coupe(p,fl,c,4.15*M) for c in sm) for p in PP])
-    return dict(V=V,rev=rev,pr=pr,sa=sa,fv=fv,tf=tf,flash=flash,dash=dash,A=A,sortie=sortie)
+    occ=(T>=ts-.3)&(T<ts+2.5+.5)&(arme and prowl)
+    return dict(occ=occ,V=V,rev=rev,pr=pr,sa=sa,fv=fv,tf=tf,flash=flash,dash=dash,A=A,sortie=sortie)
 def run(sc,N=6000,lam=.9,tenue=1.25,react=.25,seed=1):
     g=np.random.default_rng(seed);w=POIDS/POIDS.sum()
     a=g.choice(len(PN),N,p=w);b=g.choice(len(PN),N,p=w)
@@ -94,6 +96,7 @@ def run(sc,N=6000,lam=.9,tenue=1.25,react=.25,seed=1):
         if sc['dash'][t]:kd[:,:,0]*=.4
         ka=v*(vu>react)*(lam/tenue)*np.where(sc['rev'][D],1.25,1)[:,:,None]/na[:,None,:]
         if sc['dash'][t]:ka[:,:,0]=0
+        if sc['occ'][t]:ka[:,:,1]=0
         ma=(g.random((N,5))<1-np.exp(-kd.sum(1)*DT))&va; md=(g.random((N,2))<1-np.exp(-ka.sum(2)*DT))&vd
         n=ma.any(1)&(prem<0);prem[n]=ma[n].argmax(1)
         for i in np.where(ma.any(1))[0]:
@@ -108,12 +111,21 @@ def cmp(nom,**k):
     print(f"{nom:34s} pris {b['pris']:.0f} % ({min(x['pris'] for x in R):.0f}-{max(x['pris'] for x in R):.0f})  perdus {b['perdus']:.2f} ({min(x['perdus'] for x in R):.2f}-{max(x['perdus'] for x in R):.2f})  1er mort {b['premier']}  dangers {b['tueurs']}")
     return [x['perdus'] for x in R]
 if __name__=='__main__':
-    print('## compétences (Long et Short ensemble)');cmp('Sans rien',smk=(),haunt=False,prowl=False,sat=False);cmp('Smokes seules',haunt=False,prowl=False,sat=False);cmp('Smokes + Haunt/Prowler',sat=False);cmp('Smokes + Saturate',haunt=False,prowl=False);cmp('Tout')
-    print('## smokes')
-    for x in [('CT',),('Heaven','CT'),('Heaven','CT','Box'),('Heaven','CT','Fond'),('Heaven','CT','Short/box')]:cmp('+'.join(x),smk=x)
-    print('## Short sort X s après Long')
-    for x in(-3,-1.5,0,1.5,3,4.5):cmp(f'{x:+}',short=x)
-    print('## Waylay : où entrer, qui avant');cmp('Waylay au fond');cmp('Waylay côté Short',way='droite');cmp('Waylay côté Short, Sat Short',way='droite',cible=(.45,.15));cmp('Fade avant',first='Fade')
-    print('## finalistes')
-    for f in ('Fond',None):
-        for x in (0,1.5,3):cmp(f'3e smoke {f}, short {x:+}',smk=('Heaven','CT')+((f,) if f else ()),short=x,cible=(.36,.08) if not f else (.38,.15))
+    OO=lambda f,b,p=-.6:{'Waylay':0,'Fade':f,'Brimstone':b,'prowl':p}
+    base=dict(smk=('Heaven','CT'))
+    for adv in (None,'aLong','aShort'):
+        print('\n#### smoke des défenseurs :',adv)
+        for n,k in {
+         'ancien plan : Fade 2e, Short +3':dict(ordre=OO(.8,1.6),short=3),
+         'Brim 2e, Fade 3e, Short +3':dict(ordre=OO(2.2,.6),short=3),
+         'Brim 2e, Short +1.5':dict(ordre=OO(2.2,.6),short=1.5),
+         'Brim 2e, Short ensemble':dict(ordre=OO(2.2,.6),short=0,dflash=-.3),
+         'Brim 2e collé (0,3 s), ensemble':dict(ordre=OO(2.2,.3),short=0,dflash=-.3),
+         'Fade 2e, ensemble':dict(ordre=OO(.8,1.6),short=0,dflash=-.3),
+         'Brim 2e, Prowler + tôt (-2), ens.':dict(ordre=OO(1.6,.6,-2),short=0,dflash=-.3),
+         'Brim 2e, Prowler -2, Short +3':dict(ordre=OO(1.6,.6,-2),short=3),
+         'flash sur le dash, Short sort +1.5':dict(ordre=OO(1.6,.6,-2),short=1.5,dflash=-.3),
+        }.items():
+            cmp(n,adv=adv,**{'flash':.9,**base,**k})
+    print('\n#### et si Phoenix ne flash pas')
+    cmp('Brim 2e, Prowler -2, ensemble',ordre=OO(1.6,.6,-2),short=0,dflash=-.3,flash=0,**base);cmp('Brim 2e, Prowler -2, Short +3',ordre=OO(1.6,.6,-2),short=3,flash=0,**base)

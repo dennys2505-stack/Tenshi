@@ -43,28 +43,16 @@
  ],
  "dangers": [
   {
-   "nom": "Coin fond du site",
+   "nom": "Côté Short",
    "p": [
-    0.35,
-    0.07
+    0.455,
+    0.165
    ],
    "r": [
-    0.022,
-    0.03
+    0.02,
+    0.025
    ],
-   "pct": 28
-  },
-  {
-   "nom": "Sous Heaven",
-   "p": [
-    0.305,
-    0.19
-   ],
-   "r": [
-    0.03,
-    0.03
-   ],
-   "pct": 20
+   "pct": 27
   },
   {
    "nom": "Derrière la caisse",
@@ -76,7 +64,7 @@
     0.015,
     0.035
    ],
-   "pct": 19
+   "pct": 21
   },
   {
    "nom": "Sortie de Long",
@@ -88,19 +76,19 @@
     0.016,
     0.025
    ],
-   "pct": 15
+   "pct": 20
   },
   {
-   "nom": "Côté Short",
+   "nom": "Sous Heaven",
    "p": [
-    0.455,
-    0.165
+    0.305,
+    0.19
    ],
    "r": [
-    0.02,
-    0.025
+    0.03,
+    0.03
    ],
-   "pct": 7
+   "pct": 15
   }
  ],
  "dangersTitre": "D'où vous mourez le plus (simulation)",
@@ -109,22 +97,22 @@
   {
    "qui": "Fade",
    "p": [
-    0.59,
-    0.215
+    0.585,
+    0.2
    ]
   },
   {
    "qui": "2",
    "p": [
-    0.562,
-    0.105
+    0.555,
+    0.092
    ]
   },
   {
    "qui": "3",
    "p": [
-    0.575,
-    0.16
+    0.572,
+    0.135
    ]
   }
  ],
@@ -155,12 +143,12 @@
  "trajets": [
   [
    [
-    0.562,
-    0.105
+    0.555,
+    0.092
    ],
    [
     0.49,
-    0.1
+    0.093
    ],
    [
     0.43,
@@ -173,20 +161,20 @@
   ],
   [
    [
-    0.575,
-    0.16
+    0.572,
+    0.135
    ],
    [
-    0.545,
-    0.115
+    0.54,
+    0.112
    ],
    [
     0.48,
     0.105
    ],
    [
-    0.43,
-    0.11
+    0.42,
+    0.1
    ]
   ]
  ],
@@ -217,7 +205,7 @@
  "etapes": [
   {
    "qui": "3",
-   "t": "Smoke Heaven et CT dès que les trois sont prêts à Long. Garde la 3e."
+   "t": "Smoke Heaven et CT dès que tout le monde est prêt. Garde la 3e."
   },
   {
    "qui": "Fade",
@@ -225,34 +213,52 @@
   },
   {
    "qui": "Fade",
-   "t": "Prowler à la sortie de Long, sur la trace du Haunt, sinon vers le coin du fond."
+   "t": "Prowler environ 2 secondes avant la sortie, vers le coin du fond. Tu n'as pas ton arme : reste derrière."
   },
   {
    "qui": "2",
-   "t": "Pose Refract à Long, lance Saturate dans le coin du fond, puis dash derrière le Prowler."
-  },
-  {
-   "qui": "Fade",
-   "t": "Entre moins d'une seconde après Waylay et check derrière la caisse."
-  },
-  {
-   "qui": "3",
-   "t": "Reste à la sortie de Long : trade, et surveille la smoke Heaven."
+   "t": "Pose Refract à Long et lance Saturate dans le coin du fond."
   },
   {
    "qui": "Randoms",
-   "t": "Demandez-leur de sortir de Short environ 3 secondes après vous, flash de Phoenix devant, puis de check sous Heaven."
+   "t": "Phoenix flash depuis Short au moment du dash. Demandez-lui de compter : « 3, 2, 1, flash »."
+  },
+  {
+   "qui": "2",
+   "t": "Dash sur la flash, pendant que Phoenix sort de Short."
+  },
+  {
+   "qui": "3",
+   "t": "Sors une demi-seconde après Waylay : c'est toi qui la trades."
+  },
+  {
+   "qui": "Fade",
+   "t": "Reprends ton arme et entre en 3e, puis check derrière la caisse."
   }
  ],
- "vu": "Waylay prend le duel, Fade trade. Si ça tourne mal, Waylay revient avec Refract et vous repartez à trois.",
- "vide": "Waylay tient sous Heaven, Fade plante, Brimstone garde sa molly et sa 3e smoke pour l'après-plant.",
+ "vu": "Waylay et Brimstone prennent le duel à deux. Si ça tourne mal, Waylay revient avec Refract et vous repartez à trois.",
+ "vide": "Waylay et Chamber check sous Heaven, Fade plante, Brimstone garde sa molly et sa 3e smoke pour l'après-plant.",
  "lineup": 191,
  "simu": [
-  "Smoker Heaven : on perd 0,9 joueur en moyenne, contre 1,4 si Heaven reste ouvert.",
-  "Haunt + Prowler : c'est l'aide la plus forte (1,4 → 1,0).",
-  "Short 3 secondes après Long : un peu mieux qu'ensemble (0,9 → 0,8), car les défenseurs regardent déjà Long.",
-  "Waylay ou Fade en premier : presque pareil. Waylay passe devant grâce à Refract, que la simulation ne compte pas."
+  "Flash de Phoenix : on perd 0,7 joueur en moyenne, contre 0,95 sans.",
+  "Sortir ensemble, Prowler plus tôt : Waylay meurt en premier dans 2 % des rounds, contre 20 % avec l'ancien plan. Les pertes totales restent proches (0,7).",
+  "Brimstone juste derrière Waylay, plutôt que Fade : un petit peu mieux, car Fade n'a pas son arme pendant le Prowler.",
+  "En échange, c'est Phoenix qui prend le plus de risques."
  ],
- "note": "Simulation simplifiée : 2 défenseurs, tout bien exécuté, sans hauteurs ni renforts. La smoke CT sert justement contre les renforts. Compare les chiffres entre eux, ne les prends pas comme tes vraies chances.",
- "aTester": true
+ "note": "Simulation simplifiée : 2 défenseurs, tout bien exécuté, sans hauteurs ni renforts. Les smokes adverses sont testées, mais mal rendues (sortir d'une smoke est plus risqué en vrai) : les conseils « S'ils smokent » viennent de la logique, pas des chiffres.",
+ "aTester": true,
+ "cas": [
+  [
+   "Ils smokent Long",
+   "Ne dashez pas à travers. Attendez qu'elle parte, ou envoyez le Prowler dedans pour savoir s'il y a quelqu'un derrière."
+  ],
+  [
+   "Ils smokent Short",
+   "Continuez par Long. Les randoms sortent 1 ou 2 secondes après vous."
+  ],
+  [
+   "Phoenix ne flash pas",
+   "Laissez-les sortir quand ils veulent et comptez sur le Prowler + Saturate."
+  ]
+ ]
 }
