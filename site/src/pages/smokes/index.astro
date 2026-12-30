@@ -25,6 +25,7 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
     #sm .li{display:block;width:100%;font:inherit;color:inherit;text-align:left;background:var(--pn);border:1px solid var(--ln);border-left:6px solid #9fb3c8;border-radius:8px;padding:10px 12px;margin:8px 0;min-height:44px}
     #sm .li.d{border-left-color:var(--ac)} #sm .li{cursor:pointer} #sm .li.m{border-left-color:#ffb13c} #sm .li.o{border-left-color:#c9a6ff}
     #sm .li small{display:block;color:var(--mu);font-size:.875rem}
+    #sm .mod{display:inline-block;margin-top:6px;color:var(--ac);font-weight:600} #sm .etat{border:2px solid var(--ac)}
     #sm .msg{padding:10px 12px;border:1px solid var(--ln);border-radius:8px;margin:10px 0}
     #sm .pt{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin:0 5px 0 0;border:2px solid #7d8ea3;background:#fff}
     #sm .pt.a{background:transparent;border-style:dashed} #sm .pt.o{background:#c9a6ff;border-color:#c9a6ff} #sm .pt.m{background:#ffb13c;border-color:#ffb13c}
@@ -40,9 +41,11 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
     function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
     function unb64(s) { return decodeURIComponent(escape(atob(s.replace(/\n/g, '')))); }
     async function gh(path, method, body) {
-      var r = await fetch('/api/gh', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: pw, method: method || 'GET', path: path, body: body }) });
+      var ctl = new AbortController(), fin = setTimeout(function () { ctl.abort(); }, 20000), r;
+      try { r = await fetch('/api/gh', { signal: ctl.signal, method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: pw, method: method || 'GET', path: path, body: body }) }); }
+      catch (e) { throw new Error(e.name === 'AbortError' ? 'le serveur ne répond pas (20 s)' : 'pas de connexion'); } finally { clearTimeout(fin); }
       var j = null; try { j = await r.json(); } catch (e) {}
-      if (!r.ok) { var er = new Error((j && j.message) || ('HTTP ' + r.status)); er.status = r.status; throw er; }
+      if (!r.ok) { var er = new Error(((j && j.message) || 'erreur') + ' [code ' + r.status + ']'); er.status = r.status; throw er; }
       return j;
     }
     async function lire(f) { var j = await gh(DIR + f + '?ref=main&t=' + Date.now()); return { d: JSON.parse(unb64(j.content)), sha: j.sha }; }
@@ -107,7 +110,7 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
         var l = L.filter(function (s) { return type(s) === k; }); if (!l.length) return '';
         return '<h2>' + t + '</h2>' + l.map(function (s) {
           var txt = s.guides ? (s.note || s.bloque) + (s.corr ? ' (corrigée par toi)' : ' (' + s.guides.join(', ') + ')') : (s.note || 'Touche pour modifier');
-          return '<button type="button" class="li ' + k + '" data-ed="' + esc(s.id) + '"><b>' + esc(s.nom) + '</b> · ' + (s.site === 'Mid' ? 'Mid' : 'site ' + esc(s.site)) + (k === 'm' && s.vue ? ' · vue en ranked' : '') + '<small>' + esc(txt) + '</small></button>';
+          return '<button type="button" class="li ' + k + '" data-ed="' + esc(s.id) + '"><b>' + esc(s.nom) + '</b> · ' + (s.site === 'Mid' ? 'Mid' : 'site ' + esc(s.site)) + (k === 'm' && s.vue ? ' · vue en ranked' : '') + '<small>' + esc(txt) + '</small><span class="mod">✎ Modifier</span></button>';
         }).join('');
       };
       var G = ed && ed.guides, K = lesCas(), k0 = !ed && K[casIx];
@@ -121,13 +124,13 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
         '<label for="v">Type</label><select id="v"><option value="1"' + (ed.vue ? ' selected' : '') + '>Vue en ranked</option><option value=""' + (ed.vue ? '' : ' selected') + '>Mon idée</option></select>') +
         '<label for="t">Note</label><textarea id="t" maxlength="300" placeholder="Ex. ce qu’elle bloque, quand la demander">' + esc(G ? ed.note || ed.bloque : ed.note) + '</textarea>' +
         '<div class="row"><button class="btn">Enregistrer</button><button type="button" class="btn ghost" id="ann">Annuler</button>' + (ed.neuf ? '' : G ? (ed.masque ? '' : '<button type="button" class="btn ghost" id="cac">Cacher</button>') + (ed.corr ? '<button type="button" class="btn ghost" id="ori">Remettre celle du guide</button>' : '') : '<button type="button" class="btn ghost" id="sup">Supprimer</button>') + '</div></form>';
-      app.innerHTML = '<div class="top"><h1 class="grad">' + esc(cur.name) + '</h1></div><p><a href="#">← Toutes les maps</a></p>' + (msg ? '<div class="msg" role="status">' + esc(msg) + '</div>' : '') +
-        '<div class="row">' + chip('c', 'Attaque', 'Attaque', cote === 'Attaque') + chip('c', 'Défense', 'Défense', cote === 'Défense') + '</div>' +
+      app.innerHTML = '<div class="top"><h1 class="grad">' + esc(cur.name) + '</h1></div><p><a href="#">← Toutes les maps</a></p>' + '<div class="row">' + chip('c', 'Attaque', 'Attaque', cote === 'Attaque') + chip('c', 'Défense', 'Défense', cote === 'Défense') + '</div>' +
         '<div class="row">' + chip('s', '', 'Tous', !site) + sites.map(function (x) { return chip('s', x, x, site === x); }).join('') + '</div>' +
         '<div class="deux"><div><svg class="map' + (ed ? ' pose' : '') + '" viewBox="' + v.join(' ') + '" role="img" aria-label="Smokes sur ' + esc(cur.name) + '"><image href="' + cur.mm + '" width="' + cur.dim[0] + '" height="' + cur.dim[1] + '"/>' +
         L.map(function (s) { return rond(s, type(s), v); }).join('') + (ed && ed.p ? rond(ed, 'm', v) : '') + '</svg>' +
         '<div class="row">' + chip('k', 'd', '<i class="pt"></i>Default', vus.d) + chip('k', 'a', '<i class="pt a"></i>Autres', vus.a) + chip('k', 'o', '<i class="pt o"></i>One-way', vus.o) + chip('k', 'm', '<i class="pt m"></i>Les miennes', vus.m) + '</div>' + (site && L.some(function (s) { return s.tenir; }) ? '<p>Point vert : d’où tenir l’angle.</p>' : '') +
-        (ed ? '<div class="msg"><b>Touche la map</b> pour placer la smoke, puis ajuste avec les flèches.</div><div class="row">' + [['0,-1', '↑', 'haut'], ['0,1', '↓', 'bas'], ['-1,0', '←', 'gauche'], ['1,0', '→', 'droite']].map(function (x) { return '<button type="button" class="chip" data-mv="' + x[0] + '" aria-label="Déplacer vers ' + x[2] + '"' + (ed.p ? '' : ' disabled') + '>' + x[1] + '</button>'; }).join('') + '<button type="button" class="btn" id="ok2">Enregistrer</button></div>' : '<button type="button" class="btn" id="add">+ Ajouter ma smoke</button><p>Pour modifier une smoke, touche-la sur la map ou dans la liste.</p>') + '</div><div>' + (form || cas + (bloc('m', 'Les miennes') + bloc('d', 'Default (les plus citées)') + bloc('a', 'Autres') + bloc('o', 'One-way (Omen)') || '<p class="empty">Aucune smoke ici pour l’instant.</p>') + bCach + (ref.notes[cur.name] ? '<p>' + esc(ref.notes[cur.name]) + '</p>' : '')) + '</div></div>';
+        (msg ? '<div class="msg etat" role="status"><b>' + esc(msg) + '</b></div>' : '') +
+        (ed ? '<div class="msg"><b>Touche la map</b> pour placer la smoke, puis ajuste avec les flèches.</div><div class="row">' + [['0,-1', '↑', 'haut'], ['0,1', '↓', 'bas'], ['-1,0', '←', 'gauche'], ['1,0', '→', 'droite']].map(function (x) { return '<button type="button" class="chip" data-mv="' + x[0] + '" aria-label="Déplacer vers ' + x[2] + '"' + (ed.p ? '' : ' disabled') + '>' + x[1] + '</button>'; }).join('') + '<button type="button" class="btn" id="ok2">Enregistrer</button></div>' : '<button type="button" class="btn" id="add">+ Ajouter ma smoke</button><p>Pour modifier une smoke, touche-la sur la map, ou « ✎ Modifier » dans la liste.</p>') + '</div><div>' + (form || cas + (bloc('m', 'Les miennes') + bloc('d', 'Default (les plus citées)') + bloc('a', 'Autres') + bloc('o', 'One-way (Omen)') || '<p class="empty">Aucune smoke ici pour l’instant.</p>') + bCach + (ref.notes[cur.name] ? '<p>' + esc(ref.notes[cur.name]) + '</p>' : '')) + '</div></div>';
       msg = '';
       on('[data-c]', function (b) { garder(); cote = b.dataset.c; casIx = -1; vueMap(); });
       on('[data-s]', function (b) { garder(); site = b.dataset.s; casIx = -1; vueMap(); });
@@ -151,8 +154,8 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
       if (ori) ori.onclick = function () { sauver(function (d) { delete d.modifs[ed.id]; }, 'retour au guide ' + cur.name + ' ' + ed.nom, 'Smoke du guide remise.'); };
       document.getElementById('fs').onsubmit = function (e) {
         e.preventDefault(); garder();
-        if (!ed.p) { msg = 'Touche d’abord la map pour placer la smoke.'; return vueMap(); }
-        if (!ed.nom) { msg = 'Donne un nom à la smoke.'; return vueMap(); }
+        if (!ed.p) { msg = 'Touche d’abord la map pour placer la smoke.'; vueMap(); return voir(); }
+        if (!ed.nom) { msg = 'Donne un nom à la smoke.'; vueMap(); document.getElementById('n').focus(); return; }
         if (ed.guides) {
           var m = { nom: ed.nom, p: ed.p, default: !!ed.default, oneway: !!ed.oneway, note: ed.note };
           return sauver(function (d) { d.modifs[ed.id] = m; }, 'correction ' + ed.map + ' ' + ed.nom, 'Corrigée ✔');
@@ -168,9 +171,9 @@ const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.mini
     var occupe = false;
     async function sauver(f, titre, ok, o) {
       if (occupe) return; occupe = true;
-      app.querySelectorAll('#fs button').forEach(function (b) { b.disabled = true; });
+      app.querySelectorAll('#fs button, #ok2, [data-mv]').forEach(function (b) { b.disabled = true; }); var ok2 = document.getElementById('ok2'); if (ok2) ok2.textContent = 'Envoi…';
       try { await ecrire(f, titre); ed = null; msg = ok; if (o) { cote = o.cote; if (site) site = o.site; } } catch (e) { msg = 'Pas enregistrée : ' + e.message + '. Réessaie.'; }
-      occupe = false; vueMap();
+      occupe = false; vueMap(); var et = app.querySelector('.etat'); if (et) et.scrollIntoView({ block: 'center' });
     }
     function route() { if (!ref) return; ed = null; casIx = -1; var h = location.hash.slice(1); cur = maps.filter(function (m) { return m.slug === h; })[0] || null; if (cur) vueMap(); else accueil(); scrollTo(0, 0); }
     addEventListener('hashchange', route);

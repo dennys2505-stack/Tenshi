@@ -16,6 +16,7 @@ const nom = `${nomF} · ${nomC}`;
   <meta name="robots" content="noindex,nofollow" slot="head" />
   <div class="top"><h1 class="grad">{map.name}</h1></div>
   <h2>{nom}</h2>
+  {liste.length > 0 && <div class="admin-only adminbox"><a href={`/smokes/#${map.slug}`}>✎ Modifier les smokes de {map.name}</a></div>}
   {themes.map((t) => (<>
     {t && <h2 style="margin:20px 0 10px">{t}</h2>}
     {liste.filter((s) => (s.theme ?? '') === t).map((s) => <SetupCard setup={s} />)}
