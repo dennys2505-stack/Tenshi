@@ -1,0 +1,108 @@
+{
+ "id": "bind-duo-defense-1-hookah",
+ "map": "Bind",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "defense",
+ "theme": "Prendre une zone",
+ "site": "B",
+ "title": "Prendre Hookah et B Short",
+ "vue": [
+  0.2,
+  0.29,
+  0.28
+ ],
+ "smokes": [
+  {
+   "nom": "Hookah",
+   "type": "default",
+   "quand": "si vous reculez",
+   "p": [
+    0.355,
+    0.436
+   ],
+   "lab": "droite-haut"
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.322,
+    0.4
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.308,
+    0.465
+   ]
+  }
+ ],
+ "haunt": [
+  0.301,
+  0.531
+ ],
+ "prowlers": [
+  [
+   [
+    0.35,
+    0.436
+   ],
+   [
+    0.39,
+    0.44
+   ],
+   [
+    0.4,
+    0.505
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.308,
+    0.465
+   ],
+   [
+    0.35,
+    0.448
+   ],
+   [
+    0.383,
+    0.462
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt depuis Hookah pour voir qui arrive."
+  },
+  {
+   "qui": "Fade",
+   "t": "Prowler vers B Short."
+  },
+  {
+   "qui": "2",
+   "t": "Attends dans Hookah, prêt à avancer."
+  },
+  {
+   "qui": "Fade",
+   "t": "Annonce : « quelqu'un » ou « personne »."
+  }
+ ],
+ "vu": "On recule sur le site par la fenêtre. Demandez la smoke Hookah.",
+ "vide": "Le 2 prend l'angle de B Short. Fade reste dans Hookah pour le trade. Au premier contact, on recule.",
+ "lineup": 7,
+ "sources": [
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes",
+  "https://www.switchbladegaming.com/valorant/smoke-guide/",
+  "https://road2radiant.pro/en/guides/maps/bind"
+ ],
+ "aTester": true
+}

@@ -1,0 +1,104 @@
+{
+ "id": "summit-duo-defense-4-zone-a-main",
+ "map": "Summit",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "defense",
+ "theme": "Prendre une zone",
+ "site": "A",
+ "title": "Avancer dans A Main",
+ "vue": [
+  0.64,
+  0.32,
+  0.32
+ ],
+ "smokes": [
+  {
+   "nom": "A Main",
+   "type": "default",
+   "quand": "si vous reculez",
+   "p": [
+    0.815,
+    0.505
+   ],
+   "lab": "gauche"
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.775,
+    0.43
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.825,
+    0.41
+   ]
+  }
+ ],
+ "haunt": null,
+ "prowlers": [
+  [
+   [
+    0.8,
+    0.47
+   ],
+   [
+    0.812,
+    0.525
+   ],
+   [
+    0.79,
+    0.56
+   ],
+   [
+    0.725,
+    0.566
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.825,
+    0.41
+   ],
+   [
+    0.83,
+    0.5
+   ],
+   [
+    0.84,
+    0.575
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Prowler depuis A Garden vers A Main."
+  },
+  {
+   "qui": "2",
+   "t": "Attends à la sortie de Garden, prêt à avancer."
+  },
+  {
+   "qui": "Fade",
+   "t": "Annonce : « quelqu'un » ou « personne »."
+  }
+ ],
+ "vu": "On recule dans Garden. Demandez la smoke A Main, puis tenez la sortie à deux.",
+ "vide": "Le 2 avance et se cache dans le coin droit de Main. Fade reste derrière pour le trade.",
+ "lineup": null,
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/summit",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"
+ ],
+ "aTester": true
+}

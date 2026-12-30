@@ -1,0 +1,132 @@
+{
+ "id": "bind-duo-attaque-3-hookah",
+ "map": "Bind",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "attaque",
+ "site": "B",
+ "title": "Prise de Hookah (B Window)",
+ "vue": [
+  0.1,
+  0.16,
+  0.42
+ ],
+ "smokes": [
+  {
+   "nom": "B Elbow",
+   "type": "default",
+   "p": [
+    0.185,
+    0.325
+   ]
+  },
+  {
+   "nom": "CT (B Hall)",
+   "type": "default",
+   "p": [
+    0.335,
+    0.235
+   ]
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.415,
+    0.424
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.405,
+    0.465
+   ]
+  }
+ ],
+ "haunt": [
+  0.347,
+  0.322
+ ],
+ "prowlers": [
+  [
+   [
+    0.375,
+    0.436
+   ],
+   [
+    0.33,
+    0.436
+   ],
+   [
+    0.313,
+    0.472
+   ]
+  ],
+  [
+   [
+    0.318,
+    0.39
+   ],
+   [
+    0.305,
+    0.345
+   ],
+   [
+    0.262,
+    0.345
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.405,
+    0.465
+   ],
+   [
+    0.372,
+    0.45
+   ],
+   [
+    0.338,
+    0.45
+   ],
+   [
+    0.33,
+    0.405
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt (saut) devant le TP pour voir le site B."
+  },
+  {
+   "qui": "Fade",
+   "t": "1er Prowler dans Hookah, vers le fond à gauche."
+  },
+  {
+   "qui": "2",
+   "t": "Entre juste derrière et prends la fenêtre."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler par la fenêtre, pour check sous Hookah."
+  }
+ ],
+ "vu": "Le 2 tire depuis Hookah pendant que l'ennemi est aveuglé. On ne saute pas encore.",
+ "vide": "Le 2 saute en premier et tient Elbow. Fade saute après et tient CT.",
+ "lineup": 9,
+ "note": "Un guide remplace la smoke CT par une smoke entre la double box et le default.",
+ "sources": [
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes",
+  "https://www.switchbladegaming.com/valorant/smoke-guide/",
+  "https://road2radiant.pro/en/guides/maps/bind"
+ ],
+ "aTester": true
+}

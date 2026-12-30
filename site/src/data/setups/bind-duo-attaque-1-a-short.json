@@ -1,0 +1,137 @@
+{
+ "id": "bind-duo-attaque-1-a-short",
+ "map": "Bind",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "attaque",
+ "site": "A",
+ "title": "Prise de A par Short",
+ "vue": [
+  0.48,
+  0.17,
+  0.45
+ ],
+ "smokes": [
+  {
+   "nom": "Heaven (A Tower)",
+   "type": "default",
+   "ordre": 1,
+   "p": [
+    0.77,
+    0.235
+   ]
+  },
+  {
+   "nom": "Lamps (U-Hall)",
+   "type": "default",
+   "ordre": 2,
+   "p": [
+    0.605,
+    0.36
+   ]
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.717,
+    0.515
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.665,
+    0.532
+   ]
+  }
+ ],
+ "haunt": [
+  0.72,
+  0.392
+ ],
+ "prowlers": [
+  [
+   [
+    0.63,
+    0.52
+   ],
+   [
+    0.625,
+    0.48
+   ],
+   [
+    0.595,
+    0.462
+   ]
+  ],
+  [
+   [
+    0.628,
+    0.435
+   ],
+   [
+    0.655,
+    0.4
+   ],
+   [
+    0.705,
+    0.37
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.665,
+    0.532
+   ],
+   [
+    0.638,
+    0.515
+   ],
+   [
+    0.637,
+    0.45
+   ],
+   [
+    0.63,
+    0.405
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt pour voir le site A."
+  },
+  {
+   "qui": "Fade",
+   "t": "1er Prowler dans A Short, vers Cubby à gauche."
+  },
+  {
+   "qui": "2",
+   "t": "Avance derrière lui jusqu'au bout de Short."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler vers le site."
+  },
+  {
+   "qui": "2",
+   "t": "Regarde la smoke Lamps : c'est de là qu'ils ressortent."
+  }
+ ],
+ "vu": "Fade envoie le Prowler sur la trace. Le 2 va au duel pendant que l'ennemi est aveuglé.",
+ "vide": "Le 2 entre et tient Lamps. Fade entre après lui et plante.",
+ "lineup": 6,
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/bind",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes",
+  "https://www.switchbladegaming.com/valorant/smoke-guide/"
+ ],
+ "aTester": true
+}

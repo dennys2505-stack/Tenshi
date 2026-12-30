@@ -16,7 +16,7 @@
  "smokes": [
   {
    "nom": "Mid Window",
-   "type": "default",
+   "type": "specifique",
    "p": [
     0.484,
     0.328
@@ -51,12 +51,12 @@
  "prowlers": [
   [
    [
-    0.545,
-    0.655
+    0.548,
+    0.615
    ],
    [
     0.548,
-    0.58
+    0.575
    ],
    [
     0.52,
@@ -119,7 +119,7 @@
  "vu": "Vous tirez à deux, un de chaque côté de la fontaine.",
  "vide": "Mid est à vous. Fade tient Bend, le 2 tient Bottom, puis choisissez A (A Link) ou B (B Link).",
  "lineup": null,
- "note": "Smoke Mid Bend : seulement si vous voulez aller vers A.",
+ "note": "Pas de vraie smoke default à Mid : ces deux-là sont des options. Mid Bend seulement si vous voulez aller vers A.",
  "sources": [
   "https://road2radiant.pro/en/guides/maps/summit",
   "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"

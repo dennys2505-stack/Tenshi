@@ -1,0 +1,109 @@
+{
+ "id": "bind-duo-defense-2-bath",
+ "map": "Bind",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "defense",
+ "theme": "Prendre une zone",
+ "site": "A",
+ "title": "Prendre Bath (Showers)",
+ "vue": [
+  0.64,
+  0.25,
+  0.28
+ ],
+ "smokes": [
+  {
+   "nom": "Bath",
+   "type": "default",
+   "quand": "si vous reculez",
+   "p": [
+    0.78,
+    0.418
+   ],
+   "lab": "gauche"
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.755,
+    0.375
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.79,
+    0.36
+   ]
+  }
+ ],
+ "haunt": null,
+ "prowlers": [
+  [
+   [
+    0.763,
+    0.4
+   ],
+   [
+    0.775,
+    0.42
+   ],
+   [
+    0.835,
+    0.422
+   ],
+   [
+    0.845,
+    0.46
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.79,
+    0.36
+   ],
+   [
+    0.772,
+    0.395
+   ],
+   [
+    0.785,
+    0.432
+   ],
+   [
+    0.855,
+    0.435
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Prowler dans Bath au début du round."
+  },
+  {
+   "qui": "2",
+   "t": "Attends à la sortie, sans te montrer."
+  },
+  {
+   "qui": "Fade",
+   "t": "Annonce : « quelqu'un » ou « personne »."
+  }
+ ],
+ "vu": "On recule sur le site. Demandez la smoke Bath, contre la sortie.",
+ "vide": "Le 2 prend le coin au fond de Bath. Fade se met derrière lui pour le trade.",
+ "lineup": null,
+ "sources": [
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes",
+  "https://www.switchbladegaming.com/valorant/smoke-guide/",
+  "https://road2radiant.pro/en/guides/maps/bind"
+ ],
+ "aTester": true
+}

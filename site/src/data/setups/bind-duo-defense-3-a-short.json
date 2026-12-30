@@ -1,0 +1,108 @@
+{
+ "id": "bind-duo-defense-3-a-short",
+ "map": "Bind",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "defense",
+ "theme": "Prendre une zone",
+ "site": "A",
+ "title": "Prendre A Short",
+ "vue": [
+  0.49,
+  0.27,
+  0.28
+ ],
+ "smokes": [
+  {
+   "nom": "A Short",
+   "type": "default",
+   "quand": "si vous reculez",
+   "p": [
+    0.628,
+    0.5
+   ],
+   "lab": "droite"
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.585,
+    0.343
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.645,
+    0.395
+   ]
+  }
+ ],
+ "haunt": [
+  0.635,
+  0.486
+ ],
+ "prowlers": [
+  [
+   [
+    0.612,
+    0.385
+   ],
+   [
+    0.622,
+    0.43
+   ],
+   [
+    0.622,
+    0.465
+   ],
+   [
+    0.597,
+    0.462
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.645,
+    0.395
+   ],
+   [
+    0.635,
+    0.43
+   ],
+   [
+    0.61,
+    0.45
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt (saut) depuis Lamps pour voir A Short."
+  },
+  {
+   "qui": "Fade",
+   "t": "Prowler dans Short, jusqu'à Cubby."
+  },
+  {
+   "qui": "2",
+   "t": "Attends près du TP, prêt à avancer."
+  }
+ ],
+ "vu": "On recule : Fade dans Lamps, le 2 sur le site. Demandez la smoke A Short.",
+ "vide": "Le 2 prend Cubby et attend l'ennemi. Fade tient l'angle depuis Lamps.",
+ "lineup": 23,
+ "sources": [
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes",
+  "https://www.switchbladegaming.com/valorant/smoke-guide/",
+  "https://road2radiant.pro/en/guides/maps/bind"
+ ],
+ "aTester": true
+}

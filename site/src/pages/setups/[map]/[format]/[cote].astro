@@ -8,12 +8,17 @@ export const getStaticPaths = () => mapPaths().flatMap(({ params, props }) => FO
   COTES.map(([cote, nomC]) => ({ params: { ...params, format, cote }, props: { ...props, format, cote, nomF, nomC } }))));
 const { map, format, cote, nomF, nomC } = Astro.props;
 const liste = setupsFor(map.name, format, cote);
+// Les set-ups sont regroupés par « theme » s'il y en a un (ex. « Prendre une zone »).
+const themes = [...new Set(liste.map((s) => s.theme ?? ''))];
 const nom = `${nomF} · ${nomC}`;
 ---
 <Base backdrop={map.bg} title={`Set-ups ${map.name} ${nom}`} description={`Set-ups ${nom} sur ${map.name}`} image={map.bg} crumbs={[{ label: 'Set-ups', href: '/setups/' }, { label: map.name, href: `/setups/${map.slug}/` }, { label: nom }]}>
   <meta name="robots" content="noindex,nofollow" slot="head" />
   <div class="top"><h1 class="grad">{map.name}</h1></div>
   <h2>{nom}</h2>
-  {liste.map((s) => <SetupCard setup={s} />)}
+  {themes.map((t) => (<>
+    {t && <h2 style="margin:20px 0 10px">{t}</h2>}
+    {liste.filter((s) => (s.theme ?? '') === t).map((s) => <SetupCard setup={s} />)}
+  </>))}
   {liste.length === 0 && <p class="empty">Aucun set-up pour l'instant.</p>}
 </Base>

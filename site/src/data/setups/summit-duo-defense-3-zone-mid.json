@@ -1,0 +1,108 @@
+{
+ "id": "summit-duo-defense-3-zone-mid",
+ "map": "Summit",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "defense",
+ "theme": "Prendre une zone",
+ "site": "Mid",
+ "title": "Prendre Mid Fountain",
+ "vue": [
+  0.33,
+  0.32,
+  0.34
+ ],
+ "smokes": [
+  {
+   "nom": "Mid Fountain",
+   "type": "specifique",
+   "quand": "si vous reculez",
+   "p": [
+    0.505,
+    0.545
+   ],
+   "lab": "bas"
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.505,
+    0.425
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.445,
+    0.425
+   ]
+  }
+ ],
+ "haunt": null,
+ "prowlers": [
+  [
+   [
+    0.495,
+    0.45
+   ],
+   [
+    0.492,
+    0.485
+   ],
+   [
+    0.525,
+    0.54
+   ],
+   [
+    0.545,
+    0.575
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.445,
+    0.425
+   ],
+   [
+    0.482,
+    0.455
+   ],
+   [
+    0.475,
+    0.5
+   ],
+   [
+    0.462,
+    0.535
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Au début du round, Prowler depuis Mid Bottom vers la fontaine."
+  },
+  {
+   "qui": "2",
+   "t": "Reste derrière lui, sans te montrer."
+  },
+  {
+   "qui": "Fade",
+   "t": "Annonce tout de suite : « quelqu'un » ou « personne »."
+  }
+ ],
+ "vu": "On recule tous les deux à Mid Bottom. Demandez la smoke et tenez de là.",
+ "vide": "Le 2 prend l'angle à gauche de la fontaine. Fade regarde Mid Bend. Au premier contact, un kill et on recule.",
+ "lineup": null,
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/summit",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"
+ ],
+ "aTester": true
+}
