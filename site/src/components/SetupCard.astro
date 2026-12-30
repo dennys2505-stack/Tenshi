@@ -42,7 +42,7 @@ const typeL = { default: 'smoke default', specifique: 'smoke spécifique' };
     </div>
     <div class="sutxt">
       <h3>Smokes (par un mate)</h3>
-      <ul>{s.smokes.map((f) => <li><b>{f.nom}</b> : {typeL[f.type]}{f.ordre && f.ordre === 1 ? ' (en 1er)' : ' (en 2e)'}</li>)}</ul>
+      <ul>{s.smokes.map((f) => <li><b>{f.nom}</b> : {typeL[f.type]}{f.ordre && (f.ordre === 1 ? ' (en 1er)' : ' (en 2e)')}</li>)}</ul>
       <h3>Dans l'ordre</h3>
       <ol>{s.etapes.map((e) => <li><b class={e.qui === 'Fade' ? 'f' : 'd'}>{e.qui === 'Fade' ? 'Fade' : 'Le 2'}</b> {e.t}</li>)}</ol>
       <h3>Ensuite</h3>
