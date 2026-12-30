@@ -1,0 +1,36 @@
+---
+// Set-ups d'une map : taille de l'équipe (duo / trio / 5 stack), puis côté (attaque ou défense).
+import Base from '../../../layouts/Base.astro';
+import { mapPaths } from '../../../lib/data.js';
+import { FORMATS, COTES } from '../../../lib/setups.js';
+export const getStaticPaths = () => mapPaths();
+const { map } = Astro.props;
+---
+<Base backdrop={map.bg} title={`Set-ups ${map.name}`} description={`Set-ups d'équipe sur ${map.name}`} image={map.bg} crumbs={[{ label: 'Set-ups', href: '/setups/' }, { label: map.name }]}>
+  <meta name="robots" content="noindex,nofollow" slot="head" />
+  <div class="top"><h1 class="grad">{map.name}</h1></div>
+  <h2>Vous êtes combien ?</h2>
+  <div class="chips formats" style="margin-top:12px">
+    {FORMATS.map(([f, nom], i) => <button type="button" class="chip" data-f={f} aria-pressed={i === 0 ? 'true' : 'false'}>{nom}</button>)}
+  </div>
+  <h2>Attaque ou défense ?</h2>
+  <div class="grid maps" style="margin-top:12px">
+    {COTES.map(([c, nom]) => (
+      <a class="tile cote" data-base={`/setups/${map.slug}/`} data-c={c} href={`/setups/${map.slug}/${FORMATS[0][0]}/${c}/`} style="display:grid;place-items:center;min-height:130px">
+        <b style="font-size:2rem;text-transform:uppercase">Set-up {nom}</b>
+      </a>
+    ))}
+  </div>
+  <script is:inline>
+    // Le choix duo / trio / 5 stack est gardé dans le navigateur et change le lien des deux boutons.
+    (function () {
+      var bs = document.querySelectorAll('.formats .chip');
+      function set(f) {
+        bs.forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.f === f ? 'true' : 'false'); });
+        document.querySelectorAll('.cote').forEach(function (a) { a.href = a.dataset.base + f + '/' + a.dataset.c + '/'; });
+      }
+      bs.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.f); try { localStorage.setItem('tenshi_format', b.dataset.f); } catch (e) {} }); });
+      try { var f = localStorage.getItem('tenshi_format'); if (f && document.querySelector('.formats [data-f="' + f + '"]')) set(f); } catch (e) {}
+    })();
+  </script>
+</Base>

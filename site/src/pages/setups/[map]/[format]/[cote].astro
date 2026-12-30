@@ -1,0 +1,16 @@
+---
+// Set-ups d'une map pour une taille d'équipe et un côté. Contenu à venir.
+import Base from '../../../../layouts/Base.astro';
+import { mapPaths } from '../../../../lib/data.js';
+import { FORMATS, COTES } from '../../../../lib/setups.js';
+export const getStaticPaths = () => mapPaths().flatMap(({ params, props }) => FORMATS.flatMap(([format, nomF]) =>
+  COTES.map(([cote, nomC]) => ({ params: { ...params, format, cote }, props: { ...props, nomF, nomC } }))));
+const { map, nomF, nomC } = Astro.props;
+const nom = `${nomF} · ${nomC}`;
+---
+<Base backdrop={map.bg} title={`Set-ups ${map.name} ${nom}`} description={`Set-ups ${nom} sur ${map.name}`} image={map.bg} crumbs={[{ label: 'Set-ups', href: '/setups/' }, { label: map.name, href: `/setups/${map.slug}/` }, { label: nom }]}>
+  <meta name="robots" content="noindex,nofollow" slot="head" />
+  <div class="top"><h1 class="grad">{map.name}</h1></div>
+  <h2>{nom}</h2>
+  <p class="empty">Aucun set-up pour l'instant.</p>
+</Base>

@@ -1,0 +1,25 @@
+---
+// Set-ups d'équipe (duo / trio) : choix de la map. EN CONSTRUCTION, site des amis seulement :
+// page non référencée, liée uniquement depuis l'encadré admin de l'accueil ; retirée du site public (public-prep.mjs).
+import Base from '../../layouts/Base.astro';
+import { maps } from '../../lib/data.js';
+const pool = maps.filter((m) => m.pool);
+const autres = maps.filter((m) => !m.pool);
+const groupes = [['Map pool', pool], ['Autres maps', autres]].filter(([, l]) => l.length);
+---
+<Base title="Set-ups" description="Set-ups d'équipe" crumbs={[{ label: 'Set-ups' }]}>
+  <meta name="robots" content="noindex,nofollow" slot="head" />
+  <div class="top"><h1>Set-ups d'équipe</h1></div>
+  <p class="lead">Choisis la map, puis attaque ou défense.</p>
+  {groupes.map(([titre, liste]) => (<>
+    <h2>{titre}</h2>
+    <div class="grid maps" style="margin:12px 0 24px">
+      {liste.map((m) => (
+        <a class={`tile${m.bg ? ' mapbg' : ''}${m.pool ? '' : ' horspool'}`} href={`/setups/${m.slug}/`} aria-label={`Set-ups ${m.name}`} style={m.bg ? `background-image:url('${m.bg}')` : undefined}>
+          {m.bg ? !m.named && <b class="nm">{m.name}</b> : <b>{m.name}</b>}
+          {m.bg && !m.named && m.coords && <i class="coords">{m.coords}</i>}
+        </a>
+      ))}
+    </div>
+  </>))}
+</Base>
