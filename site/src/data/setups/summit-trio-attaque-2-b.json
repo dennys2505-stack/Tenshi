@@ -1,0 +1,180 @@
+{
+ "id": "summit-trio-attaque-2-b",
+ "map": "Summit",
+ "format": "trio",
+ "cote": "attaque",
+ "agents": [
+  "Fade"
+ ],
+ "theme": "Calculés : où sont les défenseurs ?",
+ "site": "B",
+ "title": "Attaque de B, zone par zone",
+ "vue": [
+  0,
+  0.12,
+  0.44
+ ],
+ "smokes": [
+  {
+   "nom": "B Tower",
+   "type": "default",
+   "p": [
+    0.14,
+    0.215
+   ]
+  },
+  {
+   "nom": "B Link",
+   "type": "default",
+   "p": [
+    0.275,
+    0.393
+   ]
+  }
+ ],
+ "dangers": [
+  {
+   "nom": "Site B",
+   "p": [
+    0.12,
+    0.335
+   ],
+   "r": [
+    0.07,
+    0.075
+   ],
+   "pct": 70
+  },
+  {
+   "nom": "Couloir",
+   "p": [
+    0.235,
+    0.36
+   ],
+   "r": [
+    0.025,
+    0.06
+   ],
+   "pct": 11
+  },
+  {
+   "nom": "Drop",
+   "p": [
+    0.055,
+    0.24
+   ],
+   "r": [
+    0.025,
+    0.045
+   ],
+   "pct": 2
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.264,
+    0.537
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.15,
+    0.51
+   ]
+  },
+  {
+   "qui": "3",
+   "p": [
+    0.19,
+    0.495
+   ]
+  }
+ ],
+ "haunt": [
+  0.195,
+  0.339
+ ],
+ "prowlers": [
+  [
+   [
+    0.135,
+    0.49
+   ],
+   [
+    0.122,
+    0.45
+   ],
+   [
+    0.11,
+    0.4
+   ],
+   [
+    0.09,
+    0.35
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.15,
+    0.51
+   ],
+   [
+    0.11,
+    0.46
+   ],
+   [
+    0.1,
+    0.42
+   ],
+   [
+    0.07,
+    0.38
+   ]
+  ],
+  [
+   [
+    0.19,
+    0.495
+   ],
+   [
+    0.135,
+    0.465
+   ],
+   [
+    0.14,
+    0.415
+   ],
+   [
+    0.2,
+    0.4
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt (courir + sauter) : presque tous les angles sont sur le site."
+  },
+  {
+   "qui": "Fade",
+   "t": "Avance, puis Prowler vers le fond du site."
+  },
+  {
+   "qui": "2",
+   "t": "Prends la gauche derrière le Prowler."
+  },
+  {
+   "qui": "3",
+   "t": "Prends la droite et tiens le couloir vers Gym."
+  }
+ ],
+ "vu": "Le 2 et le 3 attaquent la personne marquée des deux côtés.",
+ "vide": "Le 2 tient Drop, le 3 tient le couloir, Fade plante.",
+ "lineup": 110,
+ "aTester": true
+}

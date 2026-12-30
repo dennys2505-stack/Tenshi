@@ -1,0 +1,194 @@
+{
+ "id": "bind-trio-attaque-2-b",
+ "map": "Bind",
+ "format": "trio",
+ "cote": "attaque",
+ "agents": [
+  "Fade"
+ ],
+ "theme": "Calculés : où sont les défenseurs ?",
+ "site": "B",
+ "title": "Attaque de B par Hookah et Long",
+ "vue": [
+  0.11,
+  0.15,
+  0.4
+ ],
+ "smokes": [
+  {
+   "nom": "B Elbow",
+   "type": "default",
+   "p": [
+    0.185,
+    0.325
+   ]
+  },
+  {
+   "nom": "CT",
+   "type": "default",
+   "p": [
+    0.335,
+    0.235
+   ]
+  }
+ ],
+ "dangers": [
+  {
+   "nom": "Site",
+   "p": [
+    0.295,
+    0.27
+   ],
+   "r": [
+    0.06,
+    0.045
+   ],
+   "pct": 48
+  },
+  {
+   "nom": "Sous Hookah",
+   "p": [
+    0.29,
+    0.345
+   ],
+   "r": [
+    0.05,
+    0.02
+   ],
+   "pct": 15
+  },
+  {
+   "nom": "Garden",
+   "p": [
+    0.235,
+    0.375
+   ],
+   "r": [
+    0.035,
+    0.022
+   ],
+   "pct": 13
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.415,
+    0.424
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.4,
+    0.47
+   ]
+  },
+  {
+   "qui": "3",
+   "p": [
+    0.2,
+    0.52
+   ]
+  }
+ ],
+ "haunt": [
+  0.347,
+  0.322
+ ],
+ "prowlers": [
+  [
+   [
+    0.375,
+    0.436
+   ],
+   [
+    0.33,
+    0.436
+   ],
+   [
+    0.313,
+    0.472
+   ]
+  ],
+  [
+   [
+    0.318,
+    0.39
+   ],
+   [
+    0.305,
+    0.345
+   ],
+   [
+    0.262,
+    0.345
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.4,
+    0.47
+   ],
+   [
+    0.37,
+    0.45
+   ],
+   [
+    0.338,
+    0.445
+   ],
+   [
+    0.33,
+    0.395
+   ]
+  ],
+  [
+   [
+    0.2,
+    0.52
+   ],
+   [
+    0.195,
+    0.45
+   ],
+   [
+    0.235,
+    0.43
+   ],
+   [
+    0.247,
+    0.4
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt (saut) pour voir le site."
+  },
+  {
+   "qui": "Fade",
+   "t": "1er Prowler dans Hookah."
+  },
+  {
+   "qui": "2",
+   "t": "Prends la fenêtre de Hookah."
+  },
+  {
+   "qui": "3",
+   "t": "Avance par Long en même temps et tiens Garden."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler par la fenêtre, pour check dessous."
+  }
+ ],
+ "vu": "Le 2 tire depuis la fenêtre, le 3 depuis Garden : l'ennemi est pris des deux côtés.",
+ "vide": "Le 2 saute, le 3 entre, Fade plante. Gardez Elbow et CT à la fin des smokes.",
+ "lineup": 9,
+ "aTester": true
+}

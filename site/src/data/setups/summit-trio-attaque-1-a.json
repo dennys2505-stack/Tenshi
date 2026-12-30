@@ -1,0 +1,181 @@
+{
+ "id": "summit-trio-attaque-1-a",
+ "map": "Summit",
+ "format": "trio",
+ "cote": "attaque",
+ "agents": [
+  "Fade"
+ ],
+ "theme": "Calculés : où sont les défenseurs ?",
+ "site": "A",
+ "title": "Attaque de A, zone par zone",
+ "vue": [
+  0.58,
+  0.19,
+  0.41
+ ],
+ "smokes": [
+  {
+   "nom": "A Art",
+   "type": "default",
+   "ordre": 1,
+   "p": [
+    0.805,
+    0.288
+   ]
+  },
+  {
+   "nom": "A Cave",
+   "type": "default",
+   "ordre": 2,
+   "p": [
+    0.93,
+    0.335
+   ]
+  }
+ ],
+ "dangers": [
+  {
+   "nom": "Garden",
+   "p": [
+    0.755,
+    0.415
+   ],
+   "r": [
+    0.045,
+    0.05
+   ],
+   "pct": 38
+  },
+  {
+   "nom": "Site",
+   "p": [
+    0.915,
+    0.445
+   ],
+   "r": [
+    0.045,
+    0.045
+   ],
+   "pct": 21
+  },
+  {
+   "nom": "Link",
+   "p": [
+    0.71,
+    0.345
+   ],
+   "r": [
+    0.06,
+    0.025
+   ],
+   "pct": 18
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.8,
+    0.555
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.845,
+    0.57
+   ]
+  },
+  {
+   "qui": "3",
+   "p": [
+    0.835,
+    0.53
+   ]
+  }
+ ],
+ "haunt": null,
+ "prowlers": [
+  [
+   [
+    0.815,
+    0.5
+   ],
+   [
+    0.77,
+    0.455
+   ],
+   [
+    0.745,
+    0.405
+   ]
+  ],
+  [
+   [
+    0.82,
+    0.44
+   ],
+   [
+    0.86,
+    0.446
+   ],
+   [
+    0.91,
+    0.45
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.845,
+    0.57
+   ],
+   [
+    0.825,
+    0.5
+   ],
+   [
+    0.785,
+    0.435
+   ]
+  ],
+  [
+   [
+    0.835,
+    0.53
+   ],
+   [
+    0.835,
+    0.47
+   ],
+   [
+    0.805,
+    0.375
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "1er Prowler dans Garden : c'est la zone la plus dangereuse."
+  },
+  {
+   "qui": "2",
+   "t": "Entre derrière lui et prends les caisses."
+  },
+  {
+   "qui": "3",
+   "t": "Passe à droite et vise Link."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler vers le site, puis entre avec le 2."
+  }
+ ],
+ "vu": "Restez à trois sur Garden. Le 2 prend le duel, le 3 trade, puis seulement le site.",
+ "vide": "Le 3 garde Link. Fade et le 2 entrent sur le site et plantent.",
+ "lineup": null,
+ "aTester": true
+}

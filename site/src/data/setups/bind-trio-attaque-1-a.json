@@ -1,0 +1,204 @@
+{
+ "id": "bind-trio-attaque-1-a",
+ "map": "Bind",
+ "format": "trio",
+ "cote": "attaque",
+ "agents": [
+  "Fade"
+ ],
+ "theme": "Calculés : où sont les défenseurs ?",
+ "site": "A",
+ "title": "Attaque de A par Short, zone par zone",
+ "vue": [
+  0.5,
+  0.14,
+  0.42
+ ],
+ "smokes": [
+  {
+   "nom": "Heaven",
+   "type": "default",
+   "ordre": 1,
+   "p": [
+    0.772,
+    0.211
+   ]
+  },
+  {
+   "nom": "Lamps",
+   "type": "default",
+   "ordre": 2,
+   "p": [
+    0.605,
+    0.36
+   ]
+  }
+ ],
+ "dangers": [
+  {
+   "nom": "Truck / box",
+   "p": [
+    0.71,
+    0.345
+   ],
+   "r": [
+    0.06,
+    0.03
+   ],
+   "pct": 30
+  },
+  {
+   "nom": "Fond",
+   "p": [
+    0.735,
+    0.285
+   ],
+   "r": [
+    0.06,
+    0.028
+   ],
+   "pct": 25
+  },
+  {
+   "nom": "TP",
+   "p": [
+    0.625,
+    0.405
+   ],
+   "r": [
+    0.03,
+    0.022
+   ],
+   "pct": 15
+  },
+  {
+   "nom": "Coin Bath",
+   "p": [
+    0.795,
+    0.37
+   ],
+   "r": [
+    0.02,
+    0.03
+   ],
+   "pct": 8
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.717,
+    0.515
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.665,
+    0.532
+   ]
+  },
+  {
+   "qui": "3",
+   "p": [
+    0.635,
+    0.525
+   ]
+  }
+ ],
+ "haunt": [
+  0.72,
+  0.392
+ ],
+ "prowlers": [
+  [
+   [
+    0.63,
+    0.49
+   ],
+   [
+    0.625,
+    0.44
+   ],
+   [
+    0.612,
+    0.4
+   ]
+  ],
+  [
+   [
+    0.64,
+    0.42
+   ],
+   [
+    0.66,
+    0.385
+   ],
+   [
+    0.71,
+    0.36
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.665,
+    0.532
+   ],
+   [
+    0.64,
+    0.5
+   ],
+   [
+    0.645,
+    0.42
+   ],
+   [
+    0.69,
+    0.375
+   ]
+  ],
+  [
+   [
+    0.635,
+    0.525
+   ],
+   [
+    0.62,
+    0.48
+   ],
+   [
+    0.62,
+    0.425
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Haunt pour voir le site."
+  },
+  {
+   "qui": "Fade",
+   "t": "1er Prowler dans Short jusqu'au TP."
+  },
+  {
+   "qui": "3",
+   "t": "Prends le TP et surveille la smoke Lamps."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler vers truck."
+  },
+  {
+   "qui": "2",
+   "t": "Entre derrière le 2e Prowler, côté truck."
+  }
+ ],
+ "vu": "Le 2 prend le duel. Le 3 garde Lamps, il ne bouge pas.",
+ "vide": "Le 2 check le fond, puis le coin Bath. Fade plante, le 3 tient Lamps.",
+ "lineup": 6,
+ "aTester": true
+}

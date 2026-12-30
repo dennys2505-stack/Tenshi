@@ -275,11 +275,11 @@
    "site": "A",
    "nom": "Heaven (A Tower)",
    "p": [
-    0.77,
-    0.235
+    0.772,
+    0.211
    ],
    "default": true,
-   "bloque": "La hauteur sur tout le site.",
+   "bloque": "La hauteur sur tout le site. Au fond du couloir, pour qu'on ne puisse pas la traverser en restant dans Heaven.",
    "guides": [
     "turbosmurfs",
     "road2radiant",
@@ -946,10 +946,11 @@
     0.305,
     0.105
    ],
-   "default": false,
+   "default": true,
    "bloque": "L'arrivée des défenseurs par Security.",
    "guides": [
-    "road2radiant"
+    "road2radiant",
+    "valorant-spind"
    ]
   },
   {
@@ -1272,6 +1273,558 @@
    "bloque": "Coupe Cave et le fond quand vous entrez.",
    "guides": [
     "calcul de Claude, à tester"
+   ]
+  },
+  {
+   "id": "ow-bind-short",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way A Short",
+   "p": [
+    0.637,
+    0.45
+   ],
+   "tenir": [
+    0.625,
+    0.375
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur la pointe de la box de Short : tu vois leurs pieds avant qu'ils te voient. Tiens depuis la sortie de Lamps.",
+   "guides": [
+    "valorist",
+    "mobalytics",
+    "switchblade"
+   ]
+  },
+  {
+   "id": "ow-bind-bath",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way Bath",
+   "p": [
+    0.8,
+    0.42
+   ],
+   "tenir": [
+    0.785,
+    0.335
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Dans le coin de Bath, en hauteur. Tiens depuis le site.",
+   "guides": [
+    "mobalytics",
+    "esportsdriven"
+   ]
+  },
+  {
+   "id": "ow-bind-hookah",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "One-way Hookah",
+   "p": [
+    0.322,
+    0.366
+   ],
+   "tenir": [
+    0.2,
+    0.315
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur le bord haut de la fenêtre. Tiens depuis Elbow ou le site.",
+   "guides": [
+    "boosting-ground",
+    "switchblade",
+    "ggclan"
+   ]
+  },
+  {
+   "id": "ow-bind-long",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "One-way B Long",
+   "p": [
+    0.24,
+    0.392
+   ],
+   "tenir": [
+    0.28,
+    0.31
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur le rebord du coin, à la sortie de Long. Tiens depuis le fond du site.",
+   "guides": [
+    "boosting-ground",
+    "mobalytics"
+   ]
+  },
+  {
+   "id": "ow-haven-short",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way A Short",
+   "p": [
+    0.463,
+    0.137
+   ],
+   "tenir": [
+    0.36,
+    0.13
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur les deux box empilées à la sortie de Short. Tiens depuis le site.",
+   "guides": [
+    "thegamer",
+    "boosting-ground"
+   ]
+  },
+  {
+   "id": "ow-haven-long",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way A Long",
+   "p": [
+    0.588,
+    0.131
+   ],
+   "tenir": [
+    0.38,
+    0.07
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "En haut à gauche des box de Long. Tiens depuis le coin du site.",
+   "guides": [
+    "boosting-ground"
+   ]
+  },
+  {
+   "id": "ow-haven-clong",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "C",
+   "nom": "One-way C Long",
+   "p": [
+    0.502,
+    0.856
+   ],
+   "tenir": [
+    0.34,
+    0.8
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur la fenêtre derrière la double box. Tiens depuis C Link ou le site.",
+   "guides": [
+    "boosting-ground",
+    "tracker.gg"
+   ]
+  },
+  {
+   "id": "ow-haven-garage",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "C",
+   "nom": "One-way Garage",
+   "p": [
+    0.548,
+    0.655
+   ],
+   "tenir": [
+    0.42,
+    0.66
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur le cadre au-dessus de la porte de Garage. Tiens depuis C Window ou C Link.",
+   "guides": [
+    "boosting-ground",
+    "mobalytics",
+    "tracker.gg"
+   ]
+  },
+  {
+   "id": "ow-sunset-main",
+   "map": "Sunset",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way A Main",
+   "p": [
+    0.7,
+    0.5
+   ],
+   "tenir": [
+    0.78,
+    0.4
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "En haut à gauche de l'entrée de Main. Tiens depuis le site.",
+   "guides": [
+    "sportskeeda",
+    "dotesports"
+   ]
+  },
+  {
+   "id": "ow-abyss-main",
+   "map": "Abyss",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "One-way B Main",
+   "p": [
+    0.555,
+    0.86
+   ],
+   "tenir": [
+    0.39,
+    0.9
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Dans le passage de B Main. Tiens depuis le fond du site.",
+   "guides": [
+    "9thimpact"
+   ]
+  },
+  {
+   "id": "ow-lotus-rubble",
+   "map": "Lotus",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way A Rubble",
+   "p": [
+    0.79,
+    0.6
+   ],
+   "tenir": [
+    0.83,
+    0.47
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Pour prendre Rubble en défense.",
+   "guides": [
+    "dotesports"
+   ]
+  },
+  {
+   "id": "ow-summit-link",
+   "map": "Summit",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "One-way A Link",
+   "p": [
+    0.615,
+    0.405
+   ],
+   "tenir": [
+    0.65,
+    0.33
+   ],
+   "oneway": true,
+   "default": false,
+   "bloque": "Sur la box à l'entrée de Link. Tiens depuis Link : leurs jambes sortent en premier de Mid Bend.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  }
+ ],
+ "cas": [
+  {
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Default",
+   "quand": "Vous avez de quoi clear Garden (Prowler, flash).",
+   "pourquoi": "Plus personne ne vous voit depuis Art ni Cave. Mais Garden, Link et le site restent ouverts : il faut les clear.",
+   "ids": [
+    "summit-0",
+    "summit-1"
+   ]
+  },
+  {
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Sur le site",
+   "quand": "Vous entrez vite, avec peu de compétences.",
+   "pourquoi": "Cache une bonne partie de Garden, de Link et du site. Mais Art reste un peu ouvert et la smoke vous gêne aussi.",
+   "ids": [
+    "summit-2",
+    "calcul-summit-a-1"
+   ]
+  },
+  {
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Mur fermé",
+   "quand": "Le mur A est déjà baissé.",
+   "pourquoi": "Le mur ferme A Art : cette smoke ne sert plus. On la met sur Link.",
+   "ids": [
+    "summit-1",
+    "summit-3"
+   ]
+  },
+  {
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Default",
+   "quand": "Le mur B est ouvert.",
+   "pourquoi": "Plus personne ne vous voit depuis Tower, et Link est en partie coupé. Le site reste à clear : c'est là que sont la plupart des angles.",
+   "ids": [
+    "summit-4",
+    "summit-5"
+   ]
+  },
+  {
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Mur fermé",
+   "quand": "Le mur B est baissé.",
+   "pourquoi": "Le mur cache déjà presque tout Tower. La smoke libre va sur Gym.",
+   "ids": [
+    "summit-5",
+    "summit-6"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Default",
+   "quand": "Vous avez de quoi clear le site.",
+   "pourquoi": "Coupe Heaven et Lamps, les deux postes au fond. Truck, le fond du site et le TP restent à clear.",
+   "ids": [
+    "bind-15",
+    "bind-16"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Planter vite",
+   "quand": "Vous entrez par Short et voulez planter tout de suite.",
+   "pourquoi": "Cache Heaven et presque tout le fond du site. Mais Lamps reste ouvert : quelqu'un doit le tenir.",
+   "ids": [
+    "bind-15",
+    "bind-17"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Default",
+   "quand": "Vous voulez ralentir la retake.",
+   "pourquoi": "Coupe Elbow et CT, les deux arrivées. Le site lui-même reste à clear.",
+   "ids": [
+    "bind-18",
+    "bind-19"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Double box",
+   "quand": "Un défenseur joue souvent la box ou le default.",
+   "pourquoi": "Cache Elbow et une partie du site. Mais CT reste ouvert, donc la retake arrive plus vite.",
+   "ids": [
+    "bind-18",
+    "bind-20"
+   ]
+  },
+  {
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Default",
+   "quand": "Vous n'avez pas mid.",
+   "pourquoi": "Coupe l'arrivée par mid et celle derrière le site.",
+   "ids": [
+    "corrode-36",
+    "corrode-37"
+   ]
+  },
+  {
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Vous tenez mid",
+   "quand": "Un des vôtres est déjà à A Link.",
+   "pourquoi": "La smoke A Link vous gênerait. On la met sur Pocket, qui vient de Elbow.",
+   "ids": [
+    "corrode-37",
+    "corrode-38"
+   ]
+  },
+  {
+   "map": "Sunset",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Default",
+   "quand": "La porte de Market est ouverte.",
+   "pourquoi": "Coupe les deux arrivées.",
+   "ids": [
+    "sunset-47",
+    "sunset-48"
+   ]
+  },
+  {
+   "map": "Sunset",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Market fermé",
+   "quand": "La porte de Market est fermée.",
+   "pourquoi": "Smoker une porte fermée ne sert à rien. Gardez la 2e smoke pour le plant.",
+   "ids": [
+    "sunset-48"
+   ]
+  },
+  {
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Stairs + Top",
+   "quand": "Le choix le plus courant.",
+   "pourquoi": "Coupe Stairs et l'arrivée par le haut.",
+   "ids": [
+    "lotus-60",
+    "lotus-61"
+   ]
+  },
+  {
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "A",
+   "titre": "Stairs + Drop",
+   "quand": "Ils reviennent souvent par Drop.",
+   "pourquoi": "Coupe Stairs et Drop, mais A Top reste ouvert.",
+   "ids": [
+    "lotus-60",
+    "lotus-62"
+   ]
+  },
+  {
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Vous tenez A Link",
+   "quand": "Un des vôtres est déjà à A Link.",
+   "pourquoi": "Coupe les deux autres vues sur B.",
+   "ids": [
+    "lotus-63",
+    "lotus-64"
+   ]
+  },
+  {
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "B",
+   "titre": "Vous tenez C Link",
+   "quand": "Un des vôtres est déjà à C Link.",
+   "pourquoi": "Coupe les deux autres vues sur B.",
+   "ids": [
+    "lotus-63",
+    "lotus-65"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "A",
+   "titre": "Bloquer",
+   "quand": "Ils arrivent ou vous êtes seul sur A.",
+   "pourquoi": "Ferme les deux entrées : ils doivent attendre ou traverser.",
+   "ids": [
+    "bind-21",
+    "bind-22"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "A",
+   "titre": "One-way",
+   "quand": "Quelqu'un reste derrière pour tenir l'angle.",
+   "pourquoi": "Ça dissuade d'avancer : ils se montrent avant de vous voir. Sans personne derrière, elle ne sert presque à rien.",
+   "ids": [
+    "ow-bind-short",
+    "ow-bind-bath"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "titre": "Bloquer",
+   "quand": "Ils arrivent ou vous êtes seul sur B.",
+   "pourquoi": "Ferme les deux entrées du site.",
+   "ids": [
+    "bind-23",
+    "bind-24"
+   ]
+  },
+  {
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "titre": "One-way",
+   "quand": "Quelqu'un reste sur le site ou à Elbow.",
+   "pourquoi": "Un seul joueur peut tenir les deux entrées un moment.",
+   "ids": [
+    "ow-bind-hookah",
+    "ow-bind-long"
+   ]
+  },
+  {
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "A",
+   "titre": "Bloquer",
+   "quand": "Ils arrivent ou vous êtes seul sur A.",
+   "pourquoi": "Ferme Long et Short.",
+   "ids": [
+    "haven-32",
+    "haven-33"
+   ]
+  },
+  {
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "A",
+   "titre": "One-way",
+   "quand": "Quelqu'un reste sur le site.",
+   "pourquoi": "Ça dissuade d'avancer. Attention : tenir les deux demande de choisir un angle.",
+   "ids": [
+    "ow-haven-short",
+    "ow-haven-long"
+   ]
+  },
+  {
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "C",
+   "titre": "One-way",
+   "quand": "Quelqu'un reste vers C Link.",
+   "pourquoi": "Il peut surveiller Long et Garage du même côté.",
+   "ids": [
+    "ow-haven-clong",
+    "ow-haven-garage"
    ]
   }
  ]

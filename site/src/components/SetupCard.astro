@@ -12,21 +12,26 @@ const chemin = (pts) => pts.map((p, i) => `${i ? 'L' : 'M'}${P(p).join(' ')}`).j
 const rs = W * (RAYON_SMOKE[s.map] ?? 0.028);
 const line = s.lineup ? allLineups.find((l) => l.num === s.lineup) : null;
 const id = s.id;
+const COUL = { Fade: '#c9a6ff', 2: '#ffb13c', 3: '#7dffb0' };
+const nb = s.joueurs.length - 1;
 // Place du nom d'une smoke autour du cercle (au-dessus par défaut) : [dx, dy, ancrage, décalage vertical].
 const LAB = { bas: [0, 1, 'middle', 3.2], gauche: [-1, 0, 'end', 1.6], droite: [1, 0, 'start', 1.6], 'droite-haut': [0.3, -1, 'start', 0] };
 const typeL = { default: 'smoke default', specifique: 'smoke spécifique' };
 ---
 <article class="card setup" id={id}>
   <h2>{s.title}</h2>
-  <p>{s.site === 'Mid' ? 'Mid' : `Site ${s.site}`} · Fade + 1 joueur{s.aTester && ' · 🧪 à tester'}</p>
+  <p>{s.site === 'Mid' ? 'Mid' : `Site ${s.site}`} · Fade + {nb} joueur{nb > 1 && 's'}{s.aTester && ' · 🧪 à tester'}</p>
   <div class="su">
     <div>
       <svg class="sumap" viewBox={`${vx * W} ${vy * H} ${vt * W} ${vt * W}`} role="img" aria-label={`Plan : ${s.title}`}>
         <defs>
           <marker id={`${id}-f`} viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c9a6ff" /></marker>
-          <marker id={`${id}-d`} viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#ffb13c" /></marker>
+          {[2, 3].map((n) => <marker id={`${id}-d${n}`} viewBox="0 0 10 10" refX="7" refY="5" markerWidth="4" markerHeight="4" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill={COUL[n]} /></marker>)}
         </defs>
         <image href={m.minimap} x="0" y="0" width={W} height={H} />
+        {(s.dangers ?? []).map((g) => { const [x, y] = P(g.p); return (
+          <g><ellipse cx={x} cy={y} rx={g.r[0] * W} ry={g.r[1] * H} fill="#ff3b3b" fill-opacity=".32" stroke="#ff6b6b" stroke-width={k * 0.5} /></g>
+        ); })}
         {s.smokes.map((f) => { const [x, y] = P(f.p); return (
           <g>
             <circle cx={x} cy={y} r={rs} fill="#dfe9f5" fill-opacity={f.quand ? 0.4 : 0.72} stroke="#fff" stroke-width={k * 0.7} stroke-dasharray={f.type === 'specifique' || f.quand ? `${k * 2} ${k * 1.4}` : undefined} />
@@ -35,19 +40,22 @@ const typeL = { default: 'smoke default', specifique: 'smoke spécifique' };
           </g>
         ); })}
         {s.prowlers.map((c) => <path d={chemin(c)} fill="none" stroke="#c9a6ff" stroke-width={k * 1.3} stroke-dasharray={`${k * 2.4} ${k * 1.5}`} stroke-linejoin="round" marker-end={`url(#${id}-f)`} />)}
-        {s.trajets.map((c) => <path d={chemin(c)} fill="none" stroke="#ffb13c" stroke-width={k * 1.3} stroke-linejoin="round" marker-end={`url(#${id}-d)`} />)}
+        {s.trajets.map((c, i) => <path d={chemin(c)} fill="none" stroke={COUL[i + 2]} stroke-width={k * 1.3} stroke-linejoin="round" marker-end={`url(#${id}-d${i + 2})`} />)}
         {s.haunt && (() => { const [x, y] = P(s.haunt); const t = k * 9; return <image href="/img/icons/reveal.png" x={x - t / 2} y={y - t / 2} width={t} height={t} style="filter:drop-shadow(0 0 2px #000)" />; })()}
-        {s.joueurs.map((j) => { const [x, y] = P(j.p); const c = j.qui === 'Fade' ? '#c9a6ff' : '#ffb13c'; return (
+        {s.joueurs.map((j) => { const [x, y] = P(j.p); const c = COUL[j.qui]; return (
           <g><circle cx={x} cy={y} r={k * 3.4} fill={c} stroke="#0f1923" stroke-width={k * 0.6} /><text x={x} y={y + k * 1.7} text-anchor="middle" font-size={k * 4.8} fill="#0f1923">{j.qui === 'Fade' ? 'F' : j.qui}</text></g>
         ); })}
+        {(s.dangers ?? []).map((g) => { const [x, y] = P(g.p); return <text x={x} y={y + k * 1.4} text-anchor="middle" font-size={k * 4.2} class="lab">{g.pct} %</text>; })}
       </svg>
-      <p class="leg"><b class="f">F</b> Fade, pointillés = Prowler{s.haunt && ', masque = Haunt'} <b class="d">2</b> 2e joueur</p>
+      <p class="leg"><b class="f">F</b> Fade, pointillés = Prowler{s.haunt && ', masque = Haunt'} <b class="d">2</b> 2e joueur{nb > 1 && <> <b class="t">3</b> 3e joueur</>}</p>
     </div>
     <div class="sutxt">
       <h3>Smokes (par un mate)</h3>
       <ul>{s.smokes.map((f) => <li><b>{f.nom}</b> : {typeL[f.type]}{f.ordre && (f.ordre === 1 ? ' (en 1er)' : ' (en 2e)')}{f.quand && `, ${f.quand}`}</li>)}</ul>
+      {s.dangers && <><h3>Encore dangereux après les smokes</h3>
+      <ul>{s.dangers.map((g) => <li><b>{g.nom}</b> : {g.pct} % des angles</li>)}</ul></>}
       <h3>Dans l'ordre</h3>
-      <ol>{s.etapes.map((e) => <li><b class={e.qui === 'Fade' ? 'f' : 'd'}>{e.qui === 'Fade' ? 'Fade' : 'Le 2'}</b> {e.t}</li>)}</ol>
+      <ol>{s.etapes.map((e) => <li><b class={e.qui === 'Fade' ? 'f' : e.qui === '3' ? 't' : 'd'}>{e.qui === 'Fade' ? 'Fade' : `Le ${e.qui}`}</b> {e.t}</li>)}</ol>
       <h3>Ensuite</h3>
       <ul><li><b>Ennemi repéré :</b> {s.vu}</li><li><b>Personne :</b> {s.vide}</li></ul>
       {s.note && <p>{s.note}</p>}
@@ -63,7 +71,7 @@ const typeL = { default: 'smoke default', specifique: 'smoke spécifique' };
   .setup ul,.setup ol{margin:0;padding-left:22px}
   .setup li{margin:6px 0}
   .leg{font-size:.875rem}
-  b.f,b.d{color:#0f1923;border-radius:5px;padding:1px 7px}
-  b.f{background:#c9a6ff} b.d{background:#ffb13c}
+  b.f,b.d,b.t{color:#0f1923;border-radius:5px;padding:1px 7px}
+  b.f{background:#c9a6ff} b.d{background:#ffb13c} b.t{background:#7dffb0}
   @media (min-width:800px){.su{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}.sutxt h3:first-child{margin-top:0}}
 </style>
