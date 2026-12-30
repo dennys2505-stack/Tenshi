@@ -1,3 +1,15 @@
 {
- "smokes": []
+ "smokes": [],
+ "modifs": {
+  "bind-15": {
+   "nom": "Heaven (A Tower)",
+   "p": [
+    0.772,
+    0.25
+   ],
+   "default": true,
+   "oneway": false,
+   "note": "Au bord du balcon : elle couvre toute la hauteur, sans dépasser vers le site."
+  }
+ }
 }
