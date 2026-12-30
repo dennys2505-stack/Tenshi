@@ -10,6 +10,16 @@
    "default": true,
    "oneway": false,
    "note": "Au bord du balcon : elle couvre toute la hauteur, sans dépasser vers le site."
+  },
+  "bind-19": {
+   "nom": "CT (B Hall)",
+   "p": [
+    0.339,
+    0.203
+   ],
+   "default": true,
+   "oneway": false,
+   "note": "L'arrivée des défenseurs depuis le spawn."
   }
  }
 }
