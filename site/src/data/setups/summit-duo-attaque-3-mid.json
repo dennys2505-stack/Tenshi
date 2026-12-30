@@ -1,0 +1,128 @@
+{
+ "id": "summit-duo-attaque-3-mid",
+ "map": "Summit",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "attaque",
+ "site": "Mid",
+ "title": "Prise de Mid Fountain",
+ "vue": [
+  0.27,
+  0.26,
+  0.46
+ ],
+ "smokes": [
+  {
+   "nom": "Mid Window",
+   "type": "default",
+   "p": [
+    0.484,
+    0.328
+   ]
+  },
+  {
+   "nom": "Mid Bend",
+   "type": "specifique",
+   "p": [
+    0.645,
+    0.455
+   ]
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.545,
+    0.69
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.35,
+    0.62
+   ]
+  }
+ ],
+ "haunt": null,
+ "prowlers": [
+  [
+   [
+    0.545,
+    0.655
+   ],
+   [
+    0.548,
+    0.58
+   ],
+   [
+    0.52,
+    0.515
+   ],
+   [
+    0.475,
+    0.5
+   ]
+  ],
+  [
+   [
+    0.555,
+    0.515
+   ],
+   [
+    0.6,
+    0.495
+   ],
+   [
+    0.63,
+    0.5
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.35,
+    0.62
+   ],
+   [
+    0.42,
+    0.605
+   ],
+   [
+    0.46,
+    0.555
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "1er Prowler autour de la fontaine."
+  },
+  {
+   "qui": "2",
+   "t": "Arrive par Mid Tiles en même temps, pour croiser les tirs."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler vers Mid Bend."
+  },
+  {
+   "qui": "2",
+   "t": "Tiens Mid Bottom, d'où l'ennemi peut revenir."
+  }
+ ],
+ "vu": "Vous tirez à deux, un de chaque côté de la fontaine.",
+ "vide": "Mid est à vous. Fade tient Bend, le 2 tient Bottom, puis choisissez A (A Link) ou B (B Link).",
+ "lineup": null,
+ "note": "Smoke Mid Bend : seulement si vous voulez aller vers A.",
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/summit",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"
+ ],
+ "aTester": true
+}

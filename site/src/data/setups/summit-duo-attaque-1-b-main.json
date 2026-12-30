@@ -1,0 +1,120 @@
+{
+ "id": "summit-duo-attaque-1-b-main",
+ "map": "Summit",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "attaque",
+ "site": "B",
+ "title": "Prise de B par Main",
+ "vue": [
+  0,
+  0.12,
+  0.52
+ ],
+ "smokes": [
+  {
+   "nom": "B Tower",
+   "type": "default",
+   "p": [
+    0.14,
+    0.215
+   ]
+  },
+  {
+   "nom": "B Link",
+   "type": "default",
+   "p": [
+    0.275,
+    0.393
+   ]
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.264,
+    0.537
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.165,
+    0.515
+   ]
+  }
+ ],
+ "haunt": [
+  0.195,
+  0.339
+ ],
+ "prowlers": [
+  [
+   [
+    0.14,
+    0.49
+   ],
+   [
+    0.122,
+    0.45
+   ],
+   [
+    0.13,
+    0.415
+   ],
+   [
+    0.185,
+    0.405
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.165,
+    0.515
+   ],
+   [
+    0.105,
+    0.475
+   ],
+   [
+    0.103,
+    0.43
+   ],
+   [
+    0.09,
+    0.385
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "Lance le Haunt (courir + sauter) pour voir le site B."
+  },
+  {
+   "qui": "Fade",
+   "t": "Avance et envoie le Prowler sur la box de droite, à l'entrée du site."
+  },
+  {
+   "qui": "2",
+   "t": "Pars juste derrière le Prowler, jamais avant."
+  },
+  {
+   "qui": "2",
+   "t": "Regarde B Drop à gauche : le Prowler ne le check pas."
+  }
+ ],
+ "vu": "Fade envoie le Prowler sur la trace. Le 2 va au duel pendant que l'ennemi est aveuglé.",
+ "vide": "Le 2 entre et tient B Drop. Fade entre après lui et tient B Gym.",
+ "lineup": 110,
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/summit",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"
+ ],
+ "aTester": true
+}

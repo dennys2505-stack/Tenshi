@@ -1,0 +1,134 @@
+{
+ "id": "summit-duo-attaque-2-a-main",
+ "map": "Summit",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "attaque",
+ "site": "A",
+ "title": "Prise de A par Main et Garden",
+ "vue": [
+  0.55,
+  0.17,
+  0.45
+ ],
+ "smokes": [
+  {
+   "nom": "A Art",
+   "type": "default",
+   "ordre": 1,
+   "p": [
+    0.805,
+    0.288
+   ]
+  },
+  {
+   "nom": "A Cave",
+   "type": "default",
+   "ordre": 2,
+   "p": [
+    0.93,
+    0.335
+   ]
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.785,
+    0.583
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.835,
+    0.583
+   ]
+  }
+ ],
+ "haunt": null,
+ "prowlers": [
+  [
+   [
+    0.8,
+    0.545
+   ],
+   [
+    0.815,
+    0.495
+   ],
+   [
+    0.765,
+    0.455
+   ],
+   [
+    0.745,
+    0.405
+   ]
+  ],
+  [
+   [
+    0.81,
+    0.435
+   ],
+   [
+    0.85,
+    0.446
+   ],
+   [
+    0.905,
+    0.45
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.835,
+    0.583
+   ],
+   [
+    0.832,
+    0.5
+   ],
+   [
+    0.79,
+    0.43
+   ],
+   [
+    0.775,
+    0.385
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "Fade",
+   "t": "1er Prowler dans A Garden, vers le coin gauche."
+  },
+  {
+   "qui": "2",
+   "t": "Entre dans Garden derrière lui et tiens A Link."
+  },
+  {
+   "qui": "Fade",
+   "t": "2e Prowler dans le site A, une fois Garden pris."
+  },
+  {
+   "qui": "2",
+   "t": "Garde A Link pendant que Fade entre sur le site."
+  }
+ ],
+ "vu": "Le 2 prend le duel tout de suite, Fade le suit pour le trade.",
+ "vide": "Le 2 bloque A Link. Demandez la smoke A Cave, puis Fade entre et plante.",
+ "lineup": null,
+ "note": "Haunt à ajouter : pas encore de repère précis pour A.",
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/summit",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"
+ ],
+ "aTester": true
+}

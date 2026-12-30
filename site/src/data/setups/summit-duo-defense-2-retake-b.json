@@ -1,0 +1,113 @@
+{
+ "id": "summit-duo-defense-2-retake-b",
+ "map": "Summit",
+ "format": "duo",
+ "agents": [
+  "Fade"
+ ],
+ "cote": "defense",
+ "site": "B",
+ "title": "Retake B à deux côtés",
+ "vue": [
+  0,
+  0.1,
+  0.52
+ ],
+ "smokes": [
+  {
+   "nom": "B Main",
+   "type": "specifique",
+   "p": [
+    0.122,
+    0.455
+   ]
+  }
+ ],
+ "joueurs": [
+  {
+   "qui": "Fade",
+   "p": [
+    0.205,
+    0.168
+   ]
+  },
+  {
+   "qui": "2",
+   "p": [
+    0.325,
+    0.42
+   ]
+  }
+ ],
+ "haunt": [
+  0.28,
+  0.258
+ ],
+ "prowlers": [
+  [
+   [
+    0.25,
+    0.205
+   ],
+   [
+    0.24,
+    0.255
+   ],
+   [
+    0.24,
+    0.32
+   ],
+   [
+    0.235,
+    0.375
+   ]
+  ]
+ ],
+ "trajets": [
+  [
+   [
+    0.325,
+    0.42
+   ],
+   [
+    0.318,
+    0.378
+   ],
+   [
+    0.265,
+    0.385
+   ],
+   [
+    0.21,
+    0.4
+   ]
+  ]
+ ],
+ "etapes": [
+  {
+   "qui": "2",
+   "t": "Place-toi à B Link et attends le signal."
+  },
+  {
+   "qui": "Fade",
+   "t": "Haunt depuis B Gym pour voir le site."
+  },
+  {
+   "qui": "Fade",
+   "t": "Prowler juste après, puis dis « go »."
+  },
+  {
+   "qui": "2",
+   "t": "Entre par B Link en même temps que Fade par B Gym."
+  }
+ ],
+ "vu": "Tirez d'abord sur celui qui est marqué. Fade et le 2 l'attaquent de deux côtés.",
+ "vide": "Ils sont sûrement à B Main. Le 2 couvre Main, Fade désamorce.",
+ "lineup": 111,
+ "note": "Smoke B Main : pour cacher la bombe à ceux qui la gardent depuis Main.",
+ "sources": [
+  "https://road2radiant.pro/en/guides/maps/summit",
+  "https://turbosmurfs.gg/article/valorant-essential-tips-and-tricks-to-place-smokes"
+ ],
+ "aTester": true
+}
