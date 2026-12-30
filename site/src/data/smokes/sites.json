@@ -1,0 +1,1278 @@
+{
+ "rayon": {
+  "Summit": 0.031,
+  "Bind": 0.0242,
+  "Haven": 0.031,
+  "Corrode": 0.0287,
+  "Sunset": 0.032,
+  "Abyss": 0.0332,
+  "Lotus": 0.0295
+ },
+ "notes": {
+  "Summit": "Smokes de A discutées : un joueur conseille « milieu + gauche de la box », mur fermé. Mon calcul va dans ce sens (Milieu / caisses de Garden + Entrée du site A), mais sans tenir compte des hauteurs.",
+  "Sunset": "Positions placées à l'œil : à vérifier en jeu.",
+  "Corrode": "Positions placées à l'œil, map modifiée au patch 13.08 : à vérifier en jeu.",
+  "Lotus": "Pour A, il y a 3 endroits possibles pour 2 smokes en général : Stairs, puis Top ou Drop."
+ },
+ "smokes": [
+  {
+   "id": "summit-0",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Art",
+   "p": [
+    0.805,
+    0.288
+   ],
+   "default": true,
+   "bloque": "La porte entre A Art et Garden. À mettre en 1er.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "summit-1",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Cave",
+   "p": [
+    0.93,
+    0.335
+   ],
+   "default": true,
+   "bloque": "Le fond du site. À mettre quand vous êtes à l'entrée.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "summit-2",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Milieu / caisses de Garden",
+   "p": [
+    0.785,
+    0.411
+   ],
+   "default": false,
+   "bloque": "Les caisses, et la vue de Link quand vous traversez.",
+   "guides": [
+    "road2radiant",
+    "calcul de Claude"
+   ]
+  },
+  {
+   "id": "summit-3",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Sortie A Link",
+   "p": [
+    0.69,
+    0.34
+   ],
+   "default": false,
+   "bloque": "Ceux qui arrivent de Link vers Garden.",
+   "guides": [
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "summit-4",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Tower",
+   "p": [
+    0.14,
+    0.215
+   ],
+   "default": true,
+   "bloque": "La hauteur au-dessus du site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "summit-5",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Link",
+   "p": [
+    0.275,
+    0.393
+   ],
+   "default": true,
+   "bloque": "Les défenseurs qui viennent de mid.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "summit-6",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Gym",
+   "p": [
+    0.24,
+    0.245
+   ],
+   "default": false,
+   "bloque": "L'entrée du site côté Gym.",
+   "guides": [
+    "road2radiant",
+    "bo3.gg"
+   ]
+  },
+  {
+   "id": "summit-7",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "Caisses du site B",
+   "p": [
+    0.105,
+    0.355
+   ],
+   "default": false,
+   "bloque": "Les défenseurs derrière les caisses.",
+   "guides": [
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "summit-8",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "Mid",
+   "nom": "Mid Window",
+   "p": [
+    0.484,
+    0.328
+   ],
+   "default": false,
+   "bloque": "La longue vue sur Mid Bottom.",
+   "guides": [
+    "turbosmurfs",
+    "valorantmaps.gg"
+   ]
+  },
+  {
+   "id": "summit-9",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "Mid",
+   "nom": "Mid Bend",
+   "p": [
+    0.645,
+    0.455
+   ],
+   "default": false,
+   "bloque": "La vue de A Link sur mid, pour aller vers A.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "summit-10",
+   "map": "Summit",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Main",
+   "p": [
+    0.815,
+    0.505
+   ],
+   "default": true,
+   "bloque": "La sortie de A Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "summit-11",
+   "map": "Summit",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Main",
+   "p": [
+    0.122,
+    0.455
+   ],
+   "default": true,
+   "bloque": "La sortie de B Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "summit-12",
+   "map": "Summit",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Link",
+   "p": [
+    0.275,
+    0.393
+   ],
+   "default": false,
+   "bloque": "L'accès à B si mid est perdu.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "summit-13",
+   "map": "Summit",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Link",
+   "p": [
+    0.655,
+    0.42
+   ],
+   "default": false,
+   "bloque": "L'accès à A si mid est perdu.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "summit-14",
+   "map": "Summit",
+   "cote": "Défense",
+   "site": "Mid",
+   "nom": "Mid Fountain",
+   "p": [
+    0.505,
+    0.545
+   ],
+   "default": false,
+   "bloque": "Les deux sorties de mid, tôt dans le round.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "bind-15",
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Heaven (A Tower)",
+   "p": [
+    0.77,
+    0.235
+   ],
+   "default": true,
+   "bloque": "La hauteur sur tout le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "switchblade",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "bind-16",
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Lamps (U-Hall)",
+   "p": [
+    0.605,
+    0.36
+   ],
+   "default": true,
+   "bloque": "Le défenseur à gauche en sortant de Short.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "switchblade",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "bind-17",
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Entre truck et box",
+   "p": [
+    0.715,
+    0.335
+   ],
+   "default": false,
+   "bloque": "Le milieu du site, pour planter vite.",
+   "guides": [
+    "dignitas",
+    "mobalytics"
+   ]
+  },
+  {
+   "id": "bind-18",
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Elbow",
+   "p": [
+    0.185,
+    0.325
+   ],
+   "default": true,
+   "bloque": "Le défenseur dans Elbow.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "switchblade",
+    "valorant-spind"
+   ]
+  },
+  {
+   "id": "bind-19",
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "CT (B Hall)",
+   "p": [
+    0.335,
+    0.235
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs depuis le spawn.",
+   "guides": [
+    "turbosmurfs",
+    "valorant-spind",
+    "gameboost"
+   ]
+  },
+  {
+   "id": "bind-20",
+   "map": "Bind",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "Double box / default",
+   "p": [
+    0.25,
+    0.3
+   ],
+   "default": false,
+   "bloque": "L'angle entre la double box et le default.",
+   "guides": [
+    "road2radiant",
+    "switchblade"
+   ]
+  },
+  {
+   "id": "bind-21",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "Bath (Showers)",
+   "p": [
+    0.78,
+    0.418
+   ],
+   "default": true,
+   "bloque": "La sortie de Bath, bien collée au mur.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "switchblade"
+   ]
+  },
+  {
+   "id": "bind-22",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Short",
+   "p": [
+    0.628,
+    0.5
+   ],
+   "default": true,
+   "bloque": "L'entrée de Short.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "switchblade"
+   ]
+  },
+  {
+   "id": "bind-23",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "Hookah",
+   "p": [
+    0.355,
+    0.436
+   ],
+   "default": true,
+   "bloque": "L'entrée de Hookah.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "switchblade"
+   ]
+  },
+  {
+   "id": "bind-24",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Garden",
+   "p": [
+    0.245,
+    0.4
+   ],
+   "default": false,
+   "bloque": "La sortie de Garden vers le site.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "bind-25",
+   "map": "Bind",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "Fond de B Long",
+   "p": [
+    0.19,
+    0.52
+   ],
+   "default": false,
+   "bloque": "L'Operator au fond de Long.",
+   "guides": [
+    "road2radiant",
+    "switchblade"
+   ]
+  },
+  {
+   "id": "haven-26",
+   "map": "Haven",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Heaven (A Tower)",
+   "p": [
+    0.313,
+    0.095
+   ],
+   "default": true,
+   "bloque": "La hauteur sur le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "haven-27",
+   "map": "Haven",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "CT (sous Heaven)",
+   "p": [
+    0.297,
+    0.24
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs par A Link.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "haven-28",
+   "map": "Haven",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "A Link",
+   "p": [
+    0.395,
+    0.42
+   ],
+   "default": true,
+   "bloque": "L'arrivée côté A.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "haven-29",
+   "map": "Haven",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "C Link",
+   "p": [
+    0.367,
+    0.605
+   ],
+   "default": true,
+   "bloque": "L'arrivée côté C.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "haven-30",
+   "map": "Haven",
+   "cote": "Attaque",
+   "site": "C",
+   "nom": "CT (C Link)",
+   "p": [
+    0.293,
+    0.755
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs depuis le spawn.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "haven-31",
+   "map": "Haven",
+   "cote": "Attaque",
+   "site": "C",
+   "nom": "Garage",
+   "p": [
+    0.47,
+    0.77
+   ],
+   "default": true,
+   "bloque": "La sortie de Garage vers le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "haven-32",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Long",
+   "p": [
+    0.5,
+    0.1
+   ],
+   "default": false,
+   "bloque": "La sortie de A Long.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "haven-33",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Short",
+   "p": [
+    0.475,
+    0.29
+   ],
+   "default": false,
+   "bloque": "La sortie de A Short.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "haven-34",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "Porte de B",
+   "p": [
+    0.473,
+    0.53
+   ],
+   "default": false,
+   "bloque": "L'entrée du site B depuis mid.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "haven-35",
+   "map": "Haven",
+   "cote": "Défense",
+   "site": "C",
+   "nom": "C Long",
+   "p": [
+    0.52,
+    0.905
+   ],
+   "default": false,
+   "bloque": "La sortie de C Long.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "corrode-36",
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Link",
+   "p": [
+    0.445,
+    0.34
+   ],
+   "default": true,
+   "bloque": "L'arrivée depuis mid. Inutile si vous tenez mid.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "corrode-37",
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Crane",
+   "p": [
+    0.262,
+    0.248
+   ],
+   "default": false,
+   "bloque": "L'arrivée des défenseurs derrière le site.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "corrode-38",
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Pocket",
+   "p": [
+    0.47,
+    0.125
+   ],
+   "default": false,
+   "bloque": "Le chemin qui vient de A Elbow.",
+   "guides": [
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "corrode-39",
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Tower",
+   "p": [
+    0.315,
+    0.735
+   ],
+   "default": true,
+   "bloque": "La hauteur sur le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "corrode-40",
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Link",
+   "p": [
+    0.4,
+    0.655
+   ],
+   "default": true,
+   "bloque": "L'arrivée depuis mid.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "corrode-41",
+   "map": "Corrode",
+   "cote": "Attaque",
+   "site": "Mid",
+   "nom": "Mid Window",
+   "p": [
+    0.34,
+    0.5
+   ],
+   "default": false,
+   "bloque": "La longue vue, avant de pousser A Link.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "corrode-42",
+   "map": "Corrode",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Main",
+   "p": [
+    0.54,
+    0.192
+   ],
+   "default": true,
+   "bloque": "La sortie de A Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "corrode-43",
+   "map": "Corrode",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Main",
+   "p": [
+    0.483,
+    0.81
+   ],
+   "default": false,
+   "bloque": "La sortie de B Main.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "corrode-44",
+   "map": "Corrode",
+   "cote": "Défense",
+   "site": "Mid",
+   "nom": "Mid Bottom",
+   "p": [
+    0.54,
+    0.49
+   ],
+   "default": false,
+   "bloque": "La poussée vers A Link et Mid Top.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "sunset-45",
+   "map": "Sunset",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Link",
+   "p": [
+    0.737,
+    0.405
+   ],
+   "default": true,
+   "bloque": "L'arrivée depuis mid.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "sunset-46",
+   "map": "Sunset",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Alley",
+   "p": [
+    0.812,
+    0.262
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs derrière le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "sunset-47",
+   "map": "Sunset",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Market",
+   "p": [
+    0.225,
+    0.505
+   ],
+   "default": true,
+   "bloque": "La porte de Market. Inutile si elle est fermée.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "sunset-48",
+   "map": "Sunset",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Boba",
+   "p": [
+    0.172,
+    0.325
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs au fond.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "sunset-49",
+   "map": "Sunset",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Main",
+   "p": [
+    0.7,
+    0.5
+   ],
+   "default": true,
+   "bloque": "La sortie de A Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "sunset-50",
+   "map": "Sunset",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Elbow",
+   "p": [
+    0.885,
+    0.495
+   ],
+   "default": true,
+   "bloque": "Le passage étroit de A Elbow.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "sunset-51",
+   "map": "Sunset",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Main",
+   "p": [
+    0.108,
+    0.575
+   ],
+   "default": true,
+   "bloque": "La sortie de B Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-52",
+   "map": "Abyss",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Tower",
+   "p": [
+    0.495,
+    0.222
+   ],
+   "default": true,
+   "bloque": "La hauteur sur le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-53",
+   "map": "Abyss",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Bridge",
+   "p": [
+    0.47,
+    0.045
+   ],
+   "default": false,
+   "bloque": "Le fond du site.",
+   "guides": [
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-54",
+   "map": "Abyss",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Security",
+   "p": [
+    0.305,
+    0.105
+   ],
+   "default": false,
+   "bloque": "L'arrivée des défenseurs par Security.",
+   "guides": [
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-55",
+   "map": "Abyss",
+   "cote": "Attaque",
+   "site": "Mid",
+   "nom": "Portes de Vent",
+   "p": [
+    0.47,
+    0.415
+   ],
+   "default": false,
+   "bloque": "Cache le moment où vous cassez les portes.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-56",
+   "map": "Abyss",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Tower",
+   "p": [
+    0.305,
+    0.815
+   ],
+   "default": true,
+   "bloque": "La hauteur sur le site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-57",
+   "map": "Abyss",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Link",
+   "p": [
+    0.45,
+    0.735
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs au nord du site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-58",
+   "map": "Abyss",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Main",
+   "p": [
+    0.578,
+    0.118
+   ],
+   "default": true,
+   "bloque": "La sortie de A Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "abyss-59",
+   "map": "Abyss",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Main",
+   "p": [
+    0.555,
+    0.86
+   ],
+   "default": false,
+   "bloque": "La sortie de B Main.",
+   "guides": [
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "lotus-60",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Stairs",
+   "p": [
+    0.74,
+    0.375
+   ],
+   "default": true,
+   "bloque": "Le défenseur dans Stairs.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "lotus-61",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Top",
+   "p": [
+    0.807,
+    0.28
+   ],
+   "default": true,
+   "bloque": "L'arrivée par le haut du site.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-62",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "A Drop",
+   "p": [
+    0.915,
+    0.258
+   ],
+   "default": false,
+   "bloque": "L'arrivée par Drop. Certains la mettent à la place de A Top.",
+   "guides": [
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "lotus-63",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "B Upper",
+   "p": [
+    0.525,
+    0.385
+   ],
+   "default": true,
+   "bloque": "La hauteur sur le site B.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-64",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "C Link",
+   "p": [
+    0.405,
+    0.385
+   ],
+   "default": true,
+   "bloque": "L'arrivée côté C.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-65",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "B",
+   "nom": "A Link",
+   "p": [
+    0.575,
+    0.495
+   ],
+   "default": false,
+   "bloque": "L'arrivée côté A.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-66",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "C",
+   "nom": "C Waterfall",
+   "p": [
+    0.235,
+    0.455
+   ],
+   "default": true,
+   "bloque": "L'arrivée par Waterfall.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "lotus-67",
+   "map": "Lotus",
+   "cote": "Attaque",
+   "site": "C",
+   "nom": "C Hall",
+   "p": [
+    0.132,
+    0.372
+   ],
+   "default": true,
+   "bloque": "L'arrivée des défenseurs depuis le spawn.",
+   "guides": [
+    "road2radiant",
+    "sportskeeda"
+   ]
+  },
+  {
+   "id": "lotus-68",
+   "map": "Lotus",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Main",
+   "p": [
+    0.755,
+    0.56
+   ],
+   "default": true,
+   "bloque": "La sortie de A Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-69",
+   "map": "Lotus",
+   "cote": "Défense",
+   "site": "A",
+   "nom": "A Root",
+   "p": [
+    0.67,
+    0.655
+   ],
+   "default": false,
+   "bloque": "À mettre au début du round, pour ralentir.",
+   "guides": [
+    "road2radiant",
+    "turbosmurfs"
+   ]
+  },
+  {
+   "id": "lotus-70",
+   "map": "Lotus",
+   "cote": "Défense",
+   "site": "B",
+   "nom": "B Main",
+   "p": [
+    0.437,
+    0.525
+   ],
+   "default": true,
+   "bloque": "La sortie de B Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-71",
+   "map": "Lotus",
+   "cote": "Défense",
+   "site": "C",
+   "nom": "C Main",
+   "p": [
+    0.21,
+    0.545
+   ],
+   "default": true,
+   "bloque": "La sortie de C Main.",
+   "guides": [
+    "turbosmurfs",
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "lotus-72",
+   "map": "Lotus",
+   "cote": "Défense",
+   "site": "C",
+   "nom": "C Lobby",
+   "p": [
+    0.29,
+    0.72
+   ],
+   "default": false,
+   "bloque": "À mettre au début du round, pour ralentir.",
+   "guides": [
+    "road2radiant"
+   ]
+  },
+  {
+   "id": "calcul-summit-a-1",
+   "map": "Summit",
+   "cote": "Attaque",
+   "site": "A",
+   "nom": "Entrée du site A",
+   "p": [
+    0.92,
+    0.411
+   ],
+   "default": false,
+   "bloque": "Coupe Cave et le fond quand vous entrez.",
+   "guides": [
+    "calcul de Claude, à tester"
+   ]
+  }
+ ]
+}

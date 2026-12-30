@@ -1,0 +1,156 @@
+---
+// Smokes par map : celles des guides (« default » et autres) + celles que Tenshi place lui-même.
+// VISIBLE SEULEMENT PAR LUI : rien n'est affiché sans le mot de passe admin. Les données ne sont pas dans la page :
+// elles sont lues sur GitHub par /api/gh après la connexion (src/data/smokes/sites.json et moi.json). Retirée du site public.
+import Base from '../../layouts/Base.astro';
+import { maps } from '../../lib/data.js';
+const boot = maps.map((m) => ({ name: m.name, slug: m.slug, bg: m.bg, mm: m.minimap, dim: m.dim, pool: !!m.pool }));
+---
+<Base title="Smokes" description="Page privée" crumbs={[{ label: 'Smokes' }]}>
+  <meta name="robots" content="noindex,nofollow" slot="head" />
+  <script type="application/json" id="boot" set:html={JSON.stringify(boot)} />
+  <div id="sm"><p class="empty">Chargement…</p></div>
+  <style is:global>
+    #sm .row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+    #sm label{display:block;font-size:.875rem;color:var(--mu);margin:12px 0 4px}
+    #sm input,#sm textarea,#sm select{width:100%;font:inherit;font-size:16px;color:inherit;background:var(--pn);border:1px solid var(--ln);border-radius:8px;padding:10px 12px;min-height:44px}
+    #sm .chip{font:inherit;color:inherit;cursor:pointer}
+    #sm .chip[aria-pressed=true]{color:var(--on-ac)}
+    #sm .btn{cursor:pointer;margin-top:0}
+    #sm .deux{display:grid;gap:16px}
+    @media (min-width:900px){#sm .deux{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}}
+    #sm svg.map{display:block;width:100%;background:#000;border-radius:8px;touch-action:manipulation}
+    #sm svg.map.pose{cursor:crosshair;outline:3px solid #ffb13c}
+    #sm svg.map text{font-family:"Barlow Condensed","Arial Narrow",sans-serif;font-weight:700;fill:#fff;stroke:#000;paint-order:stroke;pointer-events:none}
+    #sm .li{display:block;width:100%;font:inherit;color:inherit;text-align:left;background:var(--pn);border:1px solid var(--ln);border-left:6px solid #9fb3c8;border-radius:8px;padding:10px 12px;margin:8px 0;min-height:44px}
+    #sm .li.d{border-left-color:var(--ac)} #sm .li.m{border-left-color:#ffb13c;cursor:pointer}
+    #sm .li small{display:block;color:var(--mu);font-size:.875rem}
+    #sm .msg{padding:10px 12px;border:1px solid var(--ln);border-radius:8px;margin:10px 0}
+    #sm .pt{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin:0 5px 0 0;border:2px solid #7d8ea3;background:#fff}
+    #sm .pt.a{background:transparent;border-style:dashed} #sm .pt.m{background:#ffb13c;border-color:#ffb13c}
+  </style>
+  <script is:inline>
+  (function () {
+    var DIR = '/contents/site/src/data/smokes/';
+    var maps = JSON.parse(document.getElementById('boot').textContent), app = document.getElementById('sm');
+    var pw = ''; try { pw = localStorage.getItem('tenshi_pw') || ''; } catch (e) {}
+    var ref = null, moi = [], sha = '', msg = '';
+    var cur = null, cote = 'Attaque', site = '', vus = { d: true, a: true, m: true }, ed = null;
+    function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function b64(s) { return btoa(unescape(encodeURIComponent(s))); }
+    function unb64(s) { return decodeURIComponent(escape(atob(s.replace(/\n/g, '')))); }
+    async function gh(path, method, body) {
+      var r = await fetch('/api/gh', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password: pw, method: method || 'GET', path: path, body: body }) });
+      var j = null; try { j = await r.json(); } catch (e) {}
+      if (!r.ok) { var er = new Error((j && j.message) || ('HTTP ' + r.status)); er.status = r.status; throw er; }
+      return j;
+    }
+    async function lire(f) { var j = await gh(DIR + f + '?ref=main&t=' + Date.now()); return { d: JSON.parse(unb64(j.content)), sha: j.sha }; }
+    async function charger() { var x = await Promise.all([lire('sites.json'), lire('moi.json')]); ref = x[0].d; moi = x[1].d.smokes || []; sha = x[1].sha; }
+    // Enregistre en repartant toujours de la dernière version (téléphone et PC peuvent être ouverts en même temps).
+    async function ecrire(modif, titre) {
+      var x = await lire('moi.json'), l = modif(x.d.smokes || []);
+      var r = await gh(DIR + 'moi.json', 'PUT', { message: 'Smokes : ' + titre, content: b64(JSON.stringify({ smokes: l }, null, 1) + '\n'), sha: x.sha, branch: 'main' });
+      moi = l; sha = r.content.sha;
+    }
+    function on(sel, f) { app.querySelectorAll(sel).forEach(function (b) { b.addEventListener('click', function (e) { f(b, e); }); }); }
+
+    function login() {
+      app.innerHTML = '<div class="top"><h1>Smokes</h1></div><p class="lead">Page privée. Entre ton mot de passe admin.</p>' + (msg ? '<div class="msg">' + esc(msg) + '</div>' : '') +
+        '<form id="f"><label for="p">Mot de passe</label><input id="p" type="password" autocomplete="current-password"><div class="row"><button class="btn">Ouvrir</button></div></form>';
+      document.getElementById('f').addEventListener('submit', async function (e) {
+        e.preventDefault(); pw = document.getElementById('p').value; if (!pw) return;
+        try { await charger(); try { localStorage.setItem('tenshi_pw', pw); localStorage.setItem('tenshi_num', '1'); } catch (x) {} msg = ''; route(); }
+        catch (x) { pw = ''; msg = 'Connexion impossible : ' + x.message; login(); }
+      });
+    }
+    function accueil() {
+      function tuile(m) {
+        var n = ref.smokes.filter(function (s) { return s.map === m.name; }).length, k = moi.filter(function (s) { return s.map === m.name; }).length;
+        var t = [n ? n + ' des guides' : '', k ? k + ' à moi' : ''].filter(Boolean).join(' · ') || 'À remplir';
+        return '<a class="tile mapbg' + (m.pool ? '' : ' horspool') + '" href="#' + m.slug + '" style="background-image:url(\'' + m.bg + '\')"><b class="nm">' + esc(m.name) + '</b><span>' + t + '</span></a>';
+      }
+      app.innerHTML = '<div class="top"><h1>Smokes</h1></div><p class="lead">Visible seulement avec ton mot de passe.</p><h2>Map pool</h2><div class="grid maps" style="margin:12px 0 24px">' +
+        maps.filter(function (m) { return m.pool; }).map(tuile).join('') + '</div><h2>Autres maps</h2><div class="grid maps" style="margin-top:12px">' + maps.filter(function (m) { return !m.pool; }).map(tuile).join('') + '</div>';
+    }
+    function type(s) { return s.guides ? (s.default ? 'd' : 'a') : 'm'; }
+    function liste() {
+      return ref.smokes.concat(moi).filter(function (s) { return s.map === cur.name && s.cote === cote && (!site || s.site === site) && vus[type(s)] && !(ed && s.id === ed.id); });
+    }
+    // Zoom sur le site choisi (cadre autour de ses smokes) ; toute la map avec « Tous ».
+    function cadre() {
+      var W = cur.dim[0], H = cur.dim[1], l = site ? ref.smokes.concat(moi).filter(function (s) { return s.map === cur.name && s.site === site; }) : [];
+      if (!l.length) return [0, 0, W, H];
+      var X = l.map(function (s) { return s.p[0] * W; }), Y = l.map(function (s) { return s.p[1] * H; });
+      var x0 = Math.min.apply(0, X), x1 = Math.max.apply(0, X), y0 = Math.min.apply(0, Y), y1 = Math.max.apply(0, Y), t = Math.min(H, Math.max(x1 - x0, y1 - y0, 130) + 110);
+      return [Math.max(0, Math.min(W - t, (x0 + x1 - t) / 2)), Math.max(0, Math.min(H - t, (y0 + y1 - t) / 2)), t, t];
+    }
+    function rond(s, k, v) {
+      var z = v[2] / cur.dim[0];
+      var W = cur.dim[0], H = cur.dim[1], r = W * (ref.rayon[cur.name] || .03), x = s.p[0] * W, y = s.p[1] * H;
+      var st = k === 'm' ? 'fill="#ffb13c" fill-opacity=".6" stroke="#ffb13c" stroke-width="3"' : k === 'd' ? 'fill="#eef4fb" fill-opacity=".75" stroke="#fff" stroke-width="3"' : 'fill="#dfe9f5" fill-opacity=".25" stroke="#fff" stroke-width="2.5" stroke-dasharray="7 5"';
+      var bas = y - r - v[1] < 28 * z, anc = x - v[0] < 70 * z ? 'start' : x > v[0] + v[2] - 70 * z ? 'end' : 'middle', tx = anc === 'start' ? x - r : anc === 'end' ? x + r : x;
+      return '<circle data-id="' + esc(s.id) + '" cx="' + x + '" cy="' + y + '" r="' + r + '" ' + st + '/><text x="' + tx + '" y="' + (bas ? y + r + 17 * z : y - r - 6 * z) + '" font-size="' + 19 * z + '" stroke-width="' + 3 * z + '" text-anchor="' + anc + '">' + esc(s.nom || 'Nouvelle smoke') + '</text>';
+    }
+    function vueMap() {
+      var v = cadre(), L = liste(), sites = ['A', 'B', 'C', 'Mid'].filter(function (x) { return x !== 'C' || cur.name === 'Haven' || cur.name === 'Lotus'; });
+      var chip = function (g, v, t, p) { return '<button type="button" class="chip" data-' + g + '="' + v + '" aria-pressed="' + !!p + '">' + t + '</button>'; };
+      var bloc = function (k, t) {
+        var l = L.filter(function (s) { return type(s) === k; }); if (!l.length) return '';
+        return '<h2>' + t + '</h2>' + l.map(function (s) {
+          var b = '<b>' + esc(s.nom) + '</b> · ' + (s.site === 'Mid' ? 'Mid' : 'site ' + esc(s.site)) + (k === 'm' && s.vue ? ' · vue en ranked' : '') + '<small>' + esc(k === 'm' ? (s.note || 'Touche pour modifier') : s.bloque + ' (' + s.guides.join(', ') + ')') + '</small>';
+          return k === 'm' ? '<button type="button" class="li m" data-ed="' + esc(s.id) + '">' + b + '</button>' : '<div class="li ' + k + '">' + b + '</div>';
+        }).join('');
+      };
+      var form = !ed ? '' : '<form id="fs"><h2>' + (ed.neuf ? 'Ma smoke' : 'Modifier ma smoke') + '</h2><p>' + (ed.p ? 'Touche la map pour la déplacer.' : 'Touche la map à l’endroit de la smoke.') + '</p>' +
+        '<label for="n">Nom</label><input id="n" maxlength="40" value="' + esc(ed.nom) + '" placeholder="Ex. gauche de la box">' +
+        '<label for="c">Côté</label><select id="c">' + ['Attaque', 'Défense'].map(function (x) { return '<option' + (ed.cote === x ? ' selected' : '') + '>' + x + '</option>'; }).join('') + '</select>' +
+        '<label for="s">Site</label><select id="s">' + sites.map(function (x) { return '<option' + (ed.site === x ? ' selected' : '') + '>' + x + '</option>'; }).join('') + '</select>' +
+        '<label for="v">Type</label><select id="v"><option value="1"' + (ed.vue ? ' selected' : '') + '>Vue en ranked</option><option value=""' + (ed.vue ? '' : ' selected') + '>Mon idée</option></select>' +
+        '<label for="t">Note</label><textarea id="t" maxlength="300" placeholder="Ex. ce qu’elle bloque, quand la demander">' + esc(ed.note) + '</textarea>' +
+        '<div class="row"><button class="btn">Enregistrer</button><button type="button" class="btn ghost" id="ann">Annuler</button>' + (ed.neuf ? '' : '<button type="button" class="btn ghost" id="sup">Supprimer</button>') + '</div></form>';
+      app.innerHTML = '<div class="top"><h1 class="grad">' + esc(cur.name) + '</h1></div><p><a href="#">← Toutes les maps</a></p>' + (msg ? '<div class="msg" role="status">' + esc(msg) + '</div>' : '') +
+        '<div class="row">' + chip('c', 'Attaque', 'Attaque', cote === 'Attaque') + chip('c', 'Défense', 'Défense', cote === 'Défense') + '</div>' +
+        '<div class="row">' + chip('s', '', 'Tous', !site) + sites.map(function (x) { return chip('s', x, x, site === x); }).join('') + '</div>' +
+        '<div class="deux"><div><svg class="map' + (ed ? ' pose' : '') + '" viewBox="' + v.join(' ') + '" role="img" aria-label="Smokes sur ' + esc(cur.name) + '"><image href="' + cur.mm + '" width="' + cur.dim[0] + '" height="' + cur.dim[1] + '"/>' +
+        L.map(function (s) { return rond(s, type(s), v); }).join('') + (ed && ed.p ? rond(ed, 'm', v) : '') + '</svg>' +
+        '<div class="row">' + chip('k', 'd', '<i class="pt"></i>Default', vus.d) + chip('k', 'a', '<i class="pt a"></i>Autres', vus.a) + chip('k', 'm', '<i class="pt m"></i>Les miennes', vus.m) + '</div>' +
+        (ed ? '' : '<button type="button" class="btn" id="add">+ Ajouter ma smoke</button>') + '</div><div>' + (form || (bloc('m', 'Les miennes') + bloc('d', 'Default (les plus citées)') + bloc('a', 'Autres') || '<p class="empty">Aucune smoke ici pour l’instant.</p>') + (ref.notes[cur.name] ? '<p>' + esc(ref.notes[cur.name]) + '</p>' : '')) + '</div></div>';
+      msg = '';
+      on('[data-c]', function (b) { garder(); cote = b.dataset.c; vueMap(); });
+      on('[data-s]', function (b) { garder(); site = b.dataset.s; vueMap(); });
+      on('[data-k]', function (b) { garder(); vus[b.dataset.k] = !vus[b.dataset.k]; vueMap(); });
+      on('#add', function () { ed = { neuf: true, id: 'moi-' + Date.now().toString(36), map: cur.name, nom: '', cote: cote, site: site || 'A', vue: true, note: '', p: null }; vus.m = true; vueMap(); });
+      on('[data-ed]', function (b) { ouvrir(b.dataset.ed); });
+      app.querySelector('svg.map').addEventListener('click', function (e) {
+        if (!ed) { var i = e.target.getAttribute('data-id'); if (i && moi.some(function (s) { return s.id === i; })) ouvrir(i); return; }
+        var r = this.getBoundingClientRect(); garder();
+        ed.p = [(v[0] + (e.clientX - r.left) / r.width * v[2]) / cur.dim[0], (v[1] + (e.clientY - r.top) / r.height * v[3]) / cur.dim[1]].map(function (n) { return Math.round(n * 1e4) / 1e4; }); vueMap();
+      });
+      if (!ed) return;
+      document.getElementById('ann').onclick = function () { ed = null; vueMap(); };
+      var sup = document.getElementById('sup');
+      if (sup) sup.onclick = function () { if (confirm('Supprimer cette smoke ?')) sauver(function (l) { return l.filter(function (s) { return s.id !== ed.id; }); }, 'suppression ' + cur.name, 'Smoke supprimée.'); };
+      document.getElementById('fs').onsubmit = function (e) {
+        e.preventDefault(); garder();
+        if (!ed.p) { msg = 'Touche d’abord la map pour placer la smoke.'; return vueMap(); }
+        if (!ed.nom) { msg = 'Donne un nom à la smoke.'; return vueMap(); }
+        var o = { id: ed.id, map: ed.map, cote: ed.cote, site: ed.site, nom: ed.nom, p: ed.p, vue: ed.vue, note: ed.note };
+        sauver(function (l) { return l.filter(function (s) { return s.id !== o.id; }).concat(o); }, o.map + ' ' + o.nom, 'Enregistrée ✔', o);
+      };
+    }
+    function garder() { if (!ed || !document.getElementById('n')) return; var g = function (i) { return document.getElementById(i).value; }; ed.nom = g('n').trim(); ed.cote = g('c'); ed.site = g('s'); ed.vue = !!g('v'); ed.note = g('t').trim(); }
+    function ouvrir(id) { var s = moi.filter(function (x) { return x.id === id; })[0]; if (s) { ed = Object.assign({}, s); vueMap(); } }
+    var occupe = false;
+    async function sauver(f, titre, ok, o) {
+      if (occupe) return; occupe = true;
+      app.querySelectorAll('#fs button').forEach(function (b) { b.disabled = true; });
+      try { await ecrire(f, titre); ed = null; msg = ok; if (o) { cote = o.cote; if (site) site = o.site; } } catch (e) { msg = 'Pas enregistrée : ' + e.message + '. Réessaie.'; }
+      occupe = false; vueMap();
+    }
+    function route() { if (!ref) return; ed = null; var h = location.hash.slice(1); cur = maps.filter(function (m) { return m.slug === h; })[0] || null; if (cur) vueMap(); else accueil(); scrollTo(0, 0); }
+    addEventListener('hashchange', route);
+    if (!pw) login(); else charger().then(route).catch(function (e) { msg = e.status === 401 ? 'Mot de passe à entrer de nouveau.' : 'Chargement impossible : ' + e.message; login(); });
+  })();
+  </script>
+</Base>
