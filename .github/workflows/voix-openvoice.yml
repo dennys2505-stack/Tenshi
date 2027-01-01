@@ -29,7 +29,7 @@ jobs:
           git clone -q --depth 1 https://github.com/myshell-ai/OpenVoice.git /tmp/OpenVoice
           # OpenVoice sans ses versions figées (av / faster-whisper 0.9 ne s'installent plus) : dépendances récentes à la main
           pip install -q --no-deps -e /tmp/OpenVoice
-          pip install -q librosa faster-whisper pydub wavmark eng_to_ipa inflect unidecode pypinyin cn2an jieba langid soundfile
+          pip install -q librosa faster-whisper pydub wavmark eng_to_ipa inflect unidecode pypinyin cn2an jieba langid soundfile whisper-timestamped
           pip install -q git+https://github.com/myshell-ai/MeloTTS.git
           python -m unidic download
           pip install -q requests
