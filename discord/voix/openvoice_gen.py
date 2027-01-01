@@ -53,6 +53,7 @@ dev = 'cpu'
 ck = 'checkpoints_v2'
 conv = ToneColorConverter(f'{ck}/converter/config.json', device=dev)
 conv.load_ckpt(f'{ck}/converter/checkpoint.pth')
+torch.hub.load('snakers4/silero-vad', 'silero_vad', trust_repo=True)  # évite la question « faire confiance ? » (pas de clavier sur GitHub)
 target_se, _ = se_extractor.get_se('/tmp/ref.wav', conv, vad=True)
 tts = TTS(language='EN', device=dev)
 ids = tts.hps.data.spk2id
