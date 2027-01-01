@@ -1,0 +1,54 @@
+name: Voix OpenVoice
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'JSON : {"name","lines":[...],"speed","accents":["EN-US","EN-BR"],"ref"}'
+        required: true
+permissions:
+  contents: write
+concurrency:
+  group: voix-openvoice
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Installer ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Installer OpenVoice V2 + MeloTTS (CPU)
+        run: |
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          git clone -q --depth 1 https://github.com/myshell-ai/OpenVoice.git /tmp/OpenVoice
+          pip install -q -e /tmp/OpenVoice
+          pip install -q git+https://github.com/myshell-ai/MeloTTS.git
+          python -m unidic download
+          pip install -q requests
+          curl -sL -o /tmp/ck.zip https://myshell-public-repo-host.s3.amazonaws.com/openvoice/checkpoints_v2_0417.zip
+          unzip -q /tmp/ck.zip -d .
+          ls checkpoints_v2
+      - name: Générer la voix
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          JOB_INPUT: ${{ inputs.job }}
+        run: |
+          mkdir -p out && printf '%s' "$JOB_INPUT" > /tmp/job.json
+          python discord/voix/openvoice_gen.py /tmp/job.json
+      - name: Enregistrer le résultat (branche bot-logs, dossier voix/)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth=1 origin bot-logs && git checkout -q -B bot-logs origin/bot-logs
+          mkdir -p voix && cp -r out/voix/* voix/ 2>/dev/null || true
+          cp out/report.md report.md 2>/dev/null || true
+          git add voix report.md
+          git commit -q -m "Voix OpenVoice (run ${{ github.run_id }})" || exit 0
+          git push -q origin HEAD:bot-logs
