@@ -45,7 +45,6 @@ raw = os.path.join('/tmp', 'ref_raw' + os.path.splitext(fname)[1])
 open(raw, 'wb').write(requests.get(url).content)
 sp.run(['ffmpeg', '-v', 'error', '-y', '-i', raw, '-ac', '1', '-ar', '22050', '/tmp/ref.wav'], check=True)
 
-from openvoice import se_extractor
 from openvoice.api import ToneColorConverter
 from melo.api import TTS
 
@@ -53,8 +52,14 @@ dev = 'cpu'
 ck = 'checkpoints_v2'
 conv = ToneColorConverter(f'{ck}/converter/config.json', device=dev)
 conv.load_ckpt(f'{ck}/converter/checkpoint.pth')
-torch.hub.load('snakers4/silero-vad', 'silero_vad', trust_repo=True)  # évite la question « faire confiance ? » (pas de clavier sur GitHub)
-target_se, _ = se_extractor.get_se('/tmp/ref.wav', conv, vad=True)
+# Empreinte de la voix : on coupe nous-mêmes la référence en morceaux de ~6 s (sans VAD ni whisper)
+seg_dir = '/tmp/refseg'; os.makedirs(seg_dir, exist_ok=True)
+sp.run(['ffmpeg', '-v', 'error', '-y', '-i', '/tmp/ref.wav', '-af', 'silenceremove=stop_periods=-1:stop_duration=0.4:stop_threshold=-40dB',
+        '-f', 'segment', '-segment_time', '6', os.path.join(seg_dir, 's%03d.wav')], check=True)
+segs = sorted(os.path.join(seg_dir, f) for f in os.listdir(seg_dir))
+segs = [f for f in segs if os.path.getsize(f) > 22050 * 2 * 2]  # au moins ~2 s
+log(f'Morceaux de voix pour l\'empreinte : {len(segs)}')
+target_se = conv.extract_se(segs)
 tts = TTS(language='EN', device=dev)
 ids = tts.hps.data.spk2id
 want = [a.upper() for a in JOB.get('accents', ['EN-US', 'EN-BR'])]
