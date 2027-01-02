@@ -1,0 +1,47 @@
+name: Voix nettoyage
+on:
+  workflow_dispatch:
+    inputs:
+      job:
+        description: 'JSON : {"ref": "<id du message Discord>", "all": false, "atten": 18}'
+        required: false
+        default: '{}'
+permissions:
+  contents: write
+concurrency:
+  group: voix-nettoyage
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Installer ffmpeg + DeepFilterNet (CPU)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q deepfilternet requests "numpy<2"
+      - name: Nettoyer
+        env:
+          DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          JOB_INPUT: ${{ inputs.job }}
+        run: |
+          mkdir -p out && printf '%s' "${JOB_INPUT:-{}}" > /tmp/job.json
+          python discord/voix/clean_voice.py /tmp/job.json
+      - name: Enregistrer (branche bot-logs, dossier voix-propre/)
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q --depth=1 origin bot-logs && git checkout -q -B bot-logs origin/bot-logs
+          mkdir -p voix-propre && cp out/voix-propre/* voix-propre/ 2>/dev/null || true
+          cp out/report.md report.md 2>/dev/null || true
+          git add voix-propre report.md
+          git commit -q -m "Voix nettoyée (run ${{ github.run_id }})" || exit 0
+          git push -q origin HEAD:bot-logs
