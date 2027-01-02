@@ -1,4 +1,4 @@
-# Tâche « import » — 2027-01-02T01:04:17.684Z
+# Tâche « import » — 2027-01-02T01:13:50.271Z
 
 ## Import (simulation) — cartes : toutes, limite : 0
 
