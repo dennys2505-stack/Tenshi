@@ -18,7 +18,7 @@ F_BIG = os.path.join(FONTS, 'BebasNeue.ttf')
 F_BOLD = os.path.join(FONTS, 'Oswald-Bold.ttf')
 W, H = 1080, 1920
 BAND = (640, 1250)          # bande de jeu 16:9 dans le vertical (y)
-COVER_S = 0.4               # durée de la couverture au début
+COVER_S = float(os.environ.get("COVER_S", "0.9"))  # 0,9 s : la couverture est aussi à 0,8 s (thumbnailOffset 800 de la tâche)
 RED = (255, 70, 85)
 
 
