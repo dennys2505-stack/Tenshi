@@ -32,5 +32,5 @@ jobs:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           JOB_INPUT: ${{ inputs.job }}
         run: |
-          mkdir -p out && printf '%s' "${JOB_INPUT:-{}}" > /tmp/job.json
+          mkdir -p out && printf '%s' "$JOB_INPUT" > /tmp/job.json
           python discord/voix/clean_voice.py /tmp/job.json

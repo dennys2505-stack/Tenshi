@@ -1,7 +1,7 @@
 """Nettoie un enregistrement de voix (DeepFilterNet, libre et gratuit) posté dans le salon Discord « voix ».
 Job : {"ref": "<id du message>"} (sinon le dernier audio du salon). Sortie : out/voix-propre/<nom>.wav"""
 import json, os, sys, subprocess as sp, requests
-JOB = json.load(open(sys.argv[1])) if len(sys.argv) > 1 else {}
+JOB = json.loads(open(sys.argv[1]).read().strip() or '{}') if len(sys.argv) > 1 else {}
 H = {'Authorization': f"Bot {os.environ['DISCORD_TOKEN']}", 'User-Agent': 'TenshiBot (voix, 1.0)'}
 API = 'https://discord.com/api/v10'
 os.makedirs('out/voix-propre', exist_ok=True)
