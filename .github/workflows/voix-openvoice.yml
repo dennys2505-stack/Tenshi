@@ -49,8 +49,8 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch -q --depth=1 origin bot-logs && git checkout -q -B bot-logs origin/bot-logs
-          mkdir -p voix && cp -r out/voix/* voix/ 2>/dev/null || true
+          # la voix générée n'est PAS mise dans le dépôt (public) : seulement le compte-rendu
           cp out/report.md report.md 2>/dev/null || true
-          git add voix report.md
+          git add report.md
           git commit -q -m "Voix OpenVoice (run ${{ github.run_id }})" || exit 0
           git push -q origin HEAD:bot-logs

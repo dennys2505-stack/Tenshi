@@ -34,14 +34,3 @@ jobs:
         run: |
           mkdir -p out && printf '%s' "${JOB_INPUT:-{}}" > /tmp/job.json
           python discord/voix/clean_voice.py /tmp/job.json
-      - name: Enregistrer (branche bot-logs, dossier voix-propre/)
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git fetch -q --depth=1 origin bot-logs && git checkout -q -B bot-logs origin/bot-logs
-          mkdir -p voix-propre && cp out/voix-propre/* voix-propre/ 2>/dev/null || true
-          cp out/report.md report.md 2>/dev/null || true
-          git add voix-propre report.md
-          git commit -q -m "Voix nettoyée (run ${{ github.run_id }})" || exit 0
-          git push -q origin HEAD:bot-logs
